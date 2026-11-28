@@ -345,7 +345,7 @@ F4U_1D:define3PosTumb("PILOT_DISTRO_WING_LIGHTS_SWITCH", devices.LIGHTS, 3702, 1
 F4U_1D:define3PosTumb("PILOT_DISTRO_TAIL_LIGHTS_SWITCH", devices.LIGHTS, 3720, 131, PILOT_DISTRO, "Tail Lights", { positions = { "Dim", "Off", "Bright" } })
 F4U_1D:define3PosTumb("PILOT_DISTRO_FORMATION_LIGHTS_SWITCH", devices.LIGHTS, 3737, 133, PILOT_DISTRO, "Formation Lights", { positions = { "Dim", "Off", "Bright" } })
 F4U_1D:define3PosTumb("PILOT_DISTRO_SECTION_LIGHTS_SWITCH", devices.LIGHTS, 3705, 134, PILOT_DISTRO, "Section Lights", { positions = { "Dim", "Off", "Bright" } })
-F4U_1D:defineToggleSwitch("PILOT_DISTRO_APPROACH_LIGHTS_SWITCH", devices.LIGHTS, 3760, 158, PILOT_DISTRO, "Approach Lights Switch")
+F4U_1D:defineToggleSwitch("PILOT_DISTRO_APPROACH_LIGHTS_SWITCH", devices.LIGHTS, 3760, 158, PILOT_DISTRO, "Approach Lights Switch", { deprecated = { since = "0.11.10", description = "switch disabled by module developers" } })
 F4U_1D:defineToggleSwitch("PILOT_DISTRO_COCKPIT_LIGHTS_SWITCH", devices.LIGHTS, 3706, 129, PILOT_DISTRO, "Cockpit Lights Switch")
 F4U_1D:definePotentiometer("PILOT_DISTRO_CHARTBOARD_LIGHT_KNOB", devices.LIGHTS, 3749, 137, { 0, 1 }, PILOT_DISTRO, "Chart Board Light Knob")
 F4U_1D:definePotentiometer("PILOT_DISTRO_LEFT_PANEL_LIGHT_KNOB", devices.LIGHTS, 3707, 138, { 0, 1 }, PILOT_DISTRO, "Left Panel Light Knob")
@@ -373,9 +373,9 @@ local O2_SYSTEM = "Oxygen System"
 
 F4U_1D:defineFloat("OXYGEN_PRESSURE_GAUGE", 34, { 0, 1 }, O2_SYSTEM, "Oxygen Pressure Gauge")
 F4U_1D:defineFloat("OXYGEN_FLOW_BLINKER", 33, { 0, 1 }, O2_SYSTEM, "Oxygen Flow Blinker")
-F4U_1D:reserveIntValue(65535) -- oxygen bottle valve, not currently implemented uses arg 177 for turning animation
-F4U_1D:reserveIntValue(65535) -- oxygen flow valve, not currently implemented uses arg 277 for turning animation
-F4U_1D:reserveIntValue(1) -- oxygen valve Lever, not currently implemented uses arg 377 for turning animation
+F4U_1D:definePotentiometer("OXYGEN_CYLINDER_VALVE", devices.OXYGENE, 3403, 177, { 0, 1 }, O2_SYSTEM, "Oxygen Cylinder Valve")
+F4U_1D:definePotentiometer("OXYGEN_EMERGENCY_BYPASS", devices.OXYGENE, 3404, 277, { 0, 1 }, O2_SYSTEM, "Oxygen Emergency Bypass Valve")
+F4U_1D:defineToggleSwitch("OXYGEN_DILUTION_VALVE", devices.OXYGENE, 3402, 377, O2_SYSTEM, "Air Dilution Valve")
 
 -- Navigation Antenna Control
 -- local NAV_ANTENNA = "Navigation Antenna"
@@ -393,9 +393,9 @@ F4U_1D:defineFloat("RECEIVER_C26_FREQUENCY_DIAL", 94, { 0, 1 }, C26, "Receiver C
 -- C-30A/ARC-5
 local C30A = "C-30A/ARC-5 Control Unit"
 
-F4U_1D:defineMultipositionSwitch("C30A_CHANNEL_SELECTOR", devices.RADIO, 3609, 88, 4, 0.33, C30A, "Channel Selector", { positions = { "1", "2", "3", "4" } })
+F4U_1D:defineMultipositionSwitch("C30A_CHANNEL_SELECTOR", devices.RADIO, 3626, 88, 4, 0.33, C30A, "Transmitter Selector", { positions = { "1 (T-23)", "2 (T-19)", "3", "4" } })
 F4U_1D:defineToggleSwitch("C30A_ON_OFF_SWITCH", devices.RADIO, 3610, 92, C30A, "On/Off Switch")
-F4U_1D:defineMultipositionSwitch("C30A_CW_VOICE_SWITCH", devices.RADIO, 3612, 95, 4, 1 / 3, C30A, "CW/Voice Switch", { positions = { "A", "B", "C", "D" } })
+F4U_1D:defineMultipositionSwitch("C30A_CW_VOICE_SWITCH", devices.RADIO, 3609, 95, 4, 0.33, C30A, "Channel Selector", { positions = { "A", "B", "C", "D" } })
 
 -- C-38/ARC-5
 local C38 = "Range Receiver Control Box"
@@ -503,5 +503,7 @@ F4U_1D:defineFloatFromExternalDrawArgument("EXT_INTERCOOLER_FLAP_POS", 279, { 0,
 
 -- Radios
 F4U_1D:defineReadWriteRadio("RADIO_C_30A", 8, 7, 3, 1000, "C-30A")
+
+F4U_1D:definePotentiometer("HYD_EMERGENCY_GEAR", devices.HYDRO, 3105, 175, { 0, 1 }, CO2_GEAR, "CO2 Emergency Gear Extraction")
 
 return F4U_1D
