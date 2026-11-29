@@ -12,6 +12,14 @@ body:
   - type: checkboxes
     id: version
     attributes:
+      label: AI Policy
+      description: AI may not be used to write issues, in accordance with the [DCS-Skunkworks AI Policy](https://github.com/DCS-Skunkworks/.github/blob/main/AI_POLICY.md)
+      options:
+        - label: AI was not used to write this issue
+          required: true
+  - type: checkboxes
+    id: version
+    attributes:
       label: Version
       description: Please verify you're using the [latest version](https://github.com/DCS-Skunkworks/dcs-bios/releases/latest) of DCS-BIOS
       options:
