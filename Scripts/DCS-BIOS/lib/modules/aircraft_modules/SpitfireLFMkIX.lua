@@ -69,8 +69,8 @@ SpitfireLFMkIX:defineToggleSwitch("GUNSIGHT_SWITCH", 5, 3018, 80, "Weapons", "Gu
 SpitfireLFMkIX:definePotentiometer("GUNSIGHT_DIMMER", 5, 3020, 81, { 0, 1 }, "Weapons", "Gun Sight Light")
 
 -- Port Wall
-SpitfireLFMkIX:definePotentiometer("TRIM_WHEEL", 1, 3029, 145, { -1, 1 }, "Controls", "Elevator Trim")
-SpitfireLFMkIX:definePotentiometer("RTRIM_WHEEL", 1, 3044, 146, { -1, 1 }, "Controls", "Rudder Trim")
+SpitfireLFMkIX:definePotentiometer("TRIM_WHEEL", 1, 3029, 114, { -1, 1 }, "Controls", "Elevator Trim")
+SpitfireLFMkIX:definePotentiometer("RTRIM_WHEEL", 1, 3044, 154, { -1, 1 }, "Controls", "Rudder Trim")
 
 -- Radio Remote Channel Switcher
 SpitfireLFMkIX:defineToggleSwitch("RCTRL_OFF", 15, 3001, 115, "Radio", "Radio Power OFF")
