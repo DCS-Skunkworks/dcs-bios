@@ -193,7 +193,6 @@ F_100D:define3PosTumb("DRAG_CHUTE", devices.BRAKES, 3001, 245, DRAG_CHUTE, "Drag
 
 -- Landing Gear Control Panel
 
-
 -- Right Side
 -- Indicator and Caution Light Panel
 
