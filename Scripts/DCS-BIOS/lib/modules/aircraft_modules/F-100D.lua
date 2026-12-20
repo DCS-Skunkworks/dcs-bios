@@ -107,6 +107,12 @@ F_100D:define3PosTumb("DRAG_CHUTE", devices.BRAKES, 3001, 245, DRAG_CHUTE, "Drag
 
 -- Radio Magnetic Indicator
 
+local RMI = "Radio Magnetic Indicator"
+
+F_100D:defineFloat("RMI_COMPASS_CARD", 165, { 0, 1 }, RMI, "RMI Compass Card")
+F_100D:defineFloat("RMI_NEEDLE 1", 166, { 0, 1 }, RMI, "RMI Needle 1")
+F_100D:defineFloat("RMI_NEEDLE_2", 167, { 0, 1 }, RMI, "RMI Needle 2")
+
 -- Altimeter
 
 -- LABS Dive-and-Roll Indicator
