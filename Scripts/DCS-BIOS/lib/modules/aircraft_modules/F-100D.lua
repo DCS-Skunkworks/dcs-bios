@@ -105,6 +105,12 @@ F_100D:define3PosTumb("DRAG_CHUTE", devices.BRAKES, 3001, 245, DRAG_CHUTE, "Drag
 
 -- Master Heading Indicator
 
+local MSTR_HDG = "Master Heading Indicator"
+
+F_100D:defineFloat("MSTR_HDG_COMPASS_CARD", 40, { 0, 1 }, MSTR_HDG, "Compass Card")
+F_100D:defineFloat("MSTR_HDG_INDICATOR_NEEDLE", 41, { 0, 1 }, MSTR_HDG, "Heading Indicator Needle")
+F_100D:definePotentiometer("MSTR_HDG_CORRECTION", devices.J4_COMPASS, 3007, 42, { 0, 1 }, MSTR_HDG, "Compass Correction")
+
 -- Radio Magnetic Indicator
 
 -- Altimeter
