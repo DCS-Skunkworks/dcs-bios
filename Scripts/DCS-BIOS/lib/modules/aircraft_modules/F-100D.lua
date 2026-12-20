@@ -220,7 +220,6 @@ local EXT_FLOOD_BEACON = "Exterior Floodlight / Anticollision Light Panel"
 F_100D:define3PosTumb("EFL_FLOODLIGHT", devices.LIGHTING, 3027, 490, EXT_FLOOD_BEACON, "Floodlight", { positions = { "DIM", "OFF", "BRIGHT" } })
 F_100D:defineToggleSwitch("EFL_BEACON", devices.LIGHTING, 3025, 491, EXT_FLOOD_BEACON, "Anticollision Light")
 
-
 -- Lighting Control Panel
 
 local LIGHT_CONTROL_PANEL = "Lighting Control Panel"
