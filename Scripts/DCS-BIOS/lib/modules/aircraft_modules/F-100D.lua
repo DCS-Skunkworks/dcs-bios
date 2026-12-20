@@ -228,17 +228,23 @@ F_100D:definePotentiometer("LCP_INST_FLOOD", devices.LIGHTING, 3007, 441, { 0, 1
 F_100D:definePotentiometer("LCP_INST_INDIRECT", devices.LIGHTING, 3004, 442, { 0, 1 }, LIGHT_CONTROL_PANEL, "Instrument Indirect Lighting")
 F_100D:definePotentiometer("LCP_CONSOLE_FLOOD", devices.LIGHTING, 3013, 443, { 0, 1 }, LIGHT_CONTROL_PANEL, "Console Flood Lighting")
 F_100D:definePotentiometer("LCP_CONSOLE_INDIRECT", devices.LIGHTING, 3010, 444, { 0, 1 }, LIGHT_CONTROL_PANEL, "Console Indirect Lighting")
-
 F_100D:define3PosTumb("LCP_STBY_COMP_LIGHT", devices.LIGHTING, 3016, 445, LIGHT_CONTROL_PANEL, "Standby Compass Light", { positions = { "FUEL QTY & STBY CMP", "OFF", "STBY CMP" } })
-
 F_100D:defineSpringloaded_3PosTumb("LCP_TEST_DIM", devices.LIGHTING, 3017, 3017, 446, LIGHT_CONTROL_PANEL, "Indicator Lights Test", { positions = { "DIM", "OFF", "BRIGHT" } })
 F_100D:defineSpringloaded_3PosTumb("LCP_BRIGHT_DIM", devices.LIGHTING, 3018, 3018, 447, LIGHT_CONTROL_PANEL, "Indicator Lights Brightness", { positions = { "DIM", "OFF", "BRIGHT" } })
-
 F_100D:define3PosTumb("LCP_POS_LIGHT_FLASH", devices.LIGHTING, 3020, 448, LIGHT_CONTROL_PANEL, "Position Light Flash/Steady", { positions = { "STEADY", "OFF", "FLASH" } })
 F_100D:defineToggleSwitch("LCP_POS_BRIGHT", devices.LIGHTING, 3021, 449, LIGHT_CONTROL_PANEL, "Position Light Brightness", { positions = { "DIM", "BRIGHT"  } })
 F_100D:define3PosTumb("LCP_PROBE_LIGHT", devices.LIGHTING, 3019, 450, LIGHT_CONTROL_PANEL, "Probe Light", { positions = { "ALL ON", "OFF", "FUS ONLY"  } })
 
 -- Air Conditioning Control Panel
+
+local AIRCON = "Air Condition Control Panel"
+
+F_100D:defineMultipositionSwitch("AIRCON_PT_PRES", devices.ECS, 3001, 460, 4, 0.1, AIRCON, "ECS Pressure Control Knob", { positions = { "RAM", "OFF", "2.75", "5.00" } })
+F_100D:definePotentiometer("AIRCON_CON_AIRFLOW", devices.ECS, 3008, 461, { 0, 1 }, AIRCON, "ECS Airflow Control")
+F_100D:definePotentiometer("AIRCON_DEFROST", devices.ECS, 3011, 462, { 0, 1 }, AIRCON, "ECS Defrost")
+F_100D:definePotentiometer("AIRCON_CPT_TEMP", devices.ECS, 3003, 464, { 0, 1 }, AIRCON, "ECS Cockpit Temperature")
+F_100D:defineMultipositionSwitch("AIRCON_CPT_TEMP_MASTER", devices.ECS, 3006, 465, 4, 0.1, AIRCON, "ECS Cockpit Temperature Master", { positions = { "AUTO", "OFF", "HOT", "COLD" } })
+-- further there are 2 non clickable inop controls on the panel, but I did not find a command or keybind for it. 
 
 -- Standby Instrument Inverter Switch
 
