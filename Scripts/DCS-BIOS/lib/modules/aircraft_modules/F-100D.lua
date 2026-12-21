@@ -228,6 +228,11 @@ F_100D:define3PosTumb("DRAG_CHUTE", devices.BRAKES, 3001, 245, DRAG_CHUTE, "Drag
 
 -- Interphone / DC Fuel Boost Pump Test Switch
 
+local INTERPHONE_BOOST_TEST = "Interphone / DC Fuel Boost Pump Test Switch"
+
+F_100D:defineToggleSwitch("IP_BT_INTERPHONE", devices.INTERCOM, 3004, 802, INTERPHONE_BOOST_TEST, "Interphone")
+F_100D:defineToggleSwitch("IP_BT_BOOST_PUMP_TEST", devices.FUEL, 3015, 482, INTERPHONE_BOOST_TEST, "Fuel Boost Pump Test")
+
 -- Right Circuit Breaker Panel
 
 -- General
