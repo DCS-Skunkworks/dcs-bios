@@ -246,6 +246,10 @@ F_100D:define3PosTumb("LCP_PROBE_LIGHT", devices.LIGHTING, 3019, 450, LIGHT_CONT
 
 -- Flight Control Emergency Hydraulic Pump Lever
 
+local FLT_EMRG_HYD_PUMP = "Flight Control Emergency Hydraulic Pump Lever"
+
+F_100D:defineToggleSwitch("FLT_CTRL_EMERGENCY_HYD", devices.HYDRAULICS, 3023, 458, FLT_EMRG_HYD_PUMP, "Flight Control Emergency Hydraulic Pump")
+
 -- Cockpit Pressure Altitude Indicator
 
 -- Interphone / DC Fuel Boost Pump Test Switch
