@@ -225,7 +225,6 @@ F_100D:definePotentiometer("AIRCON_CON_AIRFLOW", devices.ECS, 3008, 461, { 0, 1 
 F_100D:definePotentiometer("AIRCON_DEFROST", devices.ECS, 3011, 462, { 0, 1 }, AIRCON, "ECS Defrost")
 F_100D:definePotentiometer("AIRCON_CPT_TEMP", devices.ECS, 3003, 464, { 0, 1 }, AIRCON, "ECS Cockpit Temperature")
 F_100D:defineMultipositionSwitch("AIRCON_CPT_TEMP_MASTER", devices.ECS, 3006, 465, 4, 0.1, AIRCON, "ECS Cockpit Temperature Master", { positions = { "AUTO", "OFF", "HOT", "COLD" } })
--- further there are 2 non clickable inop controls on the panel, but I did not find a command or keybind for it. 
 
 -- Standby Instrument Inverter Switch
 
