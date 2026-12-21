@@ -226,6 +226,10 @@ F_100D:define3PosTumb("DRAG_CHUTE", devices.BRAKES, 3001, 245, DRAG_CHUTE, "Drag
 
 -- Cockpit Pressure Altitude Indicator
 
+local CABIN_PRES = "Cockpit Pressure Altitude Indicator"
+
+F_100D:defineFloat("CABIN_PRESS_ALT", 484, { 0, 1 }, CABIN_PRES, "Cockpit Pressure Altitude Indicator")
+
 -- Interphone / DC Fuel Boost Pump Test Switch
 
 -- Right Circuit Breaker Panel
