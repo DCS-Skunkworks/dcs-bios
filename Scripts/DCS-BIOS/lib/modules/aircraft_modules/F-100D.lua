@@ -230,6 +230,51 @@ F_100D:define3PosTumb("DRAG_CHUTE", devices.BRAKES, 3001, 245, DRAG_CHUTE, "Drag
 
 -- Right Circuit Breaker Panel
 
+local RIGHT_CBP = "Right Circuit Breaker Panel"
+
+F_100D:defineToggleSwitch("RIGHT_CB_LABS_SIGHT", devices.ELECTRICAL, 3088, 750, RIGHT_CBP, "CB LABS & Sight")
+F_100D:defineToggleSwitch("RIGHT_CB_ARN6_DC", devices.ELECTRICAL, 3089, 751, RIGHT_CBP, "CB ARN-6 DC Power")
+F_100D:defineToggleSwitch("RIGHT_CB_APX_DC", devices.ELECTRICAL, 3090, 752, RIGHT_CBP, "CB APX-72 DC Power")
+F_100D:defineToggleSwitch("RIGHT_CB_APX_AC", devices.ELECTRICAL, 3091, 753, RIGHT_CBP, "CB APX-72 AC Power")
+F_100D:defineToggleSwitch("RIGHT_CB_LABS_AC", devices.ELECTRICAL, 3092, 754, RIGHT_CBP, "CB LABS AC Power")
+F_100D:defineToggleSwitch("RIGHT_CB_ARN21_AC", devices.ELECTRICAL, 3093, 755, RIGHT_CBP, "CB ARN-21 AC Power")
+F_100D:defineToggleSwitch("RIGHT_CB_ARN21_DC", devices.ELECTRICAL, 3094, 756, RIGHT_CBP, "CB ARN-21 DC Power")
+F_100D:defineToggleSwitch("RIGHT_CB_ARC34_CMD", devices.ELECTRICAL, 3095, 757, RIGHT_CBP, "CB ARC-34 Command")
+F_100D:defineToggleSwitch("RIGHT_CB_AIC_DC", devices.ELECTRICAL, 3096, 758, RIGHT_CBP, "CB AIC-10 DC Power")
+F_100D:defineToggleSwitch("RIGHT_CB_MODE_SEL", devices.ELECTRICAL, 3097, 759, RIGHT_CBP, "CB Mode Selector")
+F_100D:defineToggleSwitch("RIGHT_CB_ARA_DC", devices.ELECTRICAL, 3098, 760, RIGHT_CBP, "CB ARA-50 DC Power")
+F_100D:defineToggleSwitch("RIGHT_CB_SIGHT_PWR", devices.ELECTRICAL, 3099, 761, RIGHT_CBP, "CB Sight Power")
+F_100D:defineToggleSwitch("RIGHT_CB_AWE_AC", devices.ELECTRICAL, 3100, 762, RIGHT_CBP, "CB AWE-1 AC Power")
+F_100D:defineToggleSwitch("RIGHT_CB_SIGHT_AC", devices.ELECTRICAL, 3101, 763, RIGHT_CBP, "CB Sight AC Power")
+F_100D:defineToggleSwitch("RIGHT_CB_SIGHT_HEAT1", devices.ELECTRICAL, 3102, 764, RIGHT_CBP, "CB Sight Heater 1")
+F_100D:defineToggleSwitch("RIGHT_CB_SIGHT_HEAT2", devices.ELECTRICAL, 3103, 765, RIGHT_CBP, "CB Sight Heater 2")
+F_100D:defineToggleSwitch("RIGHT_CB_SST_DC", devices.ELECTRICAL, 3104, 766, RIGHT_CBP, "CB SST-181X DC Power")
+F_100D:defineToggleSwitch("RIGHT_CB_AWE_DC", devices.ELECTRICAL, 3105, 767, RIGHT_CBP, "CB AWE-1 DC Power")
+
+-- Right Aft Circuit Breaker Panel
+
+local RIGHT_AFT_CBP = "Right Aft Circuit Breaker Panel"
+
+F_100D:defineToggleSwitch("RIGHT_AFT_CB_ACPC", devices.ELECTRICAL, 3106, 770, RIGHT_AFT_CBP, "CB AC Power Control")
+F_100D:defineToggleSwitch("RIGHT_AFT_CB_IAPF", devices.ELECTRICAL, 3107, 771, RIGHT_AFT_CBP, "CB Instrument AC Power Failure")
+F_100D:defineToggleSwitch("RIGHT_AFT_CB_IIC", devices.ELECTRICAL, 3108, 772, RIGHT_AFT_CBP, "CB Instrument Inverter Control")
+F_100D:defineToggleSwitch("RIGHT_AFT_CB_GYRO_COMPASS", devices.ELECTRICAL, 3109, 773, RIGHT_AFT_CBP, "CB Gyro Compass")
+F_100D:defineToggleSwitch("RIGHT_AFT_CB_QRC_PWR", devices.ELECTRICAL, 3110, 774, RIGHT_AFT_CBP, "CB QRC-160 Power")
+F_100D:defineToggleSwitch("RIGHT_AFT_CB_GVAI", devices.ELECTRICAL, 3111, 775, RIGHT_AFT_CBP, "CB Guide Vane Anti-Ice")
+F_100D:defineToggleSwitch("RIGHT_AFT_CB_PHFM", devices.ELECTRICAL, 3112, 776, RIGHT_AFT_CBP, "CB Pitot & Face Mask Heat")
+F_100D:defineToggleSwitch("RIGHT_AFT_CB_SEAT_ACT", devices.ELECTRICAL, 3113, 777, RIGHT_AFT_CBP, "CB Seat Actuator")
+F_100D:defineToggleSwitch("RIGHT_AFT_CB_SPARE1", devices.ELECTRICAL, 3114, 778, RIGHT_AFT_CBP, "CB Spare 1")
+F_100D:defineToggleSwitch("RIGHT_AFT_CB_SPARE2", devices.ELECTRICAL, 3124, 768, RIGHT_AFT_CBP, "CB Spare 2")
+F_100D:defineToggleSwitch("RIGHT_AFT_CB_BEACON_LIGHTS", devices.ELECTRICAL, 3115, 779, RIGHT_AFT_CBP, "CB Beacon Lights")
+F_100D:defineToggleSwitch("RIGHT_AFT_CB_POS_FUSE", devices.ELECTRICAL, 3116, 780, RIGHT_AFT_CBP, "CB Position & Fuselage Light")
+F_100D:defineToggleSwitch("RIGHT_AFT_CB_CWILT", devices.ELECTRICAL, 3117, 781, RIGHT_AFT_CBP, "CB Caution Warning & Indicator Lights Test")
+F_100D:defineToggleSwitch("RIGHT_AFT_CB_SCCI", devices.ELECTRICAL, 3118, 782, RIGHT_AFT_CBP, "CB Standby Compass & Console Indirect Light")
+F_100D:defineToggleSwitch("RIGHT_AFT_CB_CONSOLE_FLOOD", devices.ELECTRICAL, 3119, 783, RIGHT_AFT_CBP, "CB Console Flood Light")
+F_100D:defineToggleSwitch("RIGHT_AFT_CB_INST_FLOOD", devices.ELECTRICAL, 3120, 784, RIGHT_AFT_CBP, "CB Instrument Flood Light")
+F_100D:defineToggleSwitch("RIGHT_AFT_CB_THUNDERSTORM", devices.ELECTRICAL, 3121, 785, RIGHT_AFT_CBP, "CB Thunderstorm Light")
+F_100D:defineToggleSwitch("RIGHT_AFT_CB_UASW", devices.ELECTRICAL, 3122, 786, RIGHT_AFT_CBP, "CB Utility & Anti-Skid Warning")
+F_100D:defineToggleSwitch("RIGHT_AFT_CB_BAE", devices.ELECTRICAL, 3123, 787, RIGHT_AFT_CBP, "CB Bleed Air Emergency")
+
 -- General
 -- Interior Lights
 
