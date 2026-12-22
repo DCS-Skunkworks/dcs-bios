@@ -204,6 +204,12 @@ F_100D:define3PosTumb("DRAG_CHUTE", devices.BRAKES, 3001, 245, DRAG_CHUTE, "Drag
 
 -- Canopy Alternate Emergency Jettison Handle
 
+local CAEJH = "Canopy Alternate Emergency Jettison Handle"
+
+F_100D:defineToggleSwitch("CANOPY_JETT_PIN", devices.CANOPY, 3003, 542, CAEJH, "Canopy Jettison Handle Pin")
+F_100D:defineToggleSwitch("CANOPY_JETT_LOCK", devices.CANOPY, 3005, 541, CAEJH, "Canopy Jettison Handle Lock")
+F_100D:defineToggleSwitch("CANOPY_JETT_HANDLE", devices.CANOPY, 3007, 540, CAEJH, "Canopy Jettison Handle")
+
 -- IFF/SIF Control Panel
 
 -- Radio Compass Control Panel
