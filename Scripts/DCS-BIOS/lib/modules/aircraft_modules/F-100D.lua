@@ -258,6 +258,11 @@ F_100D:defineFloat("CABIN_PRESS_ALT", 484, { 0, 1 }, CABIN_PRES, "Cockpit Pressu
 
 -- Interphone / DC Fuel Boost Pump Test Switch
 
+local INTERPHONE_BOOST_TEST = "Interphone / DC Fuel Boost Pump Test Switch"
+
+F_100D:defineToggleSwitch("IP_BT_INTERPHONE", devices.INTERCOM, 3004, 802, INTERPHONE_BOOST_TEST, "Interphone")
+F_100D:defineToggleSwitchManualRange("IP_BT_BOOST_PUMP_TEST", devices.FUEL, 3015, 482, { 1, 0 }, INTERPHONE_BOOST_TEST, "Fuel Boost Pump Test")
+
 -- Right Circuit Breaker Panel
 
 -- General
