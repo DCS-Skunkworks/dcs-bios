@@ -204,6 +204,15 @@ F_100D:define3PosTumb("DRAG_CHUTE", devices.BRAKES, 3001, 245, DRAG_CHUTE, "Drag
 
 -- Canopy Alternate Emergency Jettison Handle
 
+-- Canopy Manual Release Handle
+
+local CMRH = "Canopy Manual Release Handle"
+
+F_100D:definePushButton("CANOPY_MN_RL_LVR_OPEN", devices.CANOPY, 3008, 459, CMRH, "Canopy Manual Release Button - push to open lever")
+F_100D:definePushButton("CANOPY_MN_RL_LVR_CLOSE", devices.CANOPY, 3009, 455, CMRH, "Canopy Manual Release Lever - push to close lever")
+F_100D:definePushButton("CANOPY_MN_RL_LVR_PULL", devices.CANOPY, 3010, 456, CMRH, "Canopy Manual Release Lever - pull to open canopy")
+F_100D:definePushButton("CANOPY_MN_RL_PUSH_OPEN", devices.CANOPY, 3011, 457, CMRH, "Push Canopy Up")
+
 -- IFF/SIF Control Panel
 
 -- Radio Compass Control Panel
