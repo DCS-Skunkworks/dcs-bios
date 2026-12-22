@@ -248,6 +248,10 @@ F_100D:define3PosTumb("LCP_PROBE_LIGHT", devices.LIGHTING, 3019, 450, LIGHT_CONT
 
 -- Cockpit Pressure Altitude Indicator
 
+local CABIN_PRES = "Cockpit Pressure Altitude Indicator"
+
+F_100D:defineFloat("CABIN_PRESS_ALT", 484, { 0, 1 }, CABIN_PRES, "Cockpit Pressure Altitude Indicator")
+
 -- Interphone / DC Fuel Boost Pump Test Switch
 
 -- Right Circuit Breaker Panel
