@@ -196,6 +196,38 @@ F_100D:define3PosTumb("DRAG_CHUTE", devices.BRAKES, 3001, 245, DRAG_CHUTE, "Drag
 -- Right Side
 -- Indicator and Caution Light Panel
 
+local WCLP = "Indicator and Caution Light Panel"
+
+F_100D:definePushButton("IFF_CAUTION_BTN", devices.IFF, 3012, 580, WCLP, "IFF Caution Light Button")
+F_100D:definePotentiometer("IFF_CAUTION_BTN_DIM", devices.IFF, 3013, 581, { 0, 1 }, WCLP, "IFF Caution Light Dimmer")
+F_100D:defineFloat("IFF_CAUTION_BTN_LIGHT", 582, { 0, 1 }, WCLP, "IFF Caution Indicator Light")
+
+F_100D:definePushButton("WCLP_001_BUTTON", devices.LIGHTING, 3029, 650, WCLP, "Guide Vane Warning Button")
+F_100D:definePushButton("WCLP_002_BUTTON", devices.LIGHTING, 3030, 651, WCLP, "Anti Skid Warning Button")
+F_100D:definePushButton("WCLP_003_BUTTON", devices.LIGHTING, 3031, 652, WCLP, "Heat Vent Overheat Warning Button")
+F_100D:definePushButton("WCLP_004_BUTTON", devices.LIGHTING, 3032, 653, WCLP, "Engine Oil Warning Button")
+F_100D:definePushButton("WCLP_005_BUTTON", devices.LIGHTING, 3033, 654, WCLP, "Emer Fuel Reg Warning Button")
+F_100D:definePushButton("WCLP_006_BUTTON", devices.LIGHTING, 3034, 655, WCLP, "Flight Sys Fail Warning Button")
+F_100D:definePushButton("WCLP_007_BUTTON", devices.LIGHTING, 3035, 656, WCLP, "Inst Power Off Warning Button")
+F_100D:definePushButton("WCLP_008_BUTTON", devices.LIGHTING, 3036, 657, WCLP, "AC Generator Warning Button")
+F_100D:definePushButton("WCLP_009_BUTTON", devices.LIGHTING, 3037, 658, WCLP, "DC Generator Warning Button")
+F_100D:definePushButton("WCLP_010_BUTTON", devices.LIGHTING, 3038, 659, WCLP, "Equip Air Overheat Warning Button")
+F_100D:definePushButton("WCLP_011_BUTTON", devices.LIGHTING, 3039, 660, WCLP, "Drop Tank Empty Warning Button")
+F_100D:definePushButton("WCLP_012_BUTTON", devices.LIGHTING, 3040, 661, WCLP, "AAR Ready Warning Button")
+
+F_100D:defineFloat("WCLP_001_LIGHT", 620, { 0, 1 }, WCLP, "Guide Vane Warning Light")
+F_100D:defineFloat("WCLP_002_LIGHT", 621, { 0, 1 }, WCLP, "Anti Skid Warning Light")
+F_100D:defineFloat("WCLP_003_LIGHT", 622, { 0, 1 }, WCLP, "Heat Vent Overheat Warning Light")
+F_100D:defineFloat("WCLP_004_LIGHT", 623, { 0, 1 }, WCLP, "Engine Oil Warning Light")
+F_100D:defineFloat("WCLP_005_LIGHT", 624, { 0, 1 }, WCLP, "Emer Fuel Reg Warning Light")
+F_100D:defineFloat("WCLP_006_LIGHT", 625, { 0, 1 }, WCLP, "Flight Sys Fail Warning Light")
+F_100D:defineFloat("WCLP_007_LIGHT", 626, { 0, 1 }, WCLP, "Inst Power Off Warning Light")
+F_100D:defineFloat("WCLP_008_LIGHT", 627, { 0, 1 }, WCLP, "AC Generator Warning Light")
+F_100D:defineFloat("WCLP_009_LIGHT", 628, { 0, 1 }, WCLP, "DC Generator Warning Light")
+F_100D:defineFloat("WCLP_010_LIGHT", 629, { 0, 1 }, WCLP, "Equip Air Overheat Warning Light")
+F_100D:defineFloat("WCLP_011_LIGHT", 631, { 0, 1 }, WCLP, "Drop Tank Empty Warning Light")
+F_100D:defineFloat("WCLP_012_LIGHT", 632, { 0, 1 }, WCLP, "AAR Ready Warning Light")
+
 -- Electrical Control Panel
 
 -- Oxygen Regulator Control Panel
