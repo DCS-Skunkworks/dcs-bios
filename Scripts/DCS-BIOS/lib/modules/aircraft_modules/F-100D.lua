@@ -154,6 +154,10 @@ F_100D:define3PosTumb("DRAG_CHUTE", devices.BRAKES, 3001, 245, DRAG_CHUTE, "Drag
 
 -- Rudder Pedals
 
+local RUDDER_PED = "Rudder Pedals"
+
+F_100D:defineFloat("RUDDER_PEDALS", 10, { -1, 1 }, RUDDER_PED, "Rudder Pedals")
+
 -- Left Side
 -- Left Circuit Breaker Panel
 
