@@ -201,14 +201,13 @@ F_100D:define3PosTumb("DRAG_CHUTE", devices.BRAKES, 3001, 245, DRAG_CHUTE, "Drag
 local ELEC_PANEL = "Electrical Control Panel"
 
 F_100D:defineToggleSwitch("ELEC_BATTERY", devices.ELECTRICAL, 3001, 570, ELEC_PANEL, "Battery Main Switch")
-F_100D:defineToggleSwitch("ELEC_AC_GEN_COVER", devices.ELECTRICAL, 3007, 571, ELEC_PANEL, "AC Generator Cover")
+F_100D:defineToggleSwitch("ELEC_AC_GEN_COVER", devices.ELECTRICAL, 3007, 571, ELEC_PANEL, "AC Generator Cover", { positions = { "CLOSED", "OPEN" } })
 F_100D:defineSpringloaded_3PosTumb("ELEC_AC_GEN", devices.ELECTRICAL, 3009, 3009, 572, ELEC_PANEL, "AC Generator Switch", { positions = { "OFF", "ON", "RESET" } })
-F_100D:defineToggleSwitch("ELEC_DC_GEN_COVER", devices.ELECTRICAL, 3003, 576, ELEC_PANEL, "DC Generator Cover")
+F_100D:defineToggleSwitch("ELEC_DC_GEN_COVER", devices.ELECTRICAL, 3003, 576, ELEC_PANEL, "DC Generator Cover", { positions = { "CLOSED", "OPEN" } }) 
 F_100D:defineSpringloaded_3PosTumb("ELEC_DC_GEN", devices.ELECTRICAL, 3005, 3005, 577, ELEC_PANEL, "DC Generator Switch", { positions = { "ON", "OFF", "RESET" } })
 
 F_100D:definePushButton("ELEC_ENG_START_BUTTON", devices.ENGINE, 3010, 574, ELEC_PANEL, "Engine Starting and Ignition - START Button")
 F_100D:definePushButton("ELEC_ENG_STOP_BUTTON", devices.ENGINE, 3009, 573, ELEC_PANEL, "Engine Starting and Ignition - STOP Button")
-
 F_100D:defineFloat("ELEC_ENG_START_LIGHT", 575, { 0, 1 }, ELEC_PANEL, "Engine Starting and Ignition - START Light (red)")
 
 -- Oxygen Regulator Control Panel
