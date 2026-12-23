@@ -211,7 +211,7 @@ F_100D:define3PosTumb("DRAG_CHUTE", devices.BRAKES, 3001, 245, DRAG_CHUTE, "Drag
 local ADF_CP = "Radio Compass Control Panel"
 
 F_100D:defineSpringloaded_3PosTumb("ADF_LOOP", devices.RADIO_COMPASS, 3009, 3009, 550, ADF_CP, "ADF Loop L-R", { positions = { "LEFT", "CENTER", "RIGHT" } })
-F_100D:defineMultipositionSwitch("ADF_BAND", devices.RADIO_COMPASS, 3003, 551, 4, 0.1, ADF_CP, "ADF Band Maid", { positions = { "100-200", "200-410", "410-850", "850-1750" } })
+F_100D:defineMultipositionSwitch("ADF_BAND", devices.RADIO_COMPASS, 3003, 551, 4, 0.1, ADF_CP, "ADF Band Maid", { positions = { "200-100", "410-200", "850-410", "1750-850" } })
 F_100D:defineToggleSwitch("ADF_CW", devices.RADIO_COMPASS, 3010, 552, ADF_CP, "ADF Voice/CW")
 F_100D:defineMultipositionSwitch("ADF_MODE", devices.RADIO_COMPASS, 3001, 553, 5, 0.1, ADF_CP, "ADF Mode Dial", { positions = { "OFF", "COMP", "ANT", "LOOP", "CONT" } })
 F_100D:defineRotary("ADF_TUNE", devices.RADIO_COMPASS, 3005, 554, ADF_CP, "ADF Tune")
