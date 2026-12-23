@@ -245,6 +245,12 @@ F_100D:defineFloat("OXY_LITERS", 425, { 0, 1 }, OXY_LITERS_GAUGE, "Liquid Oxygen
 
 -- Canopy Alternate Emergency Jettison Handle
 
+local CANOPY_ALT_JETT = "Canopy Alternate Emergency Jettison Handle"
+
+F_100D:defineToggleSwitch("CANOPY_JETT_PIN", devices.CANOPY, 3003, 542, CANOPY_ALT_JETT, "Canopy Jettison Handle Pin")
+F_100D:defineToggleSwitch("CANOPY_JETT_LOCK", devices.CANOPY, 3005, 541, CANOPY_ALT_JETT, "Canopy Jettison Handle Lock")
+F_100D:definePushButton("CANOPY_JETT_HANDLE", devices.CANOPY, 3007, 540, CANOPY_ALT_JETT, "Canopy Jettison Handle")
+
 -- IFF/SIF Control Panel
 
 -- Radio Compass Control Panel
