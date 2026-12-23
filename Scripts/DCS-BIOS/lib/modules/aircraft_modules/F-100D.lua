@@ -216,7 +216,7 @@ local J4_COMP = "J-4 Compass Control Panel"
 
 F_100D:definePotentiometer("J4_LAT", devices.J4_COMPASS, 3001, 503, { 0, 1 }, J4_COMP, "J-4 Latitude")
 F_100D:defineToggleSwitch("J4_HEADING_MODE", devices.J4_COMPASS, 3004, 504, J4_COMP, "J-4 Heading Mode", { positions = { "MAG", "DG" } })
-F_100D:defineSpringloaded_3PosTumb("J4_SYNC", devices.J4_COMPASS, 3006, 3006, 505, J4_COMP, "J-4 Sync", { positions = { "DIM", "OFF", "BRIGHT" } })
+F_100D:defineSpringloaded_3PosTumb("J4_SYNC", devices.J4_COMPASS, 3006, 3006, 505, J4_COMP, "J-4 Sync", { positions = { "DECR", "SET", "INCR" } })
 
 -- Exterior Floodlight / Anticollision Light Panel
 
