@@ -175,7 +175,7 @@ F_100D:defineFloat("STICK_TRIGGER_DEBUG_READ", 6, { 0, 1 }, STICK, "Stick - Trig
 --Trigger 1st and 2nd work, but not reliably
 --could not get the Trigger as a single function to work with what I tried, so I temporarely added a Readout function, because the output of the single detent functions is not reliable
 --F_100D:defineSetCommandTumb("STICK_TRIGGER", devices.WEAPONS, 3015, 6, 1 / 2, { 0, 1 }, nil, false, STICK, "Trigger", { positions = { "OFF", "1ST", "2ND" } })
---F_100D:define3PosTumb("STICK_TRIGGER", devices.WEAPONS, 3016, 6, STICK, "Trigger - 2nd Detent", { positions = { "OFF", "1ST", "2ND" } }) 
+--F_100D:define3PosTumb("STICK_TRIGGER", devices.WEAPONS, 3016, 6, STICK, "Trigger - 2nd Detent", { positions = { "OFF", "1ST", "2ND" } })
 --F_100D:defineTumb("STICK_TRIGGER", devices.WEAPONS, 3015, 6, 1 / 2, { 0, 1 }, nil, false, STICK, "Trigger", { positions = { "OFF", "1ST", "2ND" } })
 
 -- Rudder Pedals
