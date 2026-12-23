@@ -260,6 +260,13 @@ F_100D:defineFloat("ADF_FREQ_CARD", 556, { 0, 1 }, ADF_PANEL, "ADF Frequency Car
 
 -- TACAN Control Panel
 
+local TACAN = "TACAN Control Panel"
+
+F_100D:defineMultipositionSwitch("TACAN_MODE", devices.TACAN, 3001, 535, 4, 0.1, TACAN, "TACAN Function", { positions = { "OFF", "REC", "T/R", "A/A" } })
+F_100D:definePotentiometer("TACAN_VOL", devices.TACAN, 3003, 536, { 0, 1 }, TACAN, "TACAN Volume Control")
+F_100D:defineMultipositionSwitch("TACAN_ONES", devices.TACAN, 3006, 537, 10, 0.1, TACAN, "TACAN Channel Selector Ones")
+F_100D:defineMultipositionSwitch("TACAN_TENS", devices.TACAN, 3008, 538, 13, 0.05, TACAN, "TACAN Channel Selector Tens")
+
 -- J-4 Compass Control Panel
 
 -- Exterior Floodlight / Anticollision Light Panel
