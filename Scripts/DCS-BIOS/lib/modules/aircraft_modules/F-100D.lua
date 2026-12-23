@@ -216,7 +216,7 @@ F_100D:defineToggleSwitch("ADF_CW", devices.RADIO_COMPASS, 3010, 552, ADF_CP, "A
 F_100D:defineMultipositionSwitch("ADF_MODE", devices.RADIO_COMPASS, 3001, 553, 5, 0.1, ADF_CP, "ADF Mode Dial", { positions = { "OFF", "COMP", "ANT", "LOOP", "CONT" } })
 F_100D:defineRotary("ADF_TUNE", devices.RADIO_COMPASS, 3005, 554, ADF_CP, "ADF Tune")
 F_100D:definePotentiometer("ADF_VOL", devices.RADIO_COMPASS, 3012, 555, { 0, 1 }, ADF_CP, "ADF Volume")
-F_100D:defineFloat("ADF_FREQ_READOUT", 556, { 0, 1 }, ADF_CP, "ADF Frequency Card")
+F_100D:defineFloat("ADF_FREQ_CARD", 556, { 0, 1 }, ADF_CP, "ADF Frequency Card")
 
 -- TACAN Control Panel
 
