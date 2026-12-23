@@ -165,7 +165,6 @@ F_100D:defineSpringloaded_3PosTumb("STICK_TRIM_ROLL", devices.FCS, 3006, 3007, 4
 --F_100D:definePushbutton("STICK_TRIM_ROLL_RESET", devices.FCS, 3008, 4, STICK, "Trim - Roll Reset") doesnt work
 --F_100D:defineInputOnlyPushButtonNoOff("STICK_TRIM_PITCH_RESET", devices.FCS, 3005, STICK, "Trim - Pitch Reset") doesnt work
 
-
 F_100D:defineToggleSwitch("STICK_BOMB_REL", devices.WEAPONS, 3014, 5, STICK, "Bomb Release (Pickle)")
 F_100D:defineToggleSwitch("STICK_RADAR_REJECT", devices.GUNSIGHT, 3025, 7, STICK, "Radar Reject")
 F_100D:defineToggleSwitch("STICK_NWS_TOGGLE", devices.HYDRAULICS, 3010, 8, STICK, "NWS Toggle")
