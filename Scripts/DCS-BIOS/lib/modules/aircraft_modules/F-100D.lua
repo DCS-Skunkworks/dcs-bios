@@ -225,7 +225,7 @@ F_100D:define3PosTumb("IFF_M1", devices.IFF, 3020, 521, IFF_PNL, "IFF M1", { pos
 F_100D:define3PosTumb("IFF_M2", devices.IFF, 3021, 522, IFF_PNL, "IFF M2", { positions = { "OUT", "ON", "TEST" } })
 F_100D:define3PosTumb("IFF_M3", devices.IFF, 3022, 523, IFF_PNL, "IFF M3", { positions = { "OUT", "ON", "TEST" } })
 F_100D:define3PosTumb("IFF_MC", devices.IFF, 3023, 524, IFF_PNL, "IFF MC", { positions = { "OUT", "ON", "TEST" } })
-F_100D:define3PosTumb("IFF_RAD", devices.IFF, 3024, 525, IFF_PNL, "IFF Radio", { positions = { "MON", "OFF", "TEST" } })
+F_100D:define3PosTumb("IFF_RAD", devices.IFF, 3024, 525, IFF_PNL, "IFF Radio", { positions = { "MON", "OUT", "TEST" } })
 
 F_100D:defineToggleSwitch("IFF_MODE_4", devices.IFF, 3025, 526, IFF_PNL, "IFF Mode 4")
 F_100D:defineMultipositionSwitch("IFF_CODE_1", devices.IFF, 3026, 527, 8, 1 / 8, IFF_PNL, "IFF Code Wheel 1")
