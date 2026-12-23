@@ -1,7 +1,7 @@
 module("F100D", package.seeall)
 
-local Module = require("Scripts.DCS-BIOS.lib.modules.Module")
 local CommonPositions = require("Scripts.DCS-BIOS.lib.modules.CommonPositions")
+local Module = require("Scripts.DCS-BIOS.lib.modules.Module")
 
 --- @class F_100D: Module
 local F_100D = Module:new("F-100D", 0xa800, { "F-100D" })
