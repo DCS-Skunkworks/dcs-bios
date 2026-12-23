@@ -1,5 +1,6 @@
 module("F100D", package.seeall)
 
+local CommonPositions = require("Scripts.DCS-BIOS.lib.modules.CommonPositions")
 local Module = require("Scripts.DCS-BIOS.lib.modules.Module")
 
 --- @class F_100D: Module
@@ -298,6 +299,11 @@ F_100D:define3PosTumb("LCP_PROBE_LIGHT", devices.LIGHTING, 3019, 450, LIGHT_CONT
 -- Air Conditioning Control Panel
 
 -- Standby Instrument Inverter Switch
+
+local STBY_INV = "Standby Instrument Inverter Switch"
+
+F_100D:defineToggleSwitch("STBY_INV_INST_COVER", devices.ELECTRICAL, 3011, 420, STBY_INV, "Standby Instrument Inverter Cover", { positions = CommonPositions.COVER })
+F_100D:defineToggleSwitch("STBY_INV_INST_SWITCH", devices.ELECTRICAL, 3013, 421, STBY_INV, "Standby Instrument Inverter")
 
 -- Navigation Computer
 
