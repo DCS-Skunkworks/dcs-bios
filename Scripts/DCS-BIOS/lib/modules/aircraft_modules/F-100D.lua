@@ -204,7 +204,7 @@ local OXY_PNL = "Oxygen Regulator Control Panel"
 
 F_100D:defineFloat("OXY_FLOW", 561, { 0, 1 }, OXY_PNL, "Oxygen Flow Indicator")
 F_100D:defineFloat("OXY_PRESSURE", 560, { 0, 1 }, OXY_PNL, "Oxygen Pessure Gauge")
-F_100D:defineSpringloaded_3PosTumb("OXYGEN_TEST", devices.OXYGEN, 3005, 3005, 562, OXY_PNL, "Oxygen Emergency/Test", { positions = { "TEST/MASK", "NORMAL", "EMERGENCY" } })
+F_100D:defineSpringloaded_3PosTumb("OXYGEN_TEST", devices.OXYGEN, 3005, 3005, 562, OXY_PNL, "Oxygen Emergency/Test", { positions = { "TEST MASK", "NORMAL", "EMERGENCY" } })
 F_100D:defineToggleSwitch("OXYGEN_NORM", devices.OXYGEN, 3003, 563, OXY_PNL, "Oxygen Oxygen Normal/100%", { positions = { "NORMAL", "100%" } })
 F_100D:defineToggleSwitch("OXYGEN_MAIN", devices.OXYGEN, 3001, 564, OXY_PNL, "Oxygen Oxygen On/Off")
 
