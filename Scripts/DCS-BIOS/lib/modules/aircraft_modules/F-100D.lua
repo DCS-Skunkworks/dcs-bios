@@ -157,15 +157,26 @@ local STICK = "Stick"
 F_100D:defineFloat("STICK_PITCH", 1, { -1, 1 }, STICK, "Stick - Pitch")
 F_100D:defineFloat("STICK_ROLL", 2, { -1, 1 }, STICK, "Stick - Roll")
 F_100D:defineToggleSwitch("STICK_SHOW_HIDE", devices.CANOPY, 3021, 22, STICK, "Stick Show/Hide")
-F_100D:definePotentiometer("STICK_TRIM_PITCH", devices.FCS, 3003, 3, { -1, 1 }, STICK, "Trim - Pitch")
-F_100D:definePotentiometer("STICK_TRIM_ROLL", devices.FCS, 3006, 4, { -1, 1 }, STICK, "Trim - Roll")
+
+F_100D:defineSpringloaded_3PosTumb("STICK_TRIM_PITCH", devices.FCS, 3003, 3004, 3, STICK, "Trim - Pitch", { positions = { "DOWN", "MIDDLE", "UP" } })
+F_100D:defineSpringloaded_3PosTumb("STICK_TRIM_ROLL", devices.FCS, 3006, 3007, 4, STICK, "Trim - Roll", { positions = { "LEFT", "MIDDLE", "RIGHT" } })
+--could not get Trim Reset to work with what I tried:
+--F_100D:defineInputOnlyPushButtonWithValues("STICK_TRIM_PITCH_RESET", devices.FCS, 3005, 1, 0, STICK, "Trim - Pitch Reset")
+--F_100D:definePushbutton("STICK_TRIM_ROLL_RESET", devices.FCS, 3008, 4, STICK, "Trim - Roll Reset")
 
 F_100D:defineToggleSwitch("STICK_BOMB_REL", devices.WEAPONS, 3014, 5, STICK, "Bomb Release (Pickle)")
-F_100D:defineToggleSwitch("STICK_TRIGGER_1ST", devices.WEAPONS, 3015, 6, STICK, "Trigger - 1st Detent")
-F_100D:defineToggleSwitch("STICK_TRIGGER_2ND", devices.WEAPONS, 3016, 6, STICK, "Trigger - 2nd Detent")
 F_100D:defineToggleSwitch("STICK_RADAR_REJECT", devices.GUNSIGHT, 3025, 7, STICK, "Radar Reject")
 F_100D:defineToggleSwitch("STICK_NWS_TOGGLE", devices.HYDRAULICS, 3010, 8, STICK, "NWS Toggle")
 F_100D:defineToggleSwitch("STICK_DAMPER_DISCONNECT", devices.FCS, 3001, 9, STICK, "Damper Emergency Disconnect")
+
+F_100D:defineToggleSwitch("STICK_TRIGGER_1ST", devices.WEAPONS, 3015, 6, STICK, "Trigger - 1st Detent")
+F_100D:defineToggleSwitch("STICK_TRIGGER_2ND", devices.WEAPONS, 3016, 6, STICK, "Trigger - 2nd Detent")
+F_100D:defineFloat("STICK_TRIGGER_DEBUG_READ", 6, { 0, 1 }, STICK, "Stick - Trigger Axis Readout")
+--Trigger 1st and 2nd work, but not reliably
+--could not get the Trigger as a single function to work with what I tried, so I temporarely added a Readout function, because the output of the single detent functions is not reliable:
+--F_100D:defineSetCommandTumb("STICK_TRIGGER", devices.WEAPONS, 3015, 6, 1 / 2, { 0, 1 }, nil, false, STICK, "Trigger", { positions = { "OFF", "1ST", "2ND" } })
+--F_100D:define3PosTumb("STICK_TRIGGER", devices.WEAPONS, 3016, 6, STICK, "Trigger - 2nd Detent", { positions = { "OFF", "1ST", "2ND" } }) 
+--F_100D:defineTumb("STICK_TRIGGER", devices.WEAPONS, 3015, 6, 1 / 2, { 0, 1 }, nil, false, STICK, "Trigger", { positions = { "OFF", "1ST", "2ND" } })
 
 -- Rudder Pedals
 
