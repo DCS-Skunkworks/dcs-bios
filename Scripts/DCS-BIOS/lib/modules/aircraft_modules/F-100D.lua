@@ -248,6 +248,16 @@ F_100D:defineFloat("OXY_LITERS", 425, { 0, 1 }, OXY_LITERS_GAUGE, "Liquid Oxygen
 
 -- Radio Compass Control Panel
 
+local ADF_PANEL = "Radio Compass Control Panel"
+
+F_100D:defineSpringloaded_3PosTumb("ADF_LOOP", devices.RADIO_COMPASS, 3009, 3009, 550, ADF_PANEL, "ADF Loop L-R", { positions = { "LEFT", "CENTER", "RIGHT" } })
+F_100D:defineMultipositionSwitch("ADF_BAND", devices.RADIO_COMPASS, 3003, 551, 4, 0.1, ADF_PANEL, "ADF Band Maid", { positions = { "200-100", "410-200", "850-410", "1750-850" } })
+F_100D:defineToggleSwitch("ADF_CW_VOICE", devices.RADIO_COMPASS, 3010, 552, ADF_PANEL, "ADF Voice/CW", { positions = { "VOICE", "CW" } })
+F_100D:defineMultipositionSwitch("ADF_MODE", devices.RADIO_COMPASS, 3001, 553, 5, 0.1, ADF_PANEL, "ADF Mode Dial", { positions = { "OFF", "COMP", "ANT", "LOOP", "CONT" } })
+F_100D:defineRotary("ADF_TUNE", devices.RADIO_COMPASS, 3005, 554, ADF_PANEL, "ADF Tune")
+F_100D:definePotentiometer("ADF_VOL", devices.RADIO_COMPASS, 3012, 555, { 0, 1 }, ADF_PANEL, "ADF Volume")
+F_100D:defineFloat("ADF_FREQ_CARD", 556, { 0, 1 }, ADF_PANEL, "ADF Frequency Card")
+
 -- TACAN Control Panel
 
 -- J-4 Compass Control Panel
