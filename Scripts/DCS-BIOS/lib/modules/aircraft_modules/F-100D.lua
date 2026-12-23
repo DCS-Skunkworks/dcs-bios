@@ -198,18 +198,18 @@ F_100D:define3PosTumb("DRAG_CHUTE", devices.BRAKES, 3001, 245, DRAG_CHUTE, "Drag
 
 -- Electrical Control Panel
 
-local ELEC_PNL = "Electrical Control Panel"
+local ELEC_PANEL = "Electrical Control Panel"
 
-F_100D:defineToggleSwitch("ECP_BATTERY", devices.ELECTRICAL, 3001, 570, ELEC_PNL, "Battery Main Switch")
-F_100D:defineToggleSwitch("ECP_AC_COVER", devices.ELECTRICAL, 3007, 571, ELEC_PNL, "AC Generator Cover")
-F_100D:defineSpringloaded_3PosTumb("ECP_AC_GEN", devices.ELECTRICAL, 3009, 3009, 572, ELEC_PNL, "AC Generator Switch", { positions = { "OFF", "ON", "RESET" } })
-F_100D:defineToggleSwitch("ECP_DC_COVER", devices.ELECTRICAL, 3003, 576, ELEC_PNL, "DC Generator Cover")
-F_100D:defineSpringloaded_3PosTumb("ECP_DC_GEN", devices.ELECTRICAL, 3005, 3005, 577, ELEC_PNL, "DC Generator Switch", { positions = { "ON", "OFF", "RESET" } })
+F_100D:defineToggleSwitch("ELEC_BATTERY", devices.ELECTRICAL, 3001, 570, ELEC_PANEL, "Battery Main Switch")
+F_100D:defineToggleSwitch("ELEC_AC_GEN_COVER", devices.ELECTRICAL, 3007, 571, ELEC_PANEL, "AC Generator Cover")
+F_100D:defineSpringloaded_3PosTumb("ELEC_AC_GEN", devices.ELECTRICAL, 3009, 3009, 572, ELEC_PANEL, "AC Generator Switch", { positions = { "OFF", "ON", "RESET" } })
+F_100D:defineToggleSwitch("ELEC_DC_GEN_COVER", devices.ELECTRICAL, 3003, 576, ELEC_PANEL, "DC Generator Cover")
+F_100D:defineSpringloaded_3PosTumb("ELEC_DC_GEN", devices.ELECTRICAL, 3005, 3005, 577, ELEC_PANEL, "DC Generator Switch", { positions = { "ON", "OFF", "RESET" } })
 
-F_100D:definePushButton("ECP_START_BUTTON", devices.ENGINE, 3010, 574, ELEC_PNL, "Starting and Ignition - START Button")
-F_100D:definePushButton("ECP_STOP_BUTTON", devices.ENGINE, 3009, 573, ELEC_PNL, "Starting and Ignition - STOP Button")
+F_100D:definePushButton("ELEC_ENG_START_BUTTON", devices.ENGINE, 3010, 574, ELEC_PANEL, "Engine Starting and Ignition - START Button")
+F_100D:definePushButton("ELEC_ENG_STOP_BUTTON", devices.ENGINE, 3009, 573, ELEC_PANEL, "Engine Starting and Ignition - STOP Button")
 
-F_100D:defineFloat("ECP_START_LIGHT", 575, { 0, 1 }, ELEC_PNL, "Starting and Ignition - START Light")
+F_100D:defineFloat("ELEC_ENG_START_LIGHT", 575, { 0, 1 }, ELEC_PANEL, "Engine Starting and Ignition - START Light (red)")
 
 -- Oxygen Regulator Control Panel
 
