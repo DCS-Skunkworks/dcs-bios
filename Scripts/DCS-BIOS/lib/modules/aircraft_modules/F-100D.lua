@@ -221,7 +221,7 @@ F_100D:define3PosTumb("DRAG_CHUTE", devices.BRAKES, 3001, 245, DRAG_CHUTE, "Drag
 local AIRCON = "Air Conditioning Control Panel"
 
 F_100D:defineMultipositionSwitch("AIRCON_PRESSURE", devices.ECS, 3001, 460, 4, 0.1, AIRCON, "ECS Pressure Control Knob", { positions = { "RAM AIR ON", "OFF", "2.75 PSI", "5.00 PSI" } })
-F_100D:definePotentiometer("AIRCON_CON_AIRFLOW", devices.ECS, 3008, 461, { 0, 1 }, AIRCON, "ECS Airflow Control")
+F_100D:definePotentiometer("AIRCON_AIRFLOW", devices.ECS, 3008, 461, { 0, 1 }, AIRCON, "ECS Airflow Control")
 F_100D:definePotentiometer("AIRCON_DEFROST", devices.ECS, 3011, 462, { 0, 1 }, AIRCON, "ECS Defrost")
 F_100D:definePotentiometer("AIRCON_CPT_TEMP", devices.ECS, 3003, 464, { 0, 1 }, AIRCON, "ECS Cockpit Temperature")
 F_100D:defineMultipositionSwitch("AIRCON_CPT_TEMP_MASTER", devices.ECS, 3006, 465, 4, 0.1, AIRCON, "ECS Cockpit Temperature Master", { positions = { "AUTO", "OFF", "HOT", "COLD" } })
