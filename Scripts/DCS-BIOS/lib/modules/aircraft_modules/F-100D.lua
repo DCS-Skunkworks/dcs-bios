@@ -202,9 +202,9 @@ F_100D:define3PosTumb("DRAG_CHUTE", devices.BRAKES, 3001, 245, DRAG_CHUTE, "Drag
 
 -- Liquid Oxygen Gauge
 
-local OXY_GG = "Liquid Oxygen Gauge"
+local OXY_LITERS_GAUGE = "Liquid Oxygen Gauge"
 
-F_100D:defineFloat("OXY_LITERS", 425, { 0, 1 }, OXY_GG, "Liquid Oxygen Gauge")
+F_100D:defineFloat("OXY_LITERS", 425, { 0, 1 }, OXY_LITERS_GAUGE, "Liquid Oxygen Gauge")
 
 -- Canopy Alternate Emergency Jettison Handle
 
