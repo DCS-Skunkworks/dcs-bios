@@ -200,6 +200,38 @@ F_100D:defineFloat("RUDDER_PEDALS", 10, { -1, 1 }, RUDDER_PED, "Rudder Pedals")
 -- Right Side
 -- Indicator and Caution Light Panel
 
+local INDICATOR_PANEL = "Indicator and Caution Light Panel"
+
+F_100D:definePushButton("IFF_CAUTION_LIGHT_PRESS", devices.IFF, 3012, 580, INDICATOR_PANEL, "IFF Caution Light Press-To-Test")
+F_100D:definePotentiometer("IFF_CAUTION_LIGHT_DIM", devices.IFF, 3013, 581, { 0, 1 }, INDICATOR_PANEL, "IFF Caution Light Dimmer")
+F_100D:defineFloat("IFF_CAUTION_LIGHT", 582, { 0, 1 }, INDICATOR_PANEL, "IFF Caution Indicator Light (yellow)")
+
+F_100D:definePushButton("INDICATOR_GUIDE_VANE_BUTTON", devices.LIGHTING, 3029, 650, INDICATOR_PANEL, "Guide Vane Anti-Ice On Warning Button")
+F_100D:definePushButton("INDICATOR_ANTI_SKID_BUTTON", devices.LIGHTING, 3030, 651, INDICATOR_PANEL, "Anti Skid Off Warning Button")
+F_100D:definePushButton("INDICATOR_HEAT_VENT_BUTTON", devices.LIGHTING, 3031, 652, INDICATOR_PANEL, "Heat Vent Overheated Warning Button")
+F_100D:definePushButton("INDICATOR_ENG_OIL_OVERHEAT_BUTTON", devices.LIGHTING, 3032, 653, INDICATOR_PANEL, "Engine Oil Overheated Warning Button")
+F_100D:definePushButton("INDICATOR_EMER_FUEL_REG_BUTTON", devices.LIGHTING, 3033, 654, INDICATOR_PANEL, "Emer Fuel Reg On Warning Button")
+F_100D:definePushButton("INDICATOR_FLIGHT_SYS_FAIL_BUTTON", devices.LIGHTING, 3034, 655, INDICATOR_PANEL, "Flight Sys Fail Warning Button")
+F_100D:definePushButton("INDICATOR_INST_POWER_BUTTON", devices.LIGHTING, 3035, 656, INDICATOR_PANEL, "Inst A.C. Power Off Warning Button")
+F_100D:definePushButton("INDICATOR_AC_GEN_BUTTON", devices.LIGHTING, 3036, 657, INDICATOR_PANEL, "AC Generator Off Warning Button")
+F_100D:definePushButton("INDICATOR_DC_GEN_BUTTON", devices.LIGHTING, 3037, 658, INDICATOR_PANEL, "DC Generator Off Warning Button")
+F_100D:definePushButton("INDICATOR_EQUIP_AIR_OVERHEAT_BUTTON", devices.LIGHTING, 3038, 659, INDICATOR_PANEL, "Equip Air Overheat Warning Button")
+F_100D:definePushButton("INDICATOR_DROP_TANK_BUTTON", devices.LIGHTING, 3039, 660, INDICATOR_PANEL, "Sel. Drop Tank Empty Warning Button")
+F_100D:definePushButton("INDICATOR_AAR_READY_BUTTON", devices.LIGHTING, 3040, 661, INDICATOR_PANEL, "Air Refueling Ready Warning Button")
+
+F_100D:defineFloat("INDICATOR_GUIDE_VANE_LIGHT", 620, { 0, 1 }, INDICATOR_PANEL, "Guide Vane Anti-Ice On Warning Light (yellow)")
+F_100D:defineFloat("INDICATOR_ANTI_SKID_LIGHT", 621, { 0, 1 }, INDICATOR_PANEL, "Anti Skid Off Warning Light (yellow)")
+F_100D:defineFloat("INDICATOR_HEAT_VENT_LIGHT", 622, { 0, 1 }, INDICATOR_PANEL, "Heat Vent Overheated Warning Light (yellow)")
+F_100D:defineFloat("INDICATOR_ENG_OIL_OVERHEAT_LIGHT", 623, { 0, 1 }, INDICATOR_PANEL, "Engine Oil Overheated Warning Light (yellow)")
+F_100D:defineFloat("INDICATOR_EMER_FUEL_REG_LIGHT", 624, { 0, 1 }, INDICATOR_PANEL, "Emer Fuel Reg On Warning Light (yellow)")
+F_100D:defineFloat("INDICATOR_FLIGHT_SYS_FAIL_LIGHT", 625, { 0, 1 }, INDICATOR_PANEL, "Flight Sys Fail Warning Light (yellow)")
+F_100D:defineFloat("INDICATOR_INST_POWER_LIGHT", 626, { 0, 1 }, INDICATOR_PANEL, "Inst A.C. Power Off Warning Light (yellow)")
+F_100D:defineFloat("INDICATOR_AC_GEN_LIGHT", 627, { 0, 1 }, INDICATOR_PANEL, "AC Generator Off Warning Light (yellow)")
+F_100D:defineFloat("INDICATOR_DC_GEN_LIGHT", 628, { 0, 1 }, INDICATOR_PANEL, "DC Generator Off Warning Light (yellow)")
+F_100D:defineFloat("INDICATOR_EQUIP_AIR_OVERHEAT_LIGHT", 629, { 0, 1 }, INDICATOR_PANEL, "Equip Air Overheat Warning Light (yellow)")
+F_100D:defineFloat("INDICATOR_DROP_TANK_LIGHT", 631, { 0, 1 }, INDICATOR_PANEL, "Sel. Drop Tank Empty Warning Light (green)")
+F_100D:defineFloat("INDICATOR_AAR_READY_LIGHT", 632, { 0, 1 }, INDICATOR_PANEL, "Air Refueling Ready Warning Light (green)")
+
 -- Electrical Control Panel
 
 -- Oxygen Regulator Control Panel
