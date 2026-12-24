@@ -237,6 +237,14 @@ F_100D:defineFloat("INDICATOR_AAR_READY_LIGHT", 632, { 0, 1 }, INDICATOR_PANEL, 
 
 -- Oxygen Regulator Control Panel
 
+local OXYGEN_PANEL = "Oxygen Regulator Control Panel"
+
+F_100D:defineFloat("OXYGEN_FLOW", 561, { 0, 1 }, OXYGEN_PANEL, "Oxygen Flow Indicator")
+F_100D:defineFloat("OXYGEN_PRESSURE", 560, { 0, 1 }, OXYGEN_PANEL, "Oxygen Pessure Gauge")
+F_100D:defineSpringloaded_3PosTumb("OXYGEN_TEST", devices.OXYGEN, 3005, 3005, 562, OXYGEN_PANEL, "Oxygen Emergency/Test", { positions = { "TEST MASK", "NORMAL", "EMERGENCY" } })
+F_100D:defineToggleSwitch("OXYGEN_DILUTER", devices.OXYGEN, 3003, 563, OXYGEN_PANEL, "Oxygen Diluter", { positions = { "NORMAL", "100%" } })
+F_100D:defineToggleSwitch("OXYGEN_SUPPLY", devices.OXYGEN, 3001, 564, OXYGEN_PANEL, "Oxygen Supply")
+
 -- Liquid Oxygen Gauge
 
 local OXY_LITERS_GAUGE = "Liquid Oxygen Gauge"
