@@ -164,6 +164,10 @@ F_100D:defineFloat("RUDDER_PEDALS", 10, { -1, 1 }, RUDDER_PED, "Rudder Pedals")
 
 -- Speed Brake Emergency Dump Lever
 
+local EMER_SPEED_BRAKE = "Emergency Speed Brake Dump Lever"
+
+F_100D:defineToggleSwitch("EMER_SPEED_BRAKE", devices.HYDRAULICS, 3019, 252, EMER_SPEED_BRAKE, "Emergency Speed Brake Dump")
+
 -- Canopy Switch
 
 -- LABS Y/R Gyro Check / Arresting Hook Panel
