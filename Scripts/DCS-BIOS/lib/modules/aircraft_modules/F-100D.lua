@@ -166,6 +166,10 @@ F_100D:defineFloat("RUDDER_PEDALS", 10, { -1, 1 }, RUDDER_PED, "Rudder Pedals")
 
 -- Canopy Switch
 
+local CANOPY_SWITCH = "Canopy Switch"
+
+F_100D:define3PosTumb("CANOPY_SWITCH", devices.CANOPY, 3001, 261, CANOPY_SWITCH, "Canopy Switch", { positions = { "CLOSE", "OFF", "OPEN" } })
+
 -- LABS Y/R Gyro Check / Arresting Hook Panel
 
 -- Pylon Loading Control Panel
