@@ -153,6 +153,22 @@ F_100D:define3PosTumb("DRAG_CHUTE", devices.BRAKES, 3001, 245, DRAG_CHUTE, "Drag
 
 -- Stick
 
+local STICK = "Stick"
+
+F_100D:defineFloat("STICK_PITCH", 1, { -1, 1 }, STICK, "Stick - Pitch")
+F_100D:defineFloat("STICK_ROLL", 2, { -1, 1 }, STICK, "Stick - Roll")
+F_100D:defineToggleSwitch("STICK_SHOW_HIDE", devices.CANOPY, 3021, 22, STICK, "Stick Show/Hide")
+
+F_100D:defineSpringloaded_3PosTumb("STICK_TRIM_PITCH", devices.FCS, 3003, 3004, 3, STICK, "Trim - Pitch", { positions = { "DOWN", "MIDDLE", "UP" } })
+F_100D:defineSpringloaded_3PosTumb("STICK_TRIM_ROLL", devices.FCS, 3006, 3007, 4, STICK, "Trim - Roll", { positions = { "LEFT", "MIDDLE", "RIGHT" } })
+
+F_100D:defineToggleSwitch("STICK_BOMB_REL", devices.WEAPONS, 3014, 5, STICK, "Bomb Release (Pickle)")
+F_100D:defineToggleSwitch("STICK_RADAR_REJECT", devices.GUNSIGHT, 3025, 7, STICK, "Radar Reject")
+F_100D:defineToggleSwitch("STICK_NWS_TOGGLE", devices.HYDRAULICS, 3010, 8, STICK, "NWS Toggle")
+F_100D:defineToggleSwitch("STICK_DAMPER_DISCONNECT", devices.FCS, 3001, 9, STICK, "Damper Emergency Disconnect")
+
+F_100D:reserveIntValue(2)
+
 -- Rudder Pedals
 
 local RUDDER_PED = "Rudder Pedals"
