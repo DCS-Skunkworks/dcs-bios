@@ -229,7 +229,7 @@ F_100D:define3PosTumb("IFF_RAD", devices.IFF, 3024, 525, IFF_PANEL, "IFF Radio",
 
 F_100D:defineToggleSwitch("IFF_MODE_4", devices.IFF, 3025, 526, IFF_PANEL, "IFF Mode 4", { positions = { "OUT", "ON" } })
 F_100D:defineTumb("IFF_CODE_1", devices.IFF, 3026, 527, -1 / 8, { 7 / 8, 0 }, nil, false, IFF_PANEL, "IFF Code Wheel 1")
-F_100D:defineTumb("IFF_CODE_2", devices.IFF, 3028, 528, -1 / 8, { 7 / 8, 0 }, nil, false, IFF_PANEL, "IFF Code Wheel 2")
+F_100D:defineTumb("IFF_CODE_2", devices.IFF, 3028, 528, -1 / 8, { 3 / 8, 0 }, nil, false, IFF_PANEL, "IFF Code Wheel 2")
 F_100D:defineTumb("IFF_CODE_3", devices.IFF, 3030, 529, -1 / 8, { 7 / 8, 0 }, nil, false, IFF_PANEL, "IFF Code Wheel 3")
 F_100D:defineTumb("IFF_CODE_4", devices.IFF, 3032, 530, -1 / 8, { 7 / 8, 0 }, nil, false, IFF_PANEL, "IFF Code Wheel 4")
 F_100D:defineTumb("IFF_CODE_5", devices.IFF, 3034, 531, -1 / 8, { 7 / 8, 0 }, nil, false, IFF_PANEL, "IFF Code Wheel 5")
