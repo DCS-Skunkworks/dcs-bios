@@ -134,6 +134,11 @@ F_100D:define3PosTumb("DRAG_CHUTE", devices.BRAKES, 3001, 245, DRAG_CHUTE, "Drag
 
 -- External Load Emergency Jettison Handle
 
+local EMERG_JETTISON = "External Load Emergency Jettison Handle"
+
+F_100D:defineToggleSwitch("EMERG_JETTISON_LATCH", devices.WEAPONS, 3065, 169, EMERG_JETTISON, "Emergency Jettison Latch", { positions = CommonPositions.COVER })
+F_100D:defineToggleSwitch("EMERG_JETTISON_HANDLE", devices.WEAPONS, 3013, 170, EMERG_JETTISON, "Emergency Jettison Handle")
+
 -- Special Store Unlock Handle
 
 -- Landing Gear Emergency Lowering Handle
