@@ -208,10 +208,10 @@ F_100D:define3PosTumb("DRAG_CHUTE", devices.BRAKES, 3001, 245, DRAG_CHUTE, "Drag
 
 local CANOPY_MANUAL_RELEASE = "Canopy Internal Manual Emergency Release Handle"
 
-F_100D:definePushButton("CANOPY_MAN_REL_LEVER_OPEN", devices.CANOPY, 3008, 459, CANOPY_MANUAL_RELEASE, "Canopy Manual Release Button - push to open lever")
-F_100D:definePushButton("CANOPY_MAN_REL_LEVER_CLOSE", devices.CANOPY, 3009, 455, CANOPY_MANUAL_RELEASE, "Canopy Manual Release Lever - push to close lever")
-F_100D:definePushButton("CANOPY_MAN_REL_LEVER_PULL", devices.CANOPY, 3010, 456, CANOPY_MANUAL_RELEASE, "Canopy Manual Release Lever - pull to open canopy")
-F_100D:definePushButton("CANOPY_MAN_REL_PUSH_OPEN", devices.CANOPY, 3011, 457, CANOPY_MANUAL_RELEASE, "Push Canopy Up")
+F_100D:definePushButton("CANOPY_MANUAL_RELEASE_OPEN_HANDLE", devices.CANOPY, 3008, 459, CANOPY_MANUAL_RELEASE, "Open Canopy Release Handle")
+F_100D:definePushButton("CANOPY_MANUAL_RELEASE_CLOSE_HANDLE", devices.CANOPY, 3009, 455, CANOPY_MANUAL_RELEASE, "Close Canopy Release Handle")
+F_100D:definePushButton("CANOPY_MANUAL_RELEASE_SLIDE_CANOPY", devices.CANOPY, 3010, 456, CANOPY_MANUAL_RELEASE, "Slide Canopy Open")
+F_100D:definePushButton("CANOPY_MANUAL_RELEASE_LIFT_CANOPY", devices.CANOPY, 3011, 457, CANOPY_MANUAL_RELEASE, "Lift Canopy Up")
 
 -- IFF/SIF Control Panel
 
