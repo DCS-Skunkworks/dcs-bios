@@ -244,12 +244,12 @@ F_100D:define3PosTumb("LCP_PROBE_LIGHT", devices.LIGHTING, 3019, 450, LIGHT_CONT
 
 -- Navigation Computer
 
-local NAV_COMP = "Navigation Computer"
+local NAV_COMPUTER = "Navigation Computer"
 
-F_100D:defineToggleSwitch("NAV_CMP_BATORI_SHOW", devices.JET_COMPUTER, 3001, 430, NAV_COMP, "Jet Computer Show/Hide")
-F_100D:defineToggleSwitch("NAV_CMP_BATORI_FLIP", devices.JET_COMPUTER, 3003, 431, NAV_COMP, "Flip Jet Computer")
-F_100D:defineRotary("NAV_CMP_BATORI_NAV", devices.JET_COMPUTER, 3005, 432, NAV_COMP, "Navigation Card Adjust")
-F_100D:defineRotary("NAV_CMP_BATORI_DRIFT", devices.JET_COMPUTER, 3008, 433, NAV_COMP, "Drift Card Adjust")
+F_100D:defineToggleSwitch("NAV_COMPUTER_SHOW", devices.JET_COMPUTER, 3001, 430, NAV_COMP, "Navigation(Jet) Computer - Show/Hide")
+F_100D:defineToggleSwitch("NAV_COMPUTER_FLIP", devices.JET_COMPUTER, 3003, 431, NAV_COMP, "Navigation(Jet) Computer - Flip Sides")
+F_100D:defineRotary("NAV_COMPUTER_NAV", devices.JET_COMPUTER, 3005, 432, NAV_COMP, "Navigation(Jet) Computer -  Adjust Navigation Card")
+F_100D:defineRotary("NAV_COMPUTER_DRIFT", devices.JET_COMPUTER, 3008, 433, NAV_COMP, "Navigation(Jet) Computer -  Adjust Drift Card")
 
 -- Flight Control Emergency Hydraulic Pump Lever
 
