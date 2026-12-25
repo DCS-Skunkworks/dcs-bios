@@ -363,6 +363,13 @@ F_100D:defineToggleSwitch("STBY_INV_INST_SWITCH", devices.ELECTRICAL, 3013, 421,
 
 -- Navigation Computer
 
+local NAV_COMPUTER = "Navigation Computer"
+
+F_100D:defineToggleSwitch("NAV_COMPUTER_SHOW", devices.JET_COMPUTER, 3001, 430, NAV_COMPUTER, "Show/Hide")
+F_100D:defineToggleSwitch("NAV_COMPUTER_FLIP", devices.JET_COMPUTER, 3003, 431, NAV_COMPUTER, "Flip Sides")
+F_100D:defineRotary("NAV_COMPUTER_NAV", devices.JET_COMPUTER, 3005, 432, NAV_COMPUTER, "Adjust Navigation Card")
+F_100D:defineRotary("NAV_COMPUTER_DRIFT", devices.JET_COMPUTER, 3008, 433, NAV_COMPUTER, "Adjust Drift Card")
+
 -- Flight Control Emergency Hydraulic Pump Lever
 
 local FLT_EMRG_HYD_PUMP = "Flight Control Emergency Hydraulic Pump Lever"
