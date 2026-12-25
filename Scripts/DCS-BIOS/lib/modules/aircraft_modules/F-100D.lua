@@ -166,14 +166,7 @@ F_100D:defineToggleSwitch("STICK_RADAR_REJECT", devices.GUNSIGHT, 3025, 7, STICK
 F_100D:defineToggleSwitch("STICK_NWS_TOGGLE", devices.HYDRAULICS, 3010, 8, STICK, "NWS Toggle")
 F_100D:defineToggleSwitch("STICK_DAMPER_DISCONNECT", devices.FCS, 3001, 9, STICK, "Damper Emergency Disconnect")
 
-F_100D:defineToggleSwitch("STICK_TRIGGER_1ST", devices.WEAPONS, 3015, 6, STICK, "Trigger - 1st Detent")
-F_100D:defineToggleSwitch("STICK_TRIGGER_2ND", devices.WEAPONS, 3016, 6, STICK, "Trigger - 2nd Detent")
-F_100D:defineFloat("STICK_TRIGGER_DEBUG_READ", 6, { 0, 1 }, STICK, "Stick - Trigger Axis Readout")
---Trigger 1st and 2nd work, but not reliably
---could not get the Trigger as a single function to work with what I tried, so I temporarely added a Readout function, because the output of the single detent functions is not reliable
---F_100D:defineSetCommandTumb("STICK_TRIGGER", devices.WEAPONS, 3015, 6, 1 / 2, { 0, 1 }, nil, false, STICK, "Trigger", { positions = { "OFF", "1ST", "2ND" } }) doesnt work
---F_100D:define3PosTumb("STICK_TRIGGER", devices.WEAPONS, 3016, 6, STICK, "Trigger - 2nd Detent", { positions = { "OFF", "1ST", "2ND" } }) doesnt work
---F_100D:defineTumb("STICK_TRIGGER", devices.WEAPONS, 3015, 6, 1 / 2, { 0, 1 }, nil, false, STICK, "Trigger", { positions = { "OFF", "1ST", "2ND" } }) doesnt work
+F_100D:reserveIntValue(2)
 
 -- Rudder Pedals
 
