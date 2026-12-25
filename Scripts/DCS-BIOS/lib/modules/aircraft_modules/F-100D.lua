@@ -207,9 +207,9 @@ F_100D:defineSpringloaded_3PosTumb("ELEC_AC_GEN", devices.ELECTRICAL, 3009, 3009
 F_100D:defineToggleSwitch("ELEC_DC_GEN_COVER", devices.ELECTRICAL, 3003, 576, ELEC_PANEL, "DC Generator Cover", { positions = CommonPositions.COVER })
 F_100D:defineSpringloaded_3PosTumb("ELEC_DC_GEN", devices.ELECTRICAL, 3005, 3005, 577, ELEC_PANEL, "DC Generator Switch", { positions = { "ON", "OFF", "RESET" } })
 
-F_100D:definePushButton("ELEC_ENG_START_BUTTON", devices.ENGINE, 3010, 574, ELEC_PANEL, "Engine Starting and Ignition - START Button")
-F_100D:definePushButton("ELEC_ENG_STOP_BUTTON", devices.ENGINE, 3009, 573, ELEC_PANEL, "Engine Starting and Ignition - STOP Button")
-F_100D:defineFloat("ELEC_ENG_START_LIGHT", 575, { 0, 1 }, ELEC_PANEL, "Engine Starting and Ignition - START Light (red)")
+F_100D:definePushButton("ELEC_STARTER_ENG_IGNITION_START_BUTTON", devices.ENGINE, 3010, 574, ELEC_PANEL, "Starter Engine Ignition - START Button")
+F_100D:definePushButton("ELEC_STARTER_ENG_IGNITION_STOP_BUTTON", devices.ENGINE, 3009, 573, ELEC_PANEL, "Starter Engine Ignition - STOP Button")
+F_100D:defineFloat("ELEC_STARTER_ENG_IGNITION_LIGHT", 575, { 0, 1 }, ELEC_PANEL, "Starter Engine Ignition - Light (red)")
 
 -- Oxygen Regulator Control Panel
 
