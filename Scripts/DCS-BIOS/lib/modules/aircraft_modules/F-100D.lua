@@ -289,6 +289,36 @@ F_100D:definePushButton("CANOPY_JETT_HANDLE", devices.CANOPY, 3007, 540, CANOPY_
 
 -- IFF/SIF Control Panel
 
+local IFF_PANEL = "IFF/SIF Control Panel"
+
+F_100D:defineMultipositionSwitch("IFF_CODE", devices.IFF, 3001, 512, 4, 0.1, IFF_PANEL, "IFF Code Selector", { positions = { "HOLD", "A", "B", "ZERO" } })
+F_100D:definePushButton("IFF_CODE_LIFT", devices.IFF, 3002, 510, IFF_PANEL, "IFF Code Selector Lift")
+F_100D:defineMultipositionSwitch("IFF_MASTER", devices.IFF, 3016, 519, 5, 0.1, IFF_PANEL, "IFF Master", { positions = { "OFF", "STBY", "LOW", "NORM", "EMER" } })
+F_100D:definePushButton("IFF_MASTER_LIFT", devices.IFF, 3017, 511, IFF_PANEL, "IFF Master Lift")
+
+F_100D:definePushButton("IFF_REPLY_LIGHT_PRESS", devices.IFF, 3004, 513, IFF_PANEL, "IFF Reply Light Press-To-Test")
+F_100D:definePotentiometer("IFF_REPLY_LIGHT_DIM", devices.IFF, 3005, 514, { 0, 1 }, IFF_PANEL, "IFF Reply Light Dimmer")
+F_100D:defineFloat("IFF_REPLY_LIGHT", 515, { 0, 1 }, IFF_PANEL, "IFF Reply Light (green)")
+F_100D:definePushButton("IFF_TEST_LIGHT_PRESS", devices.IFF, 3008, 516, IFF_PANEL, "IFF Test Light Press-To-Test")
+F_100D:definePotentiometer("IFF_TEST_LIGHT_DIM", devices.IFF, 3009, 517, { 0, 1 }, IFF_PANEL, "IFF Test Light Dimmer")
+F_100D:defineFloat("IFF_TEST_LIGHT", 518, { 0, 1 }, IFF_PANEL, "IFF Test Light (green)")
+
+F_100D:define3PosTumb("IFF_AUDIO", devices.IFF, 3019, 520, IFF_PANEL, "IFF Audio", { positions = { "LIGHT", "OUT", "AUDIO" } })
+F_100D:define3PosTumb("IFF_M1", devices.IFF, 3020, 521, IFF_PANEL, "IFF M1", { positions = { "OUT", "ON", "TEST" } })
+F_100D:define3PosTumb("IFF_M2", devices.IFF, 3021, 522, IFF_PANEL, "IFF M2", { positions = { "OUT", "ON", "TEST" } })
+F_100D:define3PosTumb("IFF_M3", devices.IFF, 3022, 523, IFF_PANEL, "IFF M3", { positions = { "OUT", "ON", "TEST" } })
+F_100D:define3PosTumb("IFF_MC", devices.IFF, 3023, 524, IFF_PANEL, "IFF MC", { positions = { "OUT", "ON", "TEST" } })
+F_100D:define3PosTumb("IFF_RAD", devices.IFF, 3024, 525, IFF_PANEL, "IFF Radio", { positions = { "MON", "OUT", "TEST" } })
+
+F_100D:defineToggleSwitch("IFF_MODE_4", devices.IFF, 3025, 526, IFF_PANEL, "IFF Mode 4", { positions = { "OUT", "ON" } })
+F_100D:defineTumb("IFF_CODE_1", devices.IFF, 3026, 527, -1 / 8, { 7 / 8, 0 }, nil, false, IFF_PANEL, "IFF Code Wheel 1")
+F_100D:defineTumb("IFF_CODE_2", devices.IFF, 3028, 528, -1 / 8, { 3 / 8, 0 }, nil, false, IFF_PANEL, "IFF Code Wheel 2")
+F_100D:defineTumb("IFF_CODE_3", devices.IFF, 3030, 529, -1 / 8, { 7 / 8, 0 }, nil, false, IFF_PANEL, "IFF Code Wheel 3")
+F_100D:defineTumb("IFF_CODE_4", devices.IFF, 3032, 530, -1 / 8, { 7 / 8, 0 }, nil, false, IFF_PANEL, "IFF Code Wheel 4")
+F_100D:defineTumb("IFF_CODE_5", devices.IFF, 3034, 531, -1 / 8, { 7 / 8, 0 }, nil, false, IFF_PANEL, "IFF Code Wheel 5")
+F_100D:defineTumb("IFF_CODE_6", devices.IFF, 3036, 532, -1 / 8, { 7 / 8, 0 }, nil, false, IFF_PANEL, "IFF Code Wheel 6")
+F_100D:define3PosTumb("IFF_IDENT", devices.IFF, 3038, 533, IFF_PANEL, "IFF Ident", { positions = { "MIC", "OUT", "IDENT" } })
+
 -- Radio Compass Control Panel
 
 local ADF_PANEL = "Radio Compass Control Panel"
