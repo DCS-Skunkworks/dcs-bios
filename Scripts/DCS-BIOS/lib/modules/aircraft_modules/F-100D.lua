@@ -279,6 +279,15 @@ local OXY_LITERS_GAUGE = "Liquid Oxygen Gauge"
 
 F_100D:defineFloat("OXY_LITERS", 425, { 0, 1 }, OXY_LITERS_GAUGE, "Liquid Oxygen Gauge")
 
+-- Canopy Internal Manual Emergency Release Handle
+
+local CANOPY_MANUAL_RELEASE = "Canopy Internal Manual Emergency Release Handle"
+
+F_100D:definePushButton("CANOPY_MANUAL_RELEASE_OPEN_HANDLE", devices.CANOPY, 3008, 459, CANOPY_MANUAL_RELEASE, "Open Canopy Release Handle")
+F_100D:definePushButton("CANOPY_MANUAL_RELEASE_CLOSE_HANDLE", devices.CANOPY, 3009, 455, CANOPY_MANUAL_RELEASE, "Close Canopy Release Handle")
+F_100D:definePushButton("CANOPY_MANUAL_RELEASE_SLIDE_CANOPY", devices.CANOPY, 3010, 456, CANOPY_MANUAL_RELEASE, "Slide Canopy Open")
+F_100D:definePushButton("CANOPY_MANUAL_RELEASE_LIFT_CANOPY", devices.CANOPY, 3011, 457, CANOPY_MANUAL_RELEASE, "Lift Canopy Up")
+
 -- Canopy Alternate Emergency Jettison Handle
 
 local CANOPY_ALT_JETT = "Canopy Alternate Emergency Jettison Handle"
