@@ -145,6 +145,10 @@ F_100D:define3PosTumb("DRAG_CHUTE", devices.BRAKES, 3001, 245, DRAG_CHUTE, "Drag
 
 -- TRP Timer
 
+local TRP_TIMER = "TRP Timer"
+
+F_100D:definePotentiometer("TRP_TIMER", devices.LABS, 3001, 146, { 0, 1 }, TRP_TIMER, "LABS Pullup Timer")
+
 -- LADD Release Timer
 
 -- Foot Warmer
