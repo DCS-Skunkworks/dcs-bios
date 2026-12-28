@@ -141,6 +141,18 @@ F_100D:define3PosTumb("DRAG_CHUTE", devices.BRAKES, 3001, 245, DRAG_CHUTE, "Drag
 -- Center Pedestal
 -- DCU 9/A In-Flight Control Tester Panel
 
+local DCU9A = "DCU 9/A In-Flight Control Tester Panel"
+
+F_100D:defineToggleSwitch("DCU9A_LOCK", devices.DCU9A, 3003, 131, DCU9A, "DCU 9/A - Lock Switch", { positions = { "OS", "SGA" } })
+F_100D:defineMultipositionSwitch("DCU9A_MODE", devices.DCU9A, 3001, 130, 4, 0.1, DCU9A, "DCU 9/A - Mode Selector", { positions = { "OFF", "SAFE", "GND", "AIR" } })
+
+F_100D:definePushButton("DCU9A_WARN_LIGHT_PRESS_TO_TEST", devices.DCU9A, 3008, 133, DCU9A, "DCU 9/A - Warning Light Press-To-Test")
+F_100D:definePotentiometer("DCU9A_WARN_LIGHT_DIM", devices.DCU9A, 3009, 134, { 0, 1 }, DCU9A, "DCU 9/A - Warning Light Dimmer")
+F_100D:defineFloat("DCU9A_WARN_LIGHT", 135, { 0, 1 }, DCU9A, "DCU 9/A - Warning Light (green)")
+
+F_100D:definePotentiometer("DCU9A_DIMMER_KNOB", devices.DCU9A, 3005, 132, { 0, 1 }, DCU9A, "DCU 9/A - Dimmer")
+F_100D:definePushButton("DCU9A_LAMP_TEST", devices.DCU9A, 3004, 136, DCU9A, "DCU 9/A - Lamp Test Switch")
+
 -- Drop Tank Panel
 
 -- TRP Timer
