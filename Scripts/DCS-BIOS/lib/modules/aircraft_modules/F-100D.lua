@@ -145,7 +145,7 @@ F_100D:define3PosTumb("DRAG_CHUTE", devices.BRAKES, 3001, 245, DRAG_CHUTE, "Drag
 
 -- TRP Timer
 
-local TRP_TIMER = "TRP Timer"
+-- LADD Release Timer
 
 local LADD_TIMER = "LADD Release Timer"
 
