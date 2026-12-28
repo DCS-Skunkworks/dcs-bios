@@ -151,6 +151,10 @@ F_100D:definePotentiometer("TRP_TIMER", devices.LABS, 3001, 146, { 0, 1 }, TRP_T
 
 -- LADD Release Timer
 
+local LADD_TIMER = "LADD Release Timer"
+
+F_100D:definePotentiometer("LADD_TIMER", devices.LABS, 3004, 145, { 0, 1 }, LADD_TIMER, "LABS Release Timer")
+
 -- Foot Warmer
 
 -- Seat
