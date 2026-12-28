@@ -7,7 +7,7 @@
 --- @field deprecated DeprecatedAttributes? deprecation information for the control
 
 --- @class LedAttributes: BaseControlAttributes
---- @field color string? the color of the LED
+--- @field color Color? the color of the LED
 
 --- @class SwitchAttributes: BaseControlAttributes
 --- @field positions string[]? the names of each position of the control

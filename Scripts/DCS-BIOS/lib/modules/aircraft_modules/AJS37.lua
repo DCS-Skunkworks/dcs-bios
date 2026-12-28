@@ -2,6 +2,7 @@ module("AJS37", package.seeall)
 
 local ActionArgument = require("Scripts.DCS-BIOS.lib.modules.documentation.ActionArgument")
 local ActionInput = require("Scripts.DCS-BIOS.lib.modules.documentation.ActionInput")
+local Color = require("Scripts.DCS-BIOS.lib.modules.Color")
 local Control = require("Scripts.DCS-BIOS.lib.modules.documentation.Control")
 local ControlType = require("Scripts.DCS-BIOS.lib.modules.documentation.ControlType")
 local Functions = require("Scripts.DCS-BIOS.lib.common.Functions")
@@ -705,14 +706,14 @@ AJS37:defineString("TRANSPONDER_CODE", function(dev0)
 	return thousands .. hundreds .. tens .. ones
 end, 4, IK, "Transponder Code")
 
-AJS37:defineGatedIndicatorLight("TRANSPONDER_ANSWER_LIGHT", 3562, 0.5, nil, IK, "Svar Lamp", { color = "green" })
-AJS37:defineGatedIndicatorLight("TRANSPONDER_ERROR_LIGHT", 3563, 0.5, nil, IK, "Fel Lamp", { color = "red" })
-AJS37:defineGatedIndicatorLight("TRANSPONDER_IK_LIGHT", 3566, 0.5, nil, IK, "IK Lamp", { color = "orange" })
+AJS37:defineGatedIndicatorLight("TRANSPONDER_ANSWER_LIGHT", 3562, 0.5, nil, IK, "Svar Lamp", { color = Color.GREEN })
+AJS37:defineGatedIndicatorLight("TRANSPONDER_ERROR_LIGHT", 3563, 0.5, nil, IK, "Fel Lamp", { color = Color.RED })
+AJS37:defineGatedIndicatorLight("TRANSPONDER_IK_LIGHT", 3566, 0.5, nil, IK, "IK Lamp", { color = Color.ORANGE })
 
 local FK = "FK"
 
-AJS37:defineGatedIndicatorLight("FK_GREEN_LIGHT", 3567, 0.5, nil, FK, "FK Green Lamp", { color = "green" })
-AJS37:defineGatedIndicatorLight("FK_RED_LIGHT", 3568, 0.04, nil, FK, "FK Red Lamp", { color = "red" })
+AJS37:defineGatedIndicatorLight("FK_GREEN_LIGHT", 3567, 0.5, nil, FK, "FK Green Lamp", { color = Color.GREEN })
+AJS37:defineGatedIndicatorLight("FK_RED_LIGHT", 3568, 0.04, nil, FK, "FK Red Lamp", { color = Color.RED })
 
 AJS37:defineToggleSwitch("GEAR_HANDLE_INTERLOCK", devices.FLIGHT_DATA_UNIT, 3806, 3460, "Flight Data Unit", "Gear Handle Interlock Disconnect")
 
