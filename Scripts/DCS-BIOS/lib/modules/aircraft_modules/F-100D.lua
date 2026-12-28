@@ -151,6 +151,18 @@ F_100D:define3PosTumb("DRAG_CHUTE", devices.BRAKES, 3001, 245, DRAG_CHUTE, "Drag
 
 -- Seat
 
+local SEAT = "Seat"
+
+F_100D:defineToggleSwitch("SEAT_EJECTION_PIN", devices.CANOPY, 3012, 543, SEAT, "Ejection Seat Safety Pin", { positions = { "IN", "OUT" } })
+F_100D:defineToggleSwitch("SEAT_EJECTION_ARM_RIGHT", devices.CANOPY, 3014, 546, SEAT, "Ejection Seat - Arm Right Handle", { positions = { "SAFE", "ARM" } })
+F_100D:defineToggleSwitch("SEAT_EJECTION_ARM_LEFT", devices.CANOPY, 3015, 547, SEAT, "Ejection Seat - Arm Left Handle", { positions = { "SAFE", "ARM" } })
+F_100D:defineToggleSwitch("SEAT_EJECTION_PULL_RIGHT", devices.CANOPY, 3016, 545, SEAT, "Ejection Seat - Pull Right Handle to EJECT!!!", { positions = { "DOWN", "EJECT!!!" } })
+F_100D:defineToggleSwitch("SEAT_EJECTION_PULL_LEFT", devices.CANOPY, 3017, 545, SEAT, "Ejection Seat - Pull Left Handle to EJECT!!!", { positions = { "DOWN", "EJECT!!!" } })
+
+F_100D:defineSpringloaded_3PosTumb("SEAT_MOVE", devices.CANOPY, 3018, 3018, 805, SEAT, "Ejection Seat - Move", { positions = { "UP", "MIDDLE", "DOWN" } })
+F_100D:defineToggleSwitch("SEAT_ARMREST_LEFT", devices.CANOPY, 3025, 807, SEAT, "Seat Armrest Left")
+F_100D:defineToggleSwitch("SEAT_ARMREST_RIGHT", devices.CANOPY, 3027, 808, SEAT, "Seat Armrest Right")
+
 -- Stick
 
 local STICK = "Stick"
