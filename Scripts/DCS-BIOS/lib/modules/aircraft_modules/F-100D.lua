@@ -162,7 +162,7 @@ F_100D:defineToggleSwitch("SEAT_EJECTION_PULL_LEFT", devices.CANOPY, 3017, 545, 
 F_100D:defineSpringloaded_3PosTumb("SEAT_MOVE", devices.CANOPY, 3018, 3018, 805, SEAT, "Ejection Seat - Move", { positions = { "UP", "MIDDLE", "DOWN" } })
 F_100D:defineToggleSwitch("SEAT_ARMREST_LEFT", devices.CANOPY, 3025, 807, SEAT, "Seat Armrest Left")
 F_100D:defineToggleSwitch("SEAT_ARMREST_RIGHT", devices.CANOPY, 3027, 808, SEAT, "Seat Armrest Right")
-F_100D:defineFloat("SEAT_POSITION", 806, { 0, 1 }, SEAT, "Seat Position")
+F_100D:defineFloat("SEAT_HEIGHT", 806, { 0, 1 }, SEAT, "Seat Height")
 
 -- Stick
 
