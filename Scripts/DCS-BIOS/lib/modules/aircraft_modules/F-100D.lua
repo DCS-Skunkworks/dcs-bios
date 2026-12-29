@@ -502,6 +502,21 @@ F_100D:defineToggleSwitch("RIGHT_AFT_CB_BAE", devices.ELECTRICAL, 3123, 787, RIG
 
 -- Exterior Lights
 
+local EXTERIOR_LIGHTS = "Exterior Lights"
+
+F_100D:defineFloatFromDrawArgument("EXT_LIGHT_POSITION_WINGS", 190, EXTERIOR_LIGHTS, "Wing Position Lights (multi)")
+F_100D:defineFloatFromDrawArgument("EXT_LIGHT_POSITION_TOP", 191, EXTERIOR_LIGHTS, "Top Position Light (white)")
+F_100D:defineFloatFromDrawArgument("EXT_LIGHT_POSITION_TAIL_WHITE", 192, EXTERIOR_LIGHTS, "White Tail Position Light (white)")
+F_100D:defineFloatFromDrawArgument("EXT_LIGHT_POSITION_TAIL_RED", 193, EXTERIOR_LIGHTS, "Red Tail Position Light (red)")
+F_100D:defineFloatFromDrawArgument("EXT_LIGHT_BEACON", 195, EXTERIOR_LIGHTS, "Beacon Light (red)")
+F_100D:defineFloatFromDrawArgument("EXT_LIGHT_BEACON_ROT", 194, EXTERIOR_LIGHTS, "Beacon Light Rotation")
+F_100D:defineFloatFromDrawArgument("EXT_LIGHT_RECOGNITION", 196, EXTERIOR_LIGHTS, "Recognition Lights (white)")
+
+F_100D:defineFloatFromDrawArgument("EXT_LIGHT_LANDING", 208, EXTERIOR_LIGHTS, "Landing Lights (white)")
+
+F_100D:defineFloatFromDrawArgument("EXT_LIGHT_REFUEL_PROBE_TIP", 211, EXTERIOR_LIGHTS, "Refuel Probe Tip Light (white)")
+F_100D:defineFloatFromDrawArgument("EXT_LIGHT_REFUEL_PROBE", 212, EXTERIOR_LIGHTS, "Refuel Probe Light (white)")
+
 -- Exterior Model
 
 -- Radios
