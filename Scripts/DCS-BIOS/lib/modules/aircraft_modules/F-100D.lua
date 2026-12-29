@@ -516,4 +516,6 @@ F_100D:defineToggleSwitch("RIGHT_AFT_CB_BAE", devices.ELECTRICAL, 3123, 787, RIG
 
 -- Radios
 
+F_100D:defineReadWriteRadio("RADIO_COMMAND", 4, 6, 2, 10000, "Command Radio")
+
 return F_100D
