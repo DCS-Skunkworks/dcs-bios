@@ -151,7 +151,7 @@ F_100D:define3PosTumb("DRAG_CHUTE", devices.BRAKES, 3001, 245, DRAG_CHUTE, "Drag
 
 local FOOT_WARMER = "Foot Warmer"
 
-F_100D:defineToggleSwitch("FOOT_WARMER", devices.ECS, 3020, 290, FOOT_WARMER, "Foot Warmer Handle")
+F_100D:defineToggleSwitchManualRange("FOOT_WARMER", devices.ECS, 3020, 290, { 1, 0 }, FOOT_WARMER, "Foot Warmer Handle")
 
 -- Seat
 
