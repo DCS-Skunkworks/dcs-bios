@@ -155,6 +155,12 @@ F_100D:definePushButton("DCU9A_LAMP_TEST", devices.DCU9A, 3004, 136, DCU9A, "DCU
 
 -- Drop Tank Panel
 
+local DROP_TANK_PANEL = "Drop Tank Panel"
+
+F_100D:defineFloat("DROP_TANK_FUEL_R", 140, { 0, 1 }, DROP_TANK_PANEL, "Drop Tank - Content R")
+F_100D:defineFloat("DROP_TANK_FUEL_L", 141, { 0, 1 }, DROP_TANK_PANEL, "Drop Tank - Content L")
+F_100D:definePushButton("DROP_TANK_GAUGE_TEST", devices.FUEL, 3020, 142, DROP_TANK_PANEL, "Drop Tank - Fuel Gauge Press-To-Test")
+
 -- TRP Timer
 
 local TRP_TIMER = "TRP Timer"
