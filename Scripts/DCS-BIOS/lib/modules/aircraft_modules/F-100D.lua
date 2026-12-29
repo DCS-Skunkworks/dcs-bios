@@ -498,6 +498,14 @@ F_100D:defineToggleSwitch("RIGHT_AFT_CB_BAE", devices.ELECTRICAL, 3123, 787, RIG
 -- General
 -- Interior Lights
 
+local INTERIOR_LIGHTS = "Interior Lights"
+
+F_100D:defineFloat("INT_LIGHT_CONSOLE_FLOOD", 590, { 0, 1 }, INTERIOR_LIGHTS, "Console Flood Lights (red)")
+F_100D:defineFloat("INT_LIGHT_CONSOLE_BACKLIGHT", 591, { 0, 1 }, INTERIOR_LIGHTS, "Console Backlight (red)")
+F_100D:defineFloat("INT_LIGHT_THUNDERSTORM", 592, { 0, 1 }, INTERIOR_LIGHTS, "Thunderstorm Lights (white)")
+F_100D:defineFloat("INT_LIGHT_INSTRUMENT_FLOOD", 593, { 0, 1 }, INTERIOR_LIGHTS, "Instrument Flood Lights (red)")
+F_100D:defineFloat("INT_LIGHT_INSTRUMENT_BACKLIGHT", 594, { 0, 1 }, INTERIOR_LIGHTS, "Instrument Backlight (red)")
+
 -- Interior Model
 
 -- Exterior Lights
