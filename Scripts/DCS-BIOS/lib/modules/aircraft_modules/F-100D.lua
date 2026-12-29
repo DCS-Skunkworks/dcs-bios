@@ -504,6 +504,55 @@ F_100D:defineToggleSwitch("RIGHT_AFT_CB_BAE", devices.ELECTRICAL, 3123, 787, RIG
 
 -- Exterior Model
 
+local EXTERIOR_MODEL = "Exterior Model"
+
+F_100D:defineFloatFromDrawArgument("EXT_GEAR_NOSE_DEPLOY", 0, EXTERIOR_MODEL, "Nose Gear Deployment")
+F_100D:defineFloatFromDrawArgument("EXT_GEAR_NOSE_COMPRESSION", 1, EXTERIOR_MODEL, "Nose Gear Strut Compression")
+F_100D:defineFullRangeFloatFromExternalDrawArgument("EXT_GEAR_NOSE_ROT", 2, EXTERIOR_MODEL, "Nose Gear Rotation")
+
+F_100D:defineFloatFromDrawArgument("EXT_GEAR_R_DEPLOY", 3, EXTERIOR_MODEL, "Right Gear Deployment")
+F_100D:defineFloatFromDrawArgument("EXT_GEAR_R_COMPRESSION", 4, EXTERIOR_MODEL, "Right Gear Strut Compression")
+F_100D:defineFloatFromDrawArgument("EXT_GEAR_L_DEPLOY", 5, EXTERIOR_MODEL, "Left Gear Deployment")
+F_100D:defineFloatFromDrawArgument("EXT_GEAR_L_COMPRESSION", 6, EXTERIOR_MODEL, "Left Gear Strut Compression")
+
+F_100D:defineFloatFromDrawArgument("EXT_FLAP_R", 9, EXTERIOR_MODEL, "Right Flap")
+F_100D:defineFloatFromDrawArgument("EXT_FLAP_L", 10, EXTERIOR_MODEL, "Left Flap")
+F_100D:defineFullRangeFloatFromExternalDrawArgument("EXT_AILERON_R", 11, EXTERIOR_MODEL, "Right Aileron")
+F_100D:defineFullRangeFloatFromExternalDrawArgument("EXT_AILERON_L", 12, EXTERIOR_MODEL, "Left Aileron")
+F_100D:defineFullRangeFloatFromExternalDrawArgument("EXT_ELEVATOR_R", 15, EXTERIOR_MODEL, "Right Elevator")
+F_100D:defineFullRangeFloatFromExternalDrawArgument("EXT_ELEVATOR_L", 16, EXTERIOR_MODEL, "Left Elevator")
+F_100D:defineFullRangeFloatFromExternalDrawArgument("EXT_RUDDER", 17, EXTERIOR_MODEL, "Rudder")
+
+F_100D:defineBitFromDrawArgument("EXT_CHOCKS", 23, EXTERIOR_MODEL, "Wheel Chocks")
+F_100D:defineBitFromDrawArgument("EXT_PITOT_FOLD", 24, EXTERIOR_MODEL, "Pitot Tube Fold")
+F_100D:defineFloatFromDrawArgument("EXT_HOOK", 25, EXTERIOR_MODEL, "Tail Hook")
+
+F_100D:defineFloatFromDrawArgument("EXT_AFTERBURNER", 29, EXTERIOR_MODEL, "Afterburner")
+
+F_100D:defineFloatFromDrawArgument("EXT_CHUTE_DEPLOY", 35, EXTERIOR_MODEL, "Chute Deploy")
+F_100D:defineFullRangeFloatFromExternalDrawArgument("EXT_CHUTE_Y", 36, EXTERIOR_MODEL, "Chute Position (Y-Axis)")
+F_100D:defineFullRangeFloatFromExternalDrawArgument("EXT_CHUTE_X", 37, EXTERIOR_MODEL, "Chute Position (X-Axis)")
+
+F_100D:defineFloatFromDrawArgument("EXT_ENGINE_NOZZLE", 90, EXTERIOR_MODEL, "Engine Nozzle")
+
+F_100D:defineFloatFromDrawArgument("EXT_GEAR_R_DOOR", 115, EXTERIOR_MODEL, "Right Gear Door")
+F_100D:defineFloatFromDrawArgument("EXT_GEAR_L_DOOR", 116, EXTERIOR_MODEL, "Left Gear Door")
+F_100D:defineFloatFromDrawArgument("EXT_GEAR_NOSE_DOOR", 117, EXTERIOR_MODEL, "Nose Gear Door")
+
+F_100D:defineFloatFromDrawArgument("EXT_SLAT_RI", 130, EXTERIOR_MODEL, "Right Inner Slats")
+F_100D:defineFloatFromDrawArgument("EXT_SLAT_RO", 131, EXTERIOR_MODEL, "Right Outer Slats")
+F_100D:defineFloatFromDrawArgument("EXT_SLAT_LI", 130, EXTERIOR_MODEL, "Left Inner Slats")
+F_100D:defineFloatFromDrawArgument("EXT_SLAT_LO", 131, EXTERIOR_MODEL, "Left Outer Slats")
+
+F_100D:defineFloatFromDrawArgument("EXT_SPEEDBRAKE", 182, EXTERIOR_MODEL, "Speedbrake")
+
+F_100D:defineFloatFromDrawArgument("EXT_LANDING_LIGHT", 419, EXTERIOR_MODEL, "Landing Lights Position")
+
+F_100D:defineFloatFromDrawArgument("EXT_RAT_DOOR", 700, EXTERIOR_MODEL, "RAT Door")
+F_100D:defineFloatFromDrawArgument("EXT_RAT_BLADES", 701, EXTERIOR_MODEL, "RAT Blades")
+
+F_100D:defineFloatFromDrawArgument("EXT_TAIL_SKID", 706, EXTERIOR_MODEL, "Tail Skid Plate")
+
 -- Radios
 
 return F_100D
