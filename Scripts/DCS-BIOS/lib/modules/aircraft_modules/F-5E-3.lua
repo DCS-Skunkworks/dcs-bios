@@ -324,8 +324,8 @@ F_5E_3:defineFloat("AI_BANK", 30, { -1, 1 }, "Gauges", "Attitude Indicator Bank"
 F_5E_3:defineFloat("AI_OFF_FLAG", 149, { 0, 1 }, "Gauges", "Attitude Indicator OFF Flag")
 
 -- Horizontal Situation Indicator
-F_5E_3:defineVariableStepTumb("HSI_HDG_KNOB", 33, 3001, 271, 1.0, "HSI", "HSI Heading Set Knob")
-F_5E_3:defineVariableStepTumb("HSI_CRS_KNOB", 33, 3002, 272, 1.0, "HSI", "HSI Course Set Knob")
+F_5E_3:defineRotary("HSI_HDG_KNOB", 33, 3001, 271, "HSI", "HSI Heading Set Knob")
+F_5E_3:defineRotary("HSI_CRS_KNOB", 33, 3002, 272, "HSI", "HSI Course Set Knob")
 F_5E_3:defineFloat("HSI_CRS", 35, { 0, 1 }, "Gauges", "HSI Course Arrow")
 F_5E_3:defineFloat("HSI_HDG", 144, { 0, 1 }, "Gauges", "HSI Heading Mark")
 F_5E_3:defineFloat("HSI_COMP", 32, { 0, 1 }, "Gauges", "HSI Compass Card")

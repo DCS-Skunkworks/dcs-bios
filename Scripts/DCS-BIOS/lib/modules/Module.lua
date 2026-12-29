@@ -112,39 +112,6 @@ function Module:defineGaugeValue(identifier, arg_number, output_range, category,
 	return control
 end
 
---- Adds an infitely-looping rotary, like an encoder, with a multiplier for the variable step
---- @param identifier string the unique identifier for the control
---- @param device_id integer the dcs device id
---- @param command integer the dcs command
---- @param arg_number integer the dcs argument number
---- @param step_multiplier number the amount to multiply the variable step by when applying an input
---- @param category string the category in which the control should appear
---- @param description string additional information about the control
---- @param attributes SwitchAttributes? additional control attributes
---- @return Control control the control which was added to the module
-function Module:defineVariableStepTumb(identifier, device_id, command, arg_number, step_multiplier, category, description, attributes)
-	local max_value = 65535
-	self:addInputProcessor(identifier, function(value)
-		local delta = tonumber(value) / max_value * step_multiplier
-		GetDevice(device_id):performClickableAction(command, delta)
-	end)
-
-	local alloc = self:allocateInt(max_value, identifier)
-
-	local control = Control:new(category, ControlType.variable_step_dial, identifier, description, {
-		VariableStepInput:new(3200, max_value, description),
-	}, {
-		IntegerOutput:new(alloc, Suffix.none, "rotation of the knob (not the value being manipulated!)"),
-	}, nil, ControlAttributeDocumentation.from_switch_attributes(attributes))
-	self:addControl(control)
-
-	self:addExportHook(function(dev0)
-		alloc:setValue(dev0:get_argument_value(arg_number) * max_value)
-	end)
-
-	return control
-end
-
 --- @private
 --- Defines a gauge from floating-point data with limits
 --- @param identifier string the unique identifier for the control
