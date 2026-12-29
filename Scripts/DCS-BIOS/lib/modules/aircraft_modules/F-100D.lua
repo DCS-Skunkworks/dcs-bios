@@ -169,6 +169,10 @@ F_100D:definePotentiometer("LADD_TIMER", devices.LABS, 3004, 145, { 0, 1 }, LADD
 
 -- Foot Warmer
 
+local FOOT_WARMER = "Foot Warmer"
+
+F_100D:defineToggleSwitchManualRange("FOOT_WARMER", devices.ECS, 3020, 290, { 1, 0 }, FOOT_WARMER, "Foot Warmer Handle")
+
 -- Seat
 
 -- Stick
