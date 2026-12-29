@@ -500,6 +500,12 @@ F_100D:defineToggleSwitch("RIGHT_AFT_CB_BAE", devices.ELECTRICAL, 3123, 787, RIG
 
 -- Interior Model
 
+local INTERIOR_MODEL = "Interior Model"
+
+F_100D:defineFloat("INTERIOR_MODEL_GLASS_BREAKER", 850, { -1, 1 }, INTERIOR_MODEL, "Glass Breaker Ring")
+F_100D:defineFloat("INTERIOR_MODEL_CANOPY_POSTION", 260, { 0, 1 }, INTERIOR_MODEL, "Canopy Position")
+F_100D:definePotentiometer("INTERIOR_MODEL_MIRROR_POS", devices.CANOPY, 3019, 995, { 0, 1 }, INTERIOR_MODEL, "Mirror Position")
+
 -- Exterior Lights
 
 -- Exterior Model
