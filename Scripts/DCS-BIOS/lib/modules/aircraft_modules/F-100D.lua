@@ -145,8 +145,8 @@ F_100D:define3PosTumb("DRAG_CHUTE", devices.BRAKES, 3001, 245, DRAG_CHUTE, "Drag
 
 local DROP_TANK_PANEL = "Drop Tank Panel"
 
-F_100D:defineFloat("DROP_TANK_FUEL_R", 140, { -1, 1 }, DROP_TANK_PANEL, "Drop Tank - Content R")
-F_100D:defineFloat("DROP_TANK_FUEL_L", 141, { -1, 1 }, DROP_TANK_PANEL, "Drop Tank - Content L")
+F_100D:defineFloat("DROP_TANK_FUEL_R", 140, { 0, 1 }, DROP_TANK_PANEL, "Drop Tank - Content R")
+F_100D:defineFloat("DROP_TANK_FUEL_L", 141, { 0, 1 }, DROP_TANK_PANEL, "Drop Tank - Content L")
 F_100D:definePushButton("DROP_TANK_GAUGE_TEST", devices.FUEL, 3020, 142, DROP_TANK_PANEL, "Drop Tank - Fuel Gauge Press-To-Test")
 
 -- TRP Timer
