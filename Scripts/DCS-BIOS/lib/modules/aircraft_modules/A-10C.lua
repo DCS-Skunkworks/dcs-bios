@@ -889,8 +889,8 @@ A_10C:defineToggleSwitch("FIRE_APU_PULL", 50, 3002, 103, "Glare Shield", "APU Fi
 A_10C:defineToggleSwitch("FIRE_RENG_PULL", 50, 3003, 104, "Glare Shield", "Right Engine Fire T-Handle")
 A_10C:define3PosTumb("FIRE_EXT_DISCH", 50, 3004, 105, "Glare Shield", "Fire Extinguisher Discharge", { positions = { "Left", "Off", "Right" } })
 
-A_10C:defineVariableStepTumb("HSI_CRS_KNOB", 45, 3002, 44, 1.0, "HSI", "Course Select Knob")
-A_10C:defineVariableStepTumb("HSI_HDG_KNOB", 45, 3001, 45, 1.0, "HSI", "Heading Select Knob")
+A_10C:defineRotary("HSI_CRS_KNOB", 45, 3002, 44, "HSI", "Course Select Knob")
+A_10C:defineRotary("HSI_HDG_KNOB", 45, 3001, 45, "HSI", "Heading Select Knob")
 
 A_10C:definePotentiometer("ADI_PITCH_TRIM", 47, 3001, 22, { -0.5, 0.5 }, "ADI", "ADI Pitch Trim")
 
