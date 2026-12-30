@@ -1,5 +1,6 @@
 module("La7", package.seeall)
 
+local Color = require("Scripts.DCS-BIOS.lib.modules.Color")
 local CommonPositions = require("Scripts.DCS-BIOS.lib.modules.CommonPositions")
 local Module = require("Scripts.DCS-BIOS.lib.modules.Module")
 
@@ -80,11 +81,11 @@ La7:defineFloat("BRAKE_PRESSURE_R", 20, { 0, 1 }, BRAKES, "Right Wheel Brake Pre
 local GEAR = "Gear"
 
 La7:define3PosTumb("GEAR_LEVER", devices.COMMON_SYSTEM, 3021, 21, GEAR, "Gear Lever", { positions = { "DOWN", "OFF", "UP" } })
-La7:defineGatedIndicatorLight("GEAR_RETRACTED_L", 30, 0.1, nil, GEAR, "Left Gear Retracted Light", { color = "red" })
-La7:defineGatedIndicatorLight("GEAR_RETRACTED_R", 31, 0.1, nil, GEAR, "Right Gear Retracted Light", { color = "red" })
-La7:defineGatedIndicatorLight("GEAR_EXTENDED_TAIL", 32, 0.1, nil, GEAR, "Tail Gear Extended Light", { color = "green" })
-La7:defineGatedIndicatorLight("GEAR_EXTENDED_L", 33, 0.1, nil, GEAR, "Left Gear Extended Light", { color = "green" })
-La7:defineGatedIndicatorLight("GEAR_EXTENDED_R", 34, 0.1, nil, GEAR, "Right Gear Extended Light", { color = "green" })
+La7:defineGatedIndicatorLight("GEAR_RETRACTED_L", 30, 0.1, nil, GEAR, "Left Gear Retracted Light", { color = Color.RED })
+La7:defineGatedIndicatorLight("GEAR_RETRACTED_R", 31, 0.1, nil, GEAR, "Right Gear Retracted Light", { color = Color.RED })
+La7:defineGatedIndicatorLight("GEAR_EXTENDED_TAIL", 32, 0.1, nil, GEAR, "Tail Gear Extended Light", { color = Color.GREEN })
+La7:defineGatedIndicatorLight("GEAR_EXTENDED_L", 33, 0.1, nil, GEAR, "Left Gear Extended Light", { color = Color.GREEN })
+La7:defineGatedIndicatorLight("GEAR_EXTENDED_R", 34, 0.1, nil, GEAR, "Right Gear Extended Light", { color = Color.GREEN })
 
 -- left switches
 
@@ -173,8 +174,8 @@ La7:definePushButton("VA_MODE", devices.ELECTRIC_SYSTEM, 3092, 92, VA, "Volt-Amp
 
 local BOMB_INDICATORS = "Bomb Release Indicator Lights"
 
-La7:defineGatedIndicatorLight("BOMB_RELEASED_L", 82, 0.1, nil, BOMB_INDICATORS, "Left Bomb Released Light", { color = "red" })
-La7:defineGatedIndicatorLight("BOMB_RELEASED_R", 83, 0.1, nil, BOMB_INDICATORS, "Right Bomb Released Light", { color = "red" })
+La7:defineGatedIndicatorLight("BOMB_RELEASED_L", 82, 0.1, nil, BOMB_INDICATORS, "Left Bomb Released Light", { color = Color.RED })
+La7:defineGatedIndicatorLight("BOMB_RELEASED_R", 83, 0.1, nil, BOMB_INDICATORS, "Right Bomb Released Light", { color = Color.RED })
 
 local ARTIFICAL_HORIZON = "AGP-2 Artifical Horizon"
 

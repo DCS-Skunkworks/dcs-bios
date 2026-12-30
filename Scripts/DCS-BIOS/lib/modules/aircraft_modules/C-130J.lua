@@ -1,5 +1,6 @@
 module("C-130J", package.seeall)
 
+local Color = require("Scripts.DCS-BIOS.lib.modules.Color")
 local CommonPositions = require("Scripts.DCS-BIOS.lib.modules.CommonPositions")
 local Control = require("Scripts.DCS-BIOS.lib.modules.documentation.Control")
 local ControlAttributeDocumentation = require("Scripts.DCS-BIOS.lib.modules.documentation.ControlAttributeDocumentation")
@@ -467,17 +468,17 @@ C_130J:definePushButton("PLT_AP_MODE_BLANK", devices.AP_INTERFACE, 3010, 87, PLT
 C_130J:definePushButton("PLT_AP_MODE_CAPS", devices.AP_INTERFACE, 3008, 89, PLT_REF_MODE, "CAPS Mode Switch")
 C_130J:definePushButton("PLT_AP_MODE_AT", devices.AP_INTERFACE, 3009, 91, PLT_REF_MODE, "A/T Mode Switch")
 
-C_130J:defineIndicatorLight("PLT_REF_MODE_MASTER_WARNING_L", 4045, PLT_REF_MODE, "Master Warning Light", { color = "red" })
-C_130J:defineIndicatorLight("PLT_REF_MODE_MASTER_CAUTION_L", 4046, PLT_REF_MODE, "Master Caution Light", { color = "yellow" })
-C_130J:defineIndicatorLight("PLT_AP_MODE_ALT_L", 4047, PLT_REF_MODE, "ALT Mode Light", { color = "green" })
-C_130J:defineIndicatorLight("PLT_AP_MODE_SEL_L", 4049, PLT_REF_MODE, "SEL Mode Light", { color = "green" })
-C_130J:defineIndicatorLight("PLT_AP_MODE_HDG_L", 4051, PLT_REF_MODE, "HDG Mode Light", { color = "green" })
-C_130J:defineIndicatorLight("PLT_AP_MODE_NAV_L", 4052, PLT_REF_MODE, "NAV Mode Light", { color = "green" })
-C_130J:defineIndicatorLight("PLT_AP_MODE_APPR_L", 4054, PLT_REF_MODE, "APPR Mode Light", { color = "green" })
-C_130J:defineIndicatorLight("PLT_AP_MODE_VS_L", 4048, PLT_REF_MODE, "VS Mode Light", { color = "green" })
-C_130J:defineIndicatorLight("PLT_AP_MODE_IAS_L", 4050, PLT_REF_MODE, "IAS Mode Light", { color = "green" })
-C_130J:defineIndicatorLight("PLT_AP_MODE_CAPS_L", 4053, PLT_REF_MODE, "CAPS Mode Light", { color = "green" })
-C_130J:defineIndicatorLight("PLT_AP_MODE_AT_L", 4055, PLT_REF_MODE, "A/T Mode Light", { color = "green" })
+C_130J:defineIndicatorLight("PLT_REF_MODE_MASTER_WARNING_L", 4045, PLT_REF_MODE, "Master Warning Light", { color = Color.RED })
+C_130J:defineIndicatorLight("PLT_REF_MODE_MASTER_CAUTION_L", 4046, PLT_REF_MODE, "Master Caution Light", { color = Color.YELLOW })
+C_130J:defineIndicatorLight("PLT_AP_MODE_ALT_L", 4047, PLT_REF_MODE, "ALT Mode Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("PLT_AP_MODE_SEL_L", 4049, PLT_REF_MODE, "SEL Mode Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("PLT_AP_MODE_HDG_L", 4051, PLT_REF_MODE, "HDG Mode Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("PLT_AP_MODE_NAV_L", 4052, PLT_REF_MODE, "NAV Mode Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("PLT_AP_MODE_APPR_L", 4054, PLT_REF_MODE, "APPR Mode Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("PLT_AP_MODE_VS_L", 4048, PLT_REF_MODE, "VS Mode Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("PLT_AP_MODE_IAS_L", 4050, PLT_REF_MODE, "IAS Mode Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("PLT_AP_MODE_CAPS_L", 4053, PLT_REF_MODE, "CAPS Mode Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("PLT_AP_MODE_AT_L", 4055, PLT_REF_MODE, "A/T Mode Light", { color = Color.GREEN })
 
 C_130J:defineString("PLT_REF_MODE_DISPLAY", function()
 	return parse_ref_mode_display(16)
@@ -509,17 +510,17 @@ C_130J:definePushButton("CPLT_AP_MODE_CAPS", devices.AP_INTERFACE, 3028, 101, CP
 C_130J:definePushButton("CPLT_AP_MODE_AT", devices.AP_INTERFACE, 3029, 103, CPLT_REF_MODE, "A/T Mode Switch")
 
 -- draw args are identical to PLT
-C_130J:defineIndicatorLight("CPLT_REF_MODE_MASTER_WARNING_L", 4045, CPLT_REF_MODE, "Master Warning Light", { color = "red" })
-C_130J:defineIndicatorLight("CPLT_REF_MODE_MASTER_CAUTION_L", 4046, CPLT_REF_MODE, "Master Caution Light", { color = "yellow" })
-C_130J:defineIndicatorLight("CPLT_AP_MODE_ALT_L", 4047, CPLT_REF_MODE, "ALT Mode Light", { color = "green" })
-C_130J:defineIndicatorLight("CPLT_AP_MODE_SEL_L", 4049, CPLT_REF_MODE, "SEL Mode Light", { color = "green" })
-C_130J:defineIndicatorLight("CPLT_AP_MODE_HDG_L", 4051, CPLT_REF_MODE, "HDG Mode Light", { color = "green" })
-C_130J:defineIndicatorLight("CPLT_AP_MODE_NAV_L", 4052, CPLT_REF_MODE, "NAV Mode Light", { color = "green" })
-C_130J:defineIndicatorLight("CPLT_AP_MODE_APPR_L", 4054, CPLT_REF_MODE, "APPR Mode Light", { color = "green" })
-C_130J:defineIndicatorLight("CPLT_AP_MODE_VS_L", 4048, CPLT_REF_MODE, "VS Mode Light", { color = "green" })
-C_130J:defineIndicatorLight("CPLT_AP_MODE_IAS_L", 4050, CPLT_REF_MODE, "IAS Mode Light", { color = "green" })
-C_130J:defineIndicatorLight("CPLT_AP_MODE_CAPS_L", 4053, CPLT_REF_MODE, "CAPS Mode Light", { color = "green" })
-C_130J:defineIndicatorLight("CPLT_AP_MODE_AT_L", 4055, CPLT_REF_MODE, "A/T Mode Light", { color = "green" })
+C_130J:defineIndicatorLight("CPLT_REF_MODE_MASTER_WARNING_L", 4045, CPLT_REF_MODE, "Master Warning Light", { color = Color.RED })
+C_130J:defineIndicatorLight("CPLT_REF_MODE_MASTER_CAUTION_L", 4046, CPLT_REF_MODE, "Master Caution Light", { color = Color.YELLOW })
+C_130J:defineIndicatorLight("CPLT_AP_MODE_ALT_L", 4047, CPLT_REF_MODE, "ALT Mode Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("CPLT_AP_MODE_SEL_L", 4049, CPLT_REF_MODE, "SEL Mode Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("CPLT_AP_MODE_HDG_L", 4051, CPLT_REF_MODE, "HDG Mode Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("CPLT_AP_MODE_NAV_L", 4052, CPLT_REF_MODE, "NAV Mode Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("CPLT_AP_MODE_APPR_L", 4054, CPLT_REF_MODE, "APPR Mode Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("CPLT_AP_MODE_VS_L", 4048, CPLT_REF_MODE, "VS Mode Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("CPLT_AP_MODE_IAS_L", 4050, CPLT_REF_MODE, "IAS Mode Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("CPLT_AP_MODE_CAPS_L", 4053, CPLT_REF_MODE, "CAPS Mode Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("CPLT_AP_MODE_AT_L", 4055, CPLT_REF_MODE, "A/T Mode Light", { color = Color.GREEN })
 
 C_130J:defineString("CPLT_REF_MODE_DISPLAY", function()
 	return parse_ref_mode_display(17)
@@ -611,34 +612,34 @@ C_130J:definePushButton("CNBP_R4", devices.CNBP, 3020, 158, CNBP, "Button R4")
 -- Pilot Mode Annunciator Panel
 local PLT_MODE_ANNUNICIATOR = "PLT Mode Annunciator Panel"
 
-C_130J:defineIndicatorLight("PLT_MODE_ANNUNCIATOR_AP_ON", 4056, PLT_MODE_ANNUNICIATOR, "AP ON Light", { color = "green" })
-C_130J:defineIndicatorLight("PLT_MODE_ANNUNCIATOR_PTCH_OFF", 4057, PLT_MODE_ANNUNICIATOR, "PTCH OFF Light", { color = "green" })
-C_130J:defineIndicatorLight("PLT_MODE_ANNUNCIATOR_NAV_ARM", 4058, PLT_MODE_ANNUNICIATOR, "NAV ARM Light", { color = "green" })
-C_130J:defineIndicatorLight("PLT_MODE_ANNUNCIATOR_GS_ARM", 4059, PLT_MODE_ANNUNICIATOR, "GS ARM Light", { color = "green" })
-C_130J:defineIndicatorLight("PLT_MODE_ANNUNCIATOR_GO_ARND", 4060, PLT_MODE_ANNUNICIATOR, "GO ARND Light", { color = "green" })
-C_130J:defineIndicatorLight("PLT_MODE_ANNUNCIATOR_CAT2_ARM", 4061, PLT_MODE_ANNUNICIATOR, "CAT2 ARM Light", { color = "green" })
-C_130J:defineIndicatorLight("PLT_MODE_ANNUNCIATOR_AP_DSGN", 4062, PLT_MODE_ANNUNICIATOR, "AP DSGN Light", { color = "green" })
-C_130J:defineIndicatorLight("PLT_MODE_ANNUNCIATOR_LAT_OFF", 4063, PLT_MODE_ANNUNICIATOR, "LAT OFF Light", { color = "green" })
-C_130J:defineIndicatorLight("PLT_MODE_ANNUNCIATOR_NAV_CAPT", 4064, PLT_MODE_ANNUNICIATOR, "NAV CAPT Light", { color = "green" })
-C_130J:defineIndicatorLight("PLT_MODE_ANNUNCIATOR_GS_CAPT", 4065, PLT_MODE_ANNUNICIATOR, "GS CAPT Light", { color = "green" })
-C_130J:defineIndicatorLight("PLT_MODE_ANNUNCIATOR_BACK_LOC", 4066, PLT_MODE_ANNUNICIATOR, "BACK LOC Light", { color = "green" })
-C_130J:defineIndicatorLight("PLT_MODE_ANNUNCIATOR_CAT2", 4067, PLT_MODE_ANNUNICIATOR, "CAT2 Light", { color = "green" })
+C_130J:defineIndicatorLight("PLT_MODE_ANNUNCIATOR_AP_ON", 4056, PLT_MODE_ANNUNICIATOR, "AP ON Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("PLT_MODE_ANNUNCIATOR_PTCH_OFF", 4057, PLT_MODE_ANNUNICIATOR, "PTCH OFF Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("PLT_MODE_ANNUNCIATOR_NAV_ARM", 4058, PLT_MODE_ANNUNICIATOR, "NAV ARM Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("PLT_MODE_ANNUNCIATOR_GS_ARM", 4059, PLT_MODE_ANNUNICIATOR, "GS ARM Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("PLT_MODE_ANNUNCIATOR_GO_ARND", 4060, PLT_MODE_ANNUNICIATOR, "GO ARND Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("PLT_MODE_ANNUNCIATOR_CAT2_ARM", 4061, PLT_MODE_ANNUNICIATOR, "CAT2 ARM Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("PLT_MODE_ANNUNCIATOR_AP_DSGN", 4062, PLT_MODE_ANNUNICIATOR, "AP DSGN Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("PLT_MODE_ANNUNCIATOR_LAT_OFF", 4063, PLT_MODE_ANNUNICIATOR, "LAT OFF Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("PLT_MODE_ANNUNCIATOR_NAV_CAPT", 4064, PLT_MODE_ANNUNICIATOR, "NAV CAPT Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("PLT_MODE_ANNUNCIATOR_GS_CAPT", 4065, PLT_MODE_ANNUNICIATOR, "GS CAPT Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("PLT_MODE_ANNUNCIATOR_BACK_LOC", 4066, PLT_MODE_ANNUNICIATOR, "BACK LOC Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("PLT_MODE_ANNUNCIATOR_CAT2", 4067, PLT_MODE_ANNUNICIATOR, "CAT2 Light", { color = Color.GREEN })
 
 -- Copilot Mode Annunciator Panel
 local CPLT_MODE_ANNUNICIATOR = "CPLT Mode Annunciator Panel"
 
-C_130J:defineIndicatorLight("CPLT_MODE_ANNUNCIATOR_AP_ON", 4114, CPLT_MODE_ANNUNICIATOR, "AP ON Light", { color = "green" })
-C_130J:defineIndicatorLight("CPLT_MODE_ANNUNCIATOR_PTCH_OFF", 4115, CPLT_MODE_ANNUNICIATOR, "PTCH OFF Light", { color = "green" })
-C_130J:defineIndicatorLight("CPLT_MODE_ANNUNCIATOR_NAV_ARM", 4116, CPLT_MODE_ANNUNICIATOR, "NAV ARM Light", { color = "green" })
-C_130J:defineIndicatorLight("CPLT_MODE_ANNUNCIATOR_GS_ARM", 4117, CPLT_MODE_ANNUNICIATOR, "GS ARM Light", { color = "green" })
-C_130J:defineIndicatorLight("CPLT_MODE_ANNUNCIATOR_GO_ARND", 4118, CPLT_MODE_ANNUNICIATOR, "GO ARND Light", { color = "green" })
-C_130J:defineIndicatorLight("CPLT_MODE_ANNUNCIATOR_CAT2_ARM", 4119, CPLT_MODE_ANNUNICIATOR, "CAT2 ARM Light", { color = "green" })
-C_130J:defineIndicatorLight("CPLT_MODE_ANNUNCIATOR_AP_DSGN", 4120, CPLT_MODE_ANNUNICIATOR, "AP DSGN Light", { color = "green" })
-C_130J:defineIndicatorLight("CPLT_MODE_ANNUNCIATOR_LAT_OFF", 4121, CPLT_MODE_ANNUNICIATOR, "LAT OFF Light", { color = "green" })
-C_130J:defineIndicatorLight("CPLT_MODE_ANNUNCIATOR_NAV_CAPT", 4122, CPLT_MODE_ANNUNICIATOR, "NAV CAPT Light", { color = "green" })
-C_130J:defineIndicatorLight("CPLT_MODE_ANNUNCIATOR_GS_CAPT", 4123, CPLT_MODE_ANNUNICIATOR, "GS CAPT Light", { color = "green" })
-C_130J:defineIndicatorLight("CPLT_MODE_ANNUNCIATOR_BACK_LOC", 4124, CPLT_MODE_ANNUNICIATOR, "BACK LOC Light", { color = "green" })
-C_130J:defineIndicatorLight("CPLT_MODE_ANNUNCIATOR_CAT2", 4125, CPLT_MODE_ANNUNICIATOR, "CAT2 Light", { color = "green" })
+C_130J:defineIndicatorLight("CPLT_MODE_ANNUNCIATOR_AP_ON", 4114, CPLT_MODE_ANNUNICIATOR, "AP ON Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("CPLT_MODE_ANNUNCIATOR_PTCH_OFF", 4115, CPLT_MODE_ANNUNICIATOR, "PTCH OFF Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("CPLT_MODE_ANNUNCIATOR_NAV_ARM", 4116, CPLT_MODE_ANNUNICIATOR, "NAV ARM Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("CPLT_MODE_ANNUNCIATOR_GS_ARM", 4117, CPLT_MODE_ANNUNICIATOR, "GS ARM Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("CPLT_MODE_ANNUNCIATOR_GO_ARND", 4118, CPLT_MODE_ANNUNICIATOR, "GO ARND Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("CPLT_MODE_ANNUNCIATOR_CAT2_ARM", 4119, CPLT_MODE_ANNUNICIATOR, "CAT2 ARM Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("CPLT_MODE_ANNUNCIATOR_AP_DSGN", 4120, CPLT_MODE_ANNUNICIATOR, "AP DSGN Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("CPLT_MODE_ANNUNCIATOR_LAT_OFF", 4121, CPLT_MODE_ANNUNICIATOR, "LAT OFF Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("CPLT_MODE_ANNUNCIATOR_NAV_CAPT", 4122, CPLT_MODE_ANNUNICIATOR, "NAV CAPT Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("CPLT_MODE_ANNUNCIATOR_GS_CAPT", 4123, CPLT_MODE_ANNUNICIATOR, "GS CAPT Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("CPLT_MODE_ANNUNCIATOR_BACK_LOC", 4124, CPLT_MODE_ANNUNICIATOR, "BACK LOC Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("CPLT_MODE_ANNUNCIATOR_CAT2", 4125, CPLT_MODE_ANNUNICIATOR, "CAT2 Light", { color = Color.GREEN })
 
 -- Left Outer Head Down Display
 local LO_HDD = "Left Outer HDD"
@@ -675,14 +676,14 @@ C_130J:definePushButton("HYD_ENGINE_PUMP_SUCTION_UTIL", devices.HYDRAULICS, 3007
 C_130J:definePushButton("HYD_ENGINE_PUMP_SUCTION_BOOST", devices.HYDRAULICS, 3008, 44, HYD_PANEL, "Suction Boost Pump")
 C_130J:defineToggleSwitch("HYD_AUX_PUMP", devices.HYDRAULICS, 3002, 45, HYD_PANEL, "Auxiliary Hydraulic Pump")
 
-C_130J:defineIndicatorLight("HYD_AUX_PUMP_ON", 4041, HYD_PANEL, "Auxiliary Pump On", { color = "green" })
-C_130J:defineIndicatorLight("HYD_EMER_BRAKE_SEL_EMER", 4068, HYD_PANEL, "Emergency Brake Select EMER", { color = "green" })
-C_130J:defineIndicatorLight("HYD_ENGINE_PUMP_1_OFF", 4069, HYD_PANEL, "Engine 1 Utility Pump Off", { color = "green" })
-C_130J:defineIndicatorLight("HYD_ENGINE_PUMP_2_OFF", 4070, HYD_PANEL, "Engine 2 Utility Pump Off", { color = "green" })
-C_130J:defineIndicatorLight("HYD_ENGINE_PUMP_3_OFF", 4071, HYD_PANEL, "Engine 3 Boost Pump Off", { color = "green" })
-C_130J:defineIndicatorLight("HYD_ENGINE_PUMP_4_OFF", 4072, HYD_PANEL, "Engine 4 Boost Pump Off", { color = "green" })
-C_130J:defineIndicatorLight("HYD_ENGINE_PUMP_SUCTION_UTIL_OFF", 4073, HYD_PANEL, "Utility Suction Boost Pump Off", { color = "green" })
-C_130J:defineIndicatorLight("HYD_ENGINE_PUMP_SUCTION_BOOST_OFF", 4074, HYD_PANEL, "Suction Boost Pump Off", { color = "green" })
+C_130J:defineIndicatorLight("HYD_AUX_PUMP_ON", 4041, HYD_PANEL, "Auxiliary Pump On", { color = Color.GREEN })
+C_130J:defineIndicatorLight("HYD_EMER_BRAKE_SEL_EMER", 4068, HYD_PANEL, "Emergency Brake Select EMER", { color = Color.GREEN })
+C_130J:defineIndicatorLight("HYD_ENGINE_PUMP_1_OFF", 4069, HYD_PANEL, "Engine 1 Utility Pump Off", { color = Color.GREEN })
+C_130J:defineIndicatorLight("HYD_ENGINE_PUMP_2_OFF", 4070, HYD_PANEL, "Engine 2 Utility Pump Off", { color = Color.GREEN })
+C_130J:defineIndicatorLight("HYD_ENGINE_PUMP_3_OFF", 4071, HYD_PANEL, "Engine 3 Boost Pump Off", { color = Color.GREEN })
+C_130J:defineIndicatorLight("HYD_ENGINE_PUMP_4_OFF", 4072, HYD_PANEL, "Engine 4 Boost Pump Off", { color = Color.GREEN })
+C_130J:defineIndicatorLight("HYD_ENGINE_PUMP_SUCTION_UTIL_OFF", 4073, HYD_PANEL, "Utility Suction Boost Pump Off", { color = Color.GREEN })
+C_130J:defineIndicatorLight("HYD_ENGINE_PUMP_SUCTION_BOOST_OFF", 4074, HYD_PANEL, "Suction Boost Pump Off", { color = Color.GREEN })
 
 C_130J:defineString("HYD_AUX_PRESSURE", function()
 	return parse_overhead_lcd_line(43, { 4 })
@@ -812,10 +813,10 @@ C_130J:defineToggleSwitch("ELECTRICAL_GENERATOR_1", devices.ENGINE_APU_CTRL, 300
 C_130J:defineToggleSwitch("ELECTRICAL_GENERATOR_2", devices.ENGINE_APU_CTRL, 3003, 342, ELECTRICAL_PANEL, "Generator 2 Switch")
 C_130J:defineToggleSwitch("ELECTRICAL_GENERATOR_3", devices.ENGINE_APU_CTRL, 3004, 343, ELECTRICAL_PANEL, "Generator 3 Switch")
 C_130J:defineToggleSwitch("ELECTRICAL_GENERATOR_4", devices.ENGINE_APU_CTRL, 3005, 344, ELECTRICAL_PANEL, "Generator 4 Switch")
-C_130J:defineIndicatorLight("ELECTRICAL_GENERATOR_1_LIGHT", 4036, ELECTRICAL_PANEL, "Generator 1 Light", { color = "Green" })
-C_130J:defineIndicatorLight("ELECTRICAL_GENERATOR_2_LIGHT", 4037, ELECTRICAL_PANEL, "Generator 2 Light", { color = "Green" })
-C_130J:defineIndicatorLight("ELECTRICAL_GENERATOR_3_LIGHT", 4038, ELECTRICAL_PANEL, "Generator 3 Light", { color = "Green" })
-C_130J:defineIndicatorLight("ELECTRICAL_GENERATOR_4_LIGHT", 4039, ELECTRICAL_PANEL, "Generator 4 Light", { color = "Green" })
+C_130J:defineIndicatorLight("ELECTRICAL_GENERATOR_1_LIGHT", 4036, ELECTRICAL_PANEL, "Generator 1 Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("ELECTRICAL_GENERATOR_2_LIGHT", 4037, ELECTRICAL_PANEL, "Generator 2 Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("ELECTRICAL_GENERATOR_3_LIGHT", 4038, ELECTRICAL_PANEL, "Generator 3 Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("ELECTRICAL_GENERATOR_4_LIGHT", 4039, ELECTRICAL_PANEL, "Generator 4 Light", { color = Color.GREEN })
 C_130J:define3PosTumb("ELECTRICAL_EXT_POWER_APU", devices.ENGINE_APU_CTRL, 3006, 467, ELECTRICAL_PANEL, "External Power/APU Switch", { positions = { "EXT PWR", "OFF", "APU" } })
 C_130J:define3PosTumb("ELECTRICAL_BATTERY_TEST", devices.ENGINE_APU_CTRL, 3033, 383, ELECTRICAL_PANEL, "Battery Test Switch", { positions = { "AV", "ISOL", "UTIL" } })
 C_130J:defineToggleSwitch("ELECTRICAL_BATTERY", devices.ENGINE_APU_CTRL, 3001, 371, ELECTRICAL_PANEL, "Battery Switch")
@@ -876,8 +877,8 @@ C_130J:defineToggleSwitch("FUEL_XFEED_ENG_2", devices.FUEL_SYSTEM, 3012, 367, FU
 C_130J:defineToggleSwitch("FUEL_XFEED_ENG_3", devices.FUEL_SYSTEM, 3013, 368, FUEL_MANAGEMENT, "Engine 3 Crossfeed Valve")
 C_130J:defineToggleSwitch("FUEL_XFEED_ENG_4", devices.FUEL_SYSTEM, 3014, 369, FUEL_MANAGEMENT, "Engine 4 Crossfeed Valve")
 
-C_130J:defineIndicatorLight("FUEL_FLCV_ON_LIGHT", 4107, FUEL_MANAGEMENT, "Fuel Level Control Valve (FLCV) ON Light", { color = "Green" })
-C_130J:defineIndicatorLight("FUEL_DRAIN_LIGHT", 4028, FUEL_MANAGEMENT, "Drain Light", { color = "Green" })
+C_130J:defineIndicatorLight("FUEL_FLCV_ON_LIGHT", 4107, FUEL_MANAGEMENT, "Fuel Level Control Valve (FLCV) ON Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("FUEL_DRAIN_LIGHT", 4028, FUEL_MANAGEMENT, "Drain Light", { color = Color.GREEN })
 
 C_130J:defineString("FUEL_PRESSURE", function()
 	return parse_overhead_lcd_line(42, { 2 })
@@ -999,18 +1000,18 @@ end, 5, FUEL_MANAGEMENT, "Total Fuel Transfer")
 local AC = "Air Conditioning Panel"
 
 C_130J:definePushButton("AC_CABIN_POWER", devices.PLANE_ATM, 3001, 352, AC, "Flight Station Air Conditioning Power")
-C_130J:defineIndicatorLight("AC_CABIN_POWER_OFF", 4102, AC, "Flight Station Air Conditioning Power Off Light", { color = "green" })
+C_130J:defineIndicatorLight("AC_CABIN_POWER_OFF", 4102, AC, "Flight Station Air Conditioning Power Off Light", { color = Color.GREEN })
 C_130J:definePushButton("AC_CABIN_MAN", devices.PLANE_ATM, 3005, 350, AC, "Flight Station Manual Mode")
-C_130J:defineIndicatorLight("AC_CABIN_MAN_ON", 4104, AC, "Flight Station Manual Mode On Light", { color = "green" })
+C_130J:defineIndicatorLight("AC_CABIN_MAN_ON", 4104, AC, "Flight Station Manual Mode On Light", { color = Color.GREEN })
 C_130J:defineRockerSwitch("AC_CABIN_TEMP", devices.PLANE_ATM, 3003, 3003, 3003, 3003, 346, AC, "Flight Station Temperature", { positions = { "DECREASE", "OFF", "INCREASE" } })
 C_130J:definePushButton("AC_XF_MAN", devices.PLANE_ATM, 3007, 349, AC, "Cross Flow Valve Manual Mode")
-C_130J:defineIndicatorLight("AC_XF_MAN_ON", 4106, AC, "Cross Flow Valve Manual Mode On Light", { color = "green" })
+C_130J:defineIndicatorLight("AC_XF_MAN_ON", 4106, AC, "Cross Flow Valve Manual Mode On Light", { color = Color.GREEN })
 C_130J:defineRockerSwitch("AC_XF", devices.PLANE_ATM, 3008, 3008, 3008, 3008, 348, AC, "Cross Flow Valve", { positions = { "CLOSE", "OFF", "OPEN" } })
 
 C_130J:definePushButton("AC_CARGO_POWER", devices.PLANE_ATM, 3002, 353, AC, "Cargo Compartment Air Conditioning Power")
-C_130J:defineIndicatorLight("AC_CARGO_POWER_OFF", 4103, AC, "Cargo Compartment Air Conditioning Power Off Light", { color = "green" })
+C_130J:defineIndicatorLight("AC_CARGO_POWER_OFF", 4103, AC, "Cargo Compartment Air Conditioning Power Off Light", { color = Color.GREEN })
 C_130J:definePushButton("AC_CARGO_MAN", devices.PLANE_ATM, 3006, 351, AC, "Cargo Compartment Manual Mode")
-C_130J:defineIndicatorLight("AC_CARGO_MAN_ON", 4105, AC, "Cargo Compartment Manual Mode On Light", { color = "green" })
+C_130J:defineIndicatorLight("AC_CARGO_MAN_ON", 4105, AC, "Cargo Compartment Manual Mode On Light", { color = Color.GREEN })
 C_130J:defineRockerSwitch("AC_CARGO_TEMP", devices.PLANE_ATM, 3004, 3004, 3004, 3004, 347, AC, "Cargo Compartment Temperature", { positions = { "DECREASE", "OFF", "INCREASE" } })
 C_130J:define3PosTumb("AC_UNDERFLOOR", devices.PLANE_ATM, 3009, 469, AC, "Underfloor Heat/Fan Switch", { positions = { "FAN", "OFF", "HEAT/FAN" } })
 
@@ -1045,19 +1046,19 @@ end, 3, AC, "Cargo Compartment Set Temperature")
 local PLT_HUD = "PLT HUD Panel"
 
 C_130J:definePushButton("PLT_HUD_VIS_BTN", devices.P_DISPLAYS, 3026, 1311, PLT_HUD, "Visual Mode")
-C_130J:defineIndicatorLight("PLT_HUD_VIS_ON", 4011, PLT_HUD, "Visual Mode On", { color = "green" })
+C_130J:defineIndicatorLight("PLT_HUD_VIS_ON", 4011, PLT_HUD, "Visual Mode On", { color = Color.GREEN })
 C_130J:definePushButton("PLT_HUD_BLANK1_BTN", devices.P_DISPLAYS, 3032, 1312, PLT_HUD, "Blank 1")
 C_130J:definePushButton("PLT_HUD_CAT2_BTN", devices.P_DISPLAYS, 3031, 1313, PLT_HUD, "CAT2 Mode")
-C_130J:defineIndicatorLight("PLT_HUD_CAT2_ON", 4012, PLT_HUD, "CAT2 Mode On", { color = "green" })
+C_130J:defineIndicatorLight("PLT_HUD_CAT2_ON", 4012, PLT_HUD, "CAT2 Mode On", { color = Color.GREEN })
 C_130J:definePushButton("PLT_HUD_OS_BTN", devices.P_DISPLAYS, 3030, 1314, PLT_HUD, "Offside Mode")
-C_130J:defineIndicatorLight("PLT_HUD_OS_ON", 4013, PLT_HUD, "Offside Mode On", { color = "green" })
+C_130J:defineIndicatorLight("PLT_HUD_OS_ON", 4013, PLT_HUD, "Offside Mode On", { color = Color.GREEN })
 C_130J:definePushButton("PLT_HUD_TACT_BTN", devices.P_DISPLAYS, 3028, 1318, PLT_HUD, "Tactical Mode")
-C_130J:defineIndicatorLight("PLT_HUD_TACT_ON", 4016, PLT_HUD, "Tactical Mode On", { color = "green" })
+C_130J:defineIndicatorLight("PLT_HUD_TACT_ON", 4016, PLT_HUD, "Tactical Mode On", { color = Color.GREEN })
 C_130J:definePushButton("PLT_HUD_BLANK2_BTN", devices.P_DISPLAYS, 3033, 1317, PLT_HUD, "Blank 2")
 C_130J:definePushButton("PLT_HUD_NAV_BTN", devices.P_DISPLAYS, 3027, 1316, PLT_HUD, "Nav Mode")
-C_130J:defineIndicatorLight("PLT_HUD_NAV_ON", 4015, PLT_HUD, "Nav Mode On", { color = "green" })
+C_130J:defineIndicatorLight("PLT_HUD_NAV_ON", 4015, PLT_HUD, "Nav Mode On", { color = Color.GREEN })
 C_130J:definePushButton("PLT_HUD_UNCG_BTN", devices.P_DISPLAYS, 3029, 1315, PLT_HUD, "Uncage Mode")
-C_130J:defineIndicatorLight("PLT_HUD_UNCG_ON", 4014, PLT_HUD, "Uncage Mode On", { color = "green" })
+C_130J:defineIndicatorLight("PLT_HUD_UNCG_ON", 4014, PLT_HUD, "Uncage Mode On", { color = Color.GREEN })
 
 C_130J:defineToggleSwitch("PLT_HUD_BRT_PULL", devices.P_DISPLAYS, 3025, 1320, PLT_HUD, "Auto HUD Brightness")
 C_130J:defineRotary("PLT_HUD_BRT", devices.P_DISPLAYS, 3024, 1319, PLT_HUD, "HUD Brightness Knob")
@@ -1068,19 +1069,19 @@ C_130J:defineToggleSwitch("PLT_HUD_LATCH", devices.P_DISPLAYS, 3023, 6, PLT_HUD,
 local CPLT_HUD = "CPLT HUD Panel"
 
 C_130J:definePushButton("CPLT_HUD_VIS_BTN", devices.C_DISPLAYS, 3026, 1322, CPLT_HUD, "Visual Mode")
-C_130J:defineIndicatorLight("CPLT_HUD_VIS_ON", 4017, CPLT_HUD, "Visual Mode On", { color = "green" })
+C_130J:defineIndicatorLight("CPLT_HUD_VIS_ON", 4017, CPLT_HUD, "Visual Mode On", { color = Color.GREEN })
 C_130J:definePushButton("CPLT_HUD_BLANK1_BTN", devices.C_DISPLAYS, 3032, 1323, CPLT_HUD, "Blank 1")
 C_130J:definePushButton("CPLT_HUD_CAT2_BTN", devices.C_DISPLAYS, 3031, 1324, CPLT_HUD, "CAT2 Mode")
-C_130J:defineIndicatorLight("CPLT_HUD_CAT2_ON", 4018, CPLT_HUD, "CAT2 Mode On", { color = "green" })
+C_130J:defineIndicatorLight("CPLT_HUD_CAT2_ON", 4018, CPLT_HUD, "CAT2 Mode On", { color = Color.GREEN })
 C_130J:definePushButton("CPLT_HUD_OS_BTN", devices.C_DISPLAYS, 3030, 1325, CPLT_HUD, "Offside Mode")
-C_130J:defineIndicatorLight("CPLT_HUD_OS_ON", 4019, CPLT_HUD, "Offside Mode On", { color = "green" })
+C_130J:defineIndicatorLight("CPLT_HUD_OS_ON", 4019, CPLT_HUD, "Offside Mode On", { color = Color.GREEN })
 C_130J:definePushButton("CPLT_HUD_TACT_BTN", devices.C_DISPLAYS, 3028, 1329, CPLT_HUD, "Tactical Mode")
-C_130J:defineIndicatorLight("CPLT_HUD_TACT_ON", 4022, CPLT_HUD, "Tactical Mode On", { color = "green" })
+C_130J:defineIndicatorLight("CPLT_HUD_TACT_ON", 4022, CPLT_HUD, "Tactical Mode On", { color = Color.GREEN })
 C_130J:definePushButton("CPLT_HUD_BLANK2_BTN", devices.C_DISPLAYS, 3033, 1328, CPLT_HUD, "Blank 2")
 C_130J:definePushButton("CPLT_HUD_NAV_BTN", devices.C_DISPLAYS, 3027, 1327, CPLT_HUD, "Nav Mode")
-C_130J:defineIndicatorLight("CPLT_HUD_NAV_ON", 4021, CPLT_HUD, "Nav Mode On", { color = "green" })
+C_130J:defineIndicatorLight("CPLT_HUD_NAV_ON", 4021, CPLT_HUD, "Nav Mode On", { color = Color.GREEN })
 C_130J:definePushButton("CPLT_HUD_UNCG_BTN", devices.C_DISPLAYS, 3029, 1326, CPLT_HUD, "Uncage Mode")
-C_130J:defineIndicatorLight("CPLT_HUD_UNCG_ON", 4020, CPLT_HUD, "Uncage Mode On", { color = "green" })
+C_130J:defineIndicatorLight("CPLT_HUD_UNCG_ON", 4020, CPLT_HUD, "Uncage Mode On", { color = Color.GREEN })
 
 C_130J:defineToggleSwitch("CPLT_HUD_BRT_PULL", devices.C_DISPLAYS, 3025, 1330, CPLT_HUD, "Auto HUD Brightness")
 C_130J:defineRotary("CPLT_HUD_BRT", devices.C_DISPLAYS, 3024, 1331, CPLT_HUD, "HUD Brightness Knob")
@@ -1100,11 +1101,11 @@ local APU = "APU Panel"
 
 C_130J:defineToggleSwitch("APU_ALARM", devices.ENGINE_APU_CTRL, 3027, 425, APU, "APU Alarm")
 C_130J:defineEngineStartSwitch("APU_START", devices.ENGINE_APU_CTRL, 3015, 322, 0.5, { 0, 1 }, 3, APU, "APU Start Switch", { positions = { "STOP", "RUN", "START" } })
-C_130J:defineIndicatorLight("APU_START_LIGHT", 4027, APU, "APU Start Light", { color = "green" })
+C_130J:defineIndicatorLight("APU_START_LIGHT", 4027, APU, "APU Start Light", { color = Color.GREEN })
 
 C_130J:defineToggleSwitch("APU_FIRE_HANDLE_PULL", devices.ENGINE_APU_CTRL, 3026, 324, APU, "APU Fire Handle (Push/Pull)")
 C_130J:define3PosTumb("APU_FIRE_HANDLE_ROTATE", devices.ENGINE_APU_CTRL, 3021, 325, APU, "APU Fire Handle (Rotate)", { positions = { "1", "OFF", "2" } })
-C_130J:defineGatedIndicatorLight("APU_FIRE", 4135, 1, nil, APU, "APU Fire Light", { color = "red" }) -- light comes on at exactly 1
+C_130J:defineGatedIndicatorLight("APU_FIRE", 4135, 1, nil, APU, "APU Fire Light", { color = Color.RED }) -- light comes on at exactly 1
 
 C_130J:defineString("APU_EGT", function()
 	return parse_overhead_lcd_line(34, { 3 })
@@ -1118,26 +1119,26 @@ local ENGINE_START = "Engine Start Panel"
 
 -- the step/range/positions for these engine start switches are a little weird, but they match what is in the dcs lua files, and they work
 C_130J:defineEngineStartSwitch("ENGINE_START_1", devices.ENGINE_APU_CTRL, 3007, 310, 0.5, { -0.33, 1 }, 4, ENGINE_START, "Engine 1 Start Switch", { positions = { "MOTOR", "STOP", "RUN", "START" } })
-C_130J:defineIndicatorLight("ENGINE_START_1_LIGHT", 4023, ENGINE_START, "Engine 1 Start Light", { color = "green" })
+C_130J:defineIndicatorLight("ENGINE_START_1_LIGHT", 4023, ENGINE_START, "Engine 1 Start Light", { color = Color.GREEN })
 C_130J:defineEngineStartSwitch("ENGINE_START_2", devices.ENGINE_APU_CTRL, 3008, 311, 0.5, { -0.33, 1 }, 4, ENGINE_START, "Engine 2 Start Switch", { positions = { "MOTOR", "STOP", "RUN", "START" } })
-C_130J:defineIndicatorLight("ENGINE_START_2_LIGHT", 4024, ENGINE_START, "Engine 2 Start Light", { color = "green" })
+C_130J:defineIndicatorLight("ENGINE_START_2_LIGHT", 4024, ENGINE_START, "Engine 2 Start Light", { color = Color.GREEN })
 C_130J:defineEngineStartSwitch("ENGINE_START_3", devices.ENGINE_APU_CTRL, 3009, 312, 0.5, { -0.33, 1 }, 4, ENGINE_START, "Engine 3 Start Switch", { positions = { "MOTOR", "STOP", "RUN", "START" } })
-C_130J:defineIndicatorLight("ENGINE_START_3_LIGHT", 4025, ENGINE_START, "Engine 3 Start Light", { color = "green" })
+C_130J:defineIndicatorLight("ENGINE_START_3_LIGHT", 4025, ENGINE_START, "Engine 3 Start Light", { color = Color.GREEN })
 C_130J:defineEngineStartSwitch("ENGINE_START_4", devices.ENGINE_APU_CTRL, 3010, 313, 0.5, { -0.33, 1 }, 4, ENGINE_START, "Engine 4 Start Switch", { positions = { "MOTOR", "STOP", "RUN", "START" } })
-C_130J:defineIndicatorLight("ENGINE_START_4_LIGHT", 4026, ENGINE_START, "Engine 4 Start Light", { color = "green" })
+C_130J:defineIndicatorLight("ENGINE_START_4_LIGHT", 4026, ENGINE_START, "Engine 4 Start Light", { color = Color.GREEN })
 
 C_130J:defineToggleSwitch("FIRE_ENGINE_1_HANDLE_PULL", devices.ENGINE_APU_CTRL, 3022, 314, ENGINE_START, "Engine 1 Fire Handle (Push/Pull)")
 C_130J:define3PosTumb("FIRE_ENGINE_1_HANDLE_ROTATE", devices.ENGINE_APU_CTRL, 3017, 315, ENGINE_START, "Engine 1 Fire Handle (Rotate)", { positions = { "1", "OFF", "2" } })
-C_130J:defineGatedIndicatorLight("FIRE_ENGINE_1", 4131, 1, nil, ENGINE_START, "Engine 1 Fire Light", { color = "red" }) -- light comes on at exactly 1
+C_130J:defineGatedIndicatorLight("FIRE_ENGINE_1", 4131, 1, nil, ENGINE_START, "Engine 1 Fire Light", { color = Color.RED }) -- light comes on at exactly 1
 C_130J:defineToggleSwitch("FIRE_ENGINE_2_HANDLE_PULL", devices.ENGINE_APU_CTRL, 3023, 316, ENGINE_START, "Engine 2 Fire Handle (Push/Pull)")
 C_130J:define3PosTumb("FIRE_ENGINE_2_HANDLE_ROTATE", devices.ENGINE_APU_CTRL, 3018, 317, ENGINE_START, "Engine 2 Fire Handle (Rotate)", { positions = { "1", "OFF", "2" } })
-C_130J:defineGatedIndicatorLight("FIRE_ENGINE_2", 4132, 1, nil, ENGINE_START, "Engine 2 Fire Light", { color = "red" }) -- light comes on at exactly 1
+C_130J:defineGatedIndicatorLight("FIRE_ENGINE_2", 4132, 1, nil, ENGINE_START, "Engine 2 Fire Light", { color = Color.RED }) -- light comes on at exactly 1
 C_130J:defineToggleSwitch("FIRE_ENGINE_3_HANDLE_PULL", devices.ENGINE_APU_CTRL, 3024, 318, ENGINE_START, "Engine 3 Fire Handle (Push/Pull)")
 C_130J:define3PosTumb("FIRE_ENGINE_3_HANDLE_ROTATE", devices.ENGINE_APU_CTRL, 3019, 319, ENGINE_START, "Engine 3 Fire Handle (Rotate)", { positions = { "1", "OFF", "2" } })
-C_130J:defineGatedIndicatorLight("FIRE_ENGINE_3", 4133, 1, nil, ENGINE_START, "Engine 3 Fire Light", { color = "red" }) -- light comes on at exactly 1
+C_130J:defineGatedIndicatorLight("FIRE_ENGINE_3", 4133, 1, nil, ENGINE_START, "Engine 3 Fire Light", { color = Color.RED }) -- light comes on at exactly 1
 C_130J:defineToggleSwitch("FIRE_ENGINE_4_HANDLE_PULL", devices.ENGINE_APU_CTRL, 3025, 320, ENGINE_START, "Engine 4 Fire Handle (Push/Pull)")
 C_130J:define3PosTumb("FIRE_ENGINE_4_HANDLE_ROTATE", devices.ENGINE_APU_CTRL, 3020, 321, ENGINE_START, "Engine 4 Fire Handle (Rotate)", { positions = { "1", "OFF", "2" } })
-C_130J:defineGatedIndicatorLight("FIRE_ENGINE_4", 4134, 1, nil, ENGINE_START, "Engine 4 Fire Light", { color = "red" }) -- light comes on at exactly 1
+C_130J:defineGatedIndicatorLight("FIRE_ENGINE_4", 4134, 1, nil, ENGINE_START, "Engine 4 Fire Light", { color = Color.RED }) -- light comes on at exactly 1
 
 -- FADEC/Prop Control/Prop Sync/ATCS Panel
 local FADEC = "FADEC/Prop Control/Prop Sync/ATCS Panel"
@@ -1202,7 +1203,7 @@ C_130J:defineToggleSwitchManualRange("ICE_NESA_S", devices.ENGINE_APU_CTRL, 3068
 local BLEED_AIR = "Bleed Air Panel"
 
 C_130J:definePushButton("BLEED_AIR_APU", devices.ENGINE_APU_CTRL, 3050, 355, BLEED_AIR, "APU Bleed Air Button")
-C_130J:defineIndicatorLight("BLEED_AIR_APU_OPEN", 4108, BLEED_AIR, "APU Bleed Air Open Light", { color = "green" })
+C_130J:defineIndicatorLight("BLEED_AIR_APU_OPEN", 4108, BLEED_AIR, "APU Bleed Air Open Light", { color = Color.GREEN })
 
 local BLEED_AIR_ATTRIBUTES = { positions = { "OPEN", "AUTO", "CLOSE" } }
 
@@ -1268,18 +1269,18 @@ C_130J:definePushButton("RCP_OFS_MODE", devices.NAV_RADAR, 3005, 406, RADAR_CONT
 C_130J:definePushButton("RCP_FRZ_MODE", devices.NAV_RADAR, 3006, 407, RADAR_CONTROL_PANEL, "Radar FRZ Mode Switch")
 C_130J:definePushButton("RCP_PEN_MODE", devices.NAV_RADAR, 3007, 408, RADAR_CONTROL_PANEL, "Radar PEN Mode Switch")
 C_130J:definePushButton("RCP_SCTR_MODE", devices.NAV_RADAR, 3008, 409, RADAR_CONTROL_PANEL, "Radar SCTR Mode Switch")
-C_130J:defineIndicatorLight("RCP_PRCN_MODE_LED", 4077, RADAR_CONTROL_PANEL, "Radar PRCN Mode Switch Led", { color = "Green" })
-C_130J:defineIndicatorLight("RCP_MAP_MODE_LED", 4078, RADAR_CONTROL_PANEL, "Radar MAP Mode Switch Led", { color = "Green" })
-C_130J:defineIndicatorLight("RCP_WX_MODE_LED", 4079, RADAR_CONTROL_PANEL, "Radar WX Mode Switch Led", { color = "Green" })
-C_130J:defineIndicatorLight("RCP_SP_MODE_LED", 4080, RADAR_CONTROL_PANEL, "Radar SP Mode Switch Led", { color = "Green" })
-C_130J:defineIndicatorLight("RCP_MGM_MODE_LED", 4081, RADAR_CONTROL_PANEL, "Radar MGM Mode Switch Led", { color = "Green" })
-C_130J:defineIndicatorLight("RCP_WS_MODE_LED", 4082, RADAR_CONTROL_PANEL, "Radar WS Mode Switch Led", { color = "Green" })
-C_130J:defineIndicatorLight("RCP_BCN_MODE_LED", 4083, RADAR_CONTROL_PANEL, "Radar BCN Mode Switch Led", { color = "Green" })
-C_130J:defineIndicatorLight("RCP_PSEL_MODE_LED", 4084, RADAR_CONTROL_PANEL, "Radar PSEL Mode Switch Led", { color = "Green" })
-C_130J:defineIndicatorLight("RCP_OFS_MODE_LED", 4085, RADAR_CONTROL_PANEL, "Radar OFS Mode Switch Led", { color = "Green" })
-C_130J:defineIndicatorLight("RCP_FRZ_MODE_LED", 4086, RADAR_CONTROL_PANEL, "Radar FRZ Mode Switch Led", { color = "Green" })
-C_130J:defineIndicatorLight("RCP_PEN_MODE_LED", 4087, RADAR_CONTROL_PANEL, "Radar PEN Mode Switch Led", { color = "Green" })
-C_130J:defineIndicatorLight("RCP_SCTR_MODE_LED", 4088, RADAR_CONTROL_PANEL, "Radar SCTR Mode Switch Led", { color = "Green" })
+C_130J:defineIndicatorLight("RCP_PRCN_MODE_LED", 4077, RADAR_CONTROL_PANEL, "Radar PRCN Mode Switch Led", { color = Color.GREEN })
+C_130J:defineIndicatorLight("RCP_MAP_MODE_LED", 4078, RADAR_CONTROL_PANEL, "Radar MAP Mode Switch Led", { color = Color.GREEN })
+C_130J:defineIndicatorLight("RCP_WX_MODE_LED", 4079, RADAR_CONTROL_PANEL, "Radar WX Mode Switch Led", { color = Color.GREEN })
+C_130J:defineIndicatorLight("RCP_SP_MODE_LED", 4080, RADAR_CONTROL_PANEL, "Radar SP Mode Switch Led", { color = Color.GREEN })
+C_130J:defineIndicatorLight("RCP_MGM_MODE_LED", 4081, RADAR_CONTROL_PANEL, "Radar MGM Mode Switch Led", { color = Color.GREEN })
+C_130J:defineIndicatorLight("RCP_WS_MODE_LED", 4082, RADAR_CONTROL_PANEL, "Radar WS Mode Switch Led", { color = Color.GREEN })
+C_130J:defineIndicatorLight("RCP_BCN_MODE_LED", 4083, RADAR_CONTROL_PANEL, "Radar BCN Mode Switch Led", { color = Color.GREEN })
+C_130J:defineIndicatorLight("RCP_PSEL_MODE_LED", 4084, RADAR_CONTROL_PANEL, "Radar PSEL Mode Switch Led", { color = Color.GREEN })
+C_130J:defineIndicatorLight("RCP_OFS_MODE_LED", 4085, RADAR_CONTROL_PANEL, "Radar OFS Mode Switch Led", { color = Color.GREEN })
+C_130J:defineIndicatorLight("RCP_FRZ_MODE_LED", 4086, RADAR_CONTROL_PANEL, "Radar FRZ Mode Switch Led", { color = Color.GREEN })
+C_130J:defineIndicatorLight("RCP_PEN_MODE_LED", 4087, RADAR_CONTROL_PANEL, "Radar PEN Mode Switch Led", { color = Color.GREEN })
+C_130J:defineIndicatorLight("RCP_SCTR_MODE_LED", 4088, RADAR_CONTROL_PANEL, "Radar SCTR Mode Switch Led", { color = Color.GREEN })
 
 -- Pilot Intercommunications System Control Panel
 local PLT_ICS_PANEL = "PLT Intercommunications System Control Panel"
@@ -1445,10 +1446,10 @@ C_130J:definePushButton("PLT_CNI_KBD_Z", devices.P_CNI, 3067, 1165, PLT_CNI_MU, 
 C_130J:definePushButton("PLT_CNI_KBD_SLASH", devices.P_CNI, 3068, 1168, PLT_CNI_MU, "Pilot CNI-MU / Key")
 C_130J:definePushButton("PLT_CNI_KBD_DEL", devices.P_CNI, 3028, 1167, PLT_CNI_MU, "Pilot CNI-MU DEL Key")
 C_130J:definePushButton("PLT_CNI_KBD_CLR", devices.P_CNI, 3029, 1169, PLT_CNI_MU, "Pilot CNI-MU CLR Key")
-C_130J:defineIndicatorLight("PLT_CNI_DSPY_LED", 4137, PLT_CNI_MU, "Pilot CNI-MU DSPY Light", { color = "Green" })
-C_130J:defineIndicatorLight("PLT_CNI_MSG_LED", 4138, PLT_CNI_MU, "Pilot CNI-MU MSG Light", { color = "Green" })
-C_130J:defineIndicatorLight("PLT_CNI_FAIL_LED", 4139, PLT_CNI_MU, "Pilot CNI-MU FAIL Light", { color = "Yellow" })
-C_130J:defineIndicatorLight("PLT_CNI_OFSET_LED", 4140, PLT_CNI_MU, "Pilot CNI-MU OFSET Light", { color = "Green" })
+C_130J:defineIndicatorLight("PLT_CNI_DSPY_LED", 4137, PLT_CNI_MU, "Pilot CNI-MU DSPY Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("PLT_CNI_MSG_LED", 4138, PLT_CNI_MU, "Pilot CNI-MU MSG Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("PLT_CNI_FAIL_LED", 4139, PLT_CNI_MU, "Pilot CNI-MU FAIL Light", { color = Color.YELLOW })
+C_130J:defineIndicatorLight("PLT_CNI_OFSET_LED", 4140, PLT_CNI_MU, "Pilot CNI-MU OFSET Light", { color = Color.GREEN })
 C_130J:defineFloat("PLT_CNI_EXEC_LED", 3990, { 0, 1 }, PLT_CNI_MU, "Pilot CNI-MU EXEC Light (Green)")
 
 -- Copilot Communication/Navigation/Identification Management Unit
@@ -1522,10 +1523,10 @@ C_130J:definePushButton("CPLT_CNI_KBD_Z", devices.C_CNI, 3067, 1235, CPLT_CNI_MU
 C_130J:definePushButton("CPLT_CNI_KBD_SLASH", devices.C_CNI, 3068, 1238, CPLT_CNI_MU, "Copilot CNI-MU / Key")
 C_130J:definePushButton("CPLT_CNI_KBD_DEL", devices.C_CNI, 3028, 1237, CPLT_CNI_MU, "Copilot CNI-MU DEL Key")
 C_130J:definePushButton("CPLT_CNI_KBD_CLR", devices.C_CNI, 3029, 1239, CPLT_CNI_MU, "Copilot CNI-MU CLR Key")
-C_130J:defineIndicatorLight("CPLT_CNI_DSPY_LED", 4141, CPLT_CNI_MU, "Copilot CNI-MU DSPY Light", { color = "Green" })
-C_130J:defineIndicatorLight("CPLT_CNI_MSG_LED", 4142, CPLT_CNI_MU, "Copilot CNI-MU MSG Light", { color = "Green" })
-C_130J:defineIndicatorLight("CPLT_CNI_FAIL_LED", 4143, CPLT_CNI_MU, "Copilot CNI-MU FAIL Light", { color = "Yellow" })
-C_130J:defineIndicatorLight("CPLT_CNI_OFSET_LED", 4144, CPLT_CNI_MU, "Copilot CNI-MU OFSET Light", { color = "Green" })
+C_130J:defineIndicatorLight("CPLT_CNI_DSPY_LED", 4141, CPLT_CNI_MU, "Copilot CNI-MU DSPY Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("CPLT_CNI_MSG_LED", 4142, CPLT_CNI_MU, "Copilot CNI-MU MSG Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("CPLT_CNI_FAIL_LED", 4143, CPLT_CNI_MU, "Copilot CNI-MU FAIL Light", { color = Color.YELLOW })
+C_130J:defineIndicatorLight("CPLT_CNI_OFSET_LED", 4144, CPLT_CNI_MU, "Copilot CNI-MU OFSET Light", { color = Color.GREEN })
 C_130J:defineFloat("CPLT_CNI_EXEC_LED", 3992, { 0, 1 }, CPLT_CNI_MU, "Copilot CNI-MU EXEC Light (Green)")
 
 -- Augmented Communication/Navigation/Identification Management Unit
@@ -1599,10 +1600,10 @@ C_130J:definePushButton("AUG_CNI_KBD_Z", devices.AC_CNI, 3067, 1305, AUG_CNI_MU,
 C_130J:definePushButton("AUG_CNI_KBD_SLASH", devices.AC_CNI, 3068, 1308, AUG_CNI_MU, "Aug Crew CNI-MU / Key")
 C_130J:definePushButton("AUG_CNI_KBD_DEL", devices.AC_CNI, 3028, 1307, AUG_CNI_MU, "Aug Crew CNI-MU DEL Key")
 C_130J:definePushButton("AUG_CNI_KBD_CLR", devices.AC_CNI, 3029, 1309, AUG_CNI_MU, "Aug Crew CNI-MU CLR Key")
-C_130J:defineIndicatorLight("AUG_CNI_DSPY_LED", 4145, AUG_CNI_MU, "Aug Crew CNI-MU DSPY Light", { color = "Green" })
-C_130J:defineIndicatorLight("AUG_CNI_MSG_LED", 4146, AUG_CNI_MU, "Aug Crew CNI-MU MSG Light", { color = "Green" })
-C_130J:defineIndicatorLight("AUG_CNI_FAIL_LED", 4147, AUG_CNI_MU, "Aug Crew CNI-MU FAIL Light", { color = "Yellow" })
-C_130J:defineIndicatorLight("AUG_CNI_OFSET_LED", 4148, AUG_CNI_MU, "Aug Crew CNI-MU OFSET Light", { color = "Green" })
+C_130J:defineIndicatorLight("AUG_CNI_DSPY_LED", 4145, AUG_CNI_MU, "Aug Crew CNI-MU DSPY Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("AUG_CNI_MSG_LED", 4146, AUG_CNI_MU, "Aug Crew CNI-MU MSG Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("AUG_CNI_FAIL_LED", 4147, AUG_CNI_MU, "Aug Crew CNI-MU FAIL Light", { color = Color.YELLOW })
+C_130J:defineIndicatorLight("AUG_CNI_OFSET_LED", 4148, AUG_CNI_MU, "Aug Crew CNI-MU OFSET Light", { color = Color.GREEN })
 C_130J:defineFloat("AUG_CNI_EXEC_LED", 3994, { 0, 1 }, AUG_CNI_MU, "Aug Crew CNI-MU EXEC Light (Green)")
 
 -- Pilot Remote Heading and Course Selector
@@ -1627,10 +1628,10 @@ C_130J:definePushButton("CC_LSGI_ENGINE_3_SWITCH", devices.MECH_INTERFACE, 3006,
 C_130J:definePushButton("CC_LSGI_ENGINE_4_SWITCH", devices.MECH_INTERFACE, 3007, 49, THROTTLE_QUADRANT, "Engine 4 LSGI Select Switch")
 C_130J:definePushButton("CC_L_ATHROTTLE_DISC", devices.AP_INTERFACE, 3035, 19, THROTTLE_QUADRANT, "Left Autothrottle Disconnect Button")
 C_130J:definePushButton("CC_R_ATHROTTLE_DISC", devices.AP_INTERFACE, 3036, 20, THROTTLE_QUADRANT, "Right Autothrottle Disconnect Button")
-C_130J:defineIndicatorLight("CC_LSGI_ENGINE_1_LED", 4091, THROTTLE_QUADRANT, "Engine 1 LSGI Switch Low Led", { color = "Green" })
-C_130J:defineIndicatorLight("CC_LSGI_ENGINE_2_LED", 4092, THROTTLE_QUADRANT, "Engine 2 LSGI Switch Low Led", { color = "Green" })
-C_130J:defineIndicatorLight("CC_LSGI_ENGINE_3_LED", 4093, THROTTLE_QUADRANT, "Engine 3 LSGI Switch Low Led", { color = "Green" })
-C_130J:defineIndicatorLight("CC_LSGI_ENGINE_4_LED", 4094, THROTTLE_QUADRANT, "Engine 4 LSGI Switch Low Led", { color = "Green" })
+C_130J:defineIndicatorLight("CC_LSGI_ENGINE_1_LED", 4091, THROTTLE_QUADRANT, "Engine 1 LSGI Switch Low Led", { color = Color.GREEN })
+C_130J:defineIndicatorLight("CC_LSGI_ENGINE_2_LED", 4092, THROTTLE_QUADRANT, "Engine 2 LSGI Switch Low Led", { color = Color.GREEN })
+C_130J:defineIndicatorLight("CC_LSGI_ENGINE_3_LED", 4093, THROTTLE_QUADRANT, "Engine 3 LSGI Switch Low Led", { color = Color.GREEN })
+C_130J:defineIndicatorLight("CC_LSGI_ENGINE_4_LED", 4094, THROTTLE_QUADRANT, "Engine 4 LSGI Switch Low Led", { color = Color.GREEN })
 
 -- Cursor Control Panel
 local CURSOR_CONTROL_PANEL = "Cursor Control Panel"
@@ -1690,20 +1691,20 @@ C_130J:definePushButton("DSP_RWR_MODE", devices.CMS_MGR, 3010, 55, DEFENSIVE_SYS
 C_130J:definePushButton("DSP_RWR_HANDOFF", devices.CMS_MGR, 3011, 56, DEFENSIVE_SYSTEMS, "RWR HANDOFF Switch")
 C_130J:definePushButton("DSP_RWR_ALT", devices.CMS_MGR, 3012, 57, DEFENSIVE_SYSTEMS, "RWR ALT Switch")
 C_130J:definePushButton("DSP_RWR_TGT_SEP", devices.CMS_MGR, 3013, 58, DEFENSIVE_SYSTEMS, "RWR TGT SEP Switch")
-C_130J:defineIndicatorLight("DSP_RWR_SRCH_LED", 4097, DEFENSIVE_SYSTEMS, "RWR SRCH Switch Light", { color = "Green" })
-C_130J:defineIndicatorLight("DSP_RWR_MODE_LED", 4098, DEFENSIVE_SYSTEMS, "RWR MODE Switch Light", { color = "Green" })
-C_130J:defineIndicatorLight("DSP_RWR_HANDOFF_LED", 4099, DEFENSIVE_SYSTEMS, "RWR HANDOFF Switch Light", { color = "Green" })
-C_130J:defineIndicatorLight("DSP_RWR_ALT_LED", 4100, DEFENSIVE_SYSTEMS, "RWR ALT Switch Light", { color = "Green" })
-C_130J:defineIndicatorLight("DSP_RWR_TGT_SEP_LED", 4101, DEFENSIVE_SYSTEMS, "RWR TGT SEP Switch Light", { color = "Green" })
+C_130J:defineIndicatorLight("DSP_RWR_SRCH_LED", 4097, DEFENSIVE_SYSTEMS, "RWR SRCH Switch Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("DSP_RWR_MODE_LED", 4098, DEFENSIVE_SYSTEMS, "RWR MODE Switch Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("DSP_RWR_HANDOFF_LED", 4099, DEFENSIVE_SYSTEMS, "RWR HANDOFF Switch Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("DSP_RWR_ALT_LED", 4100, DEFENSIVE_SYSTEMS, "RWR ALT Switch Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("DSP_RWR_TGT_SEP_LED", 4101, DEFENSIVE_SYSTEMS, "RWR TGT SEP Switch Light", { color = Color.GREEN })
 
 -- Aerial Delivery Panel
 local AERIAL_DELIVERY = "Aerial Delivery Panel"
 C_130J:defineC130Springloaded_3PosTumb("ADP_RAMP_DOOR", devices.MECH_INTERFACE, 3031, 479, AERIAL_DELIVERY, "Ramp/Door Control Switch", { positions = { "CLOSE", "OFF", "OPEN" } })
-C_130J:defineIndicatorLight("ADP_RAMP_DOOR_LED", 4075, AERIAL_DELIVERY, "Ramp/Door Control Switch Light", { color = "Green" })
+C_130J:defineIndicatorLight("ADP_RAMP_DOOR_LED", 4075, AERIAL_DELIVERY, "Ramp/Door Control Switch Light", { color = Color.GREEN })
 C_130J:definePushButton("ADP_AIRDROP_CAUTION", devices.MECH_INTERFACE, 3026, 397, AERIAL_DELIVERY, "Airdrop Caution Control Button")
-C_130J:defineIndicatorLight("ADP_AIRDROP_CAUTION_LED", 4095, AERIAL_DELIVERY, "Airdrop Caution Light", { color = "Yellow" })
+C_130J:defineIndicatorLight("ADP_AIRDROP_CAUTION_LED", 4095, AERIAL_DELIVERY, "Airdrop Caution Light", { color = Color.YELLOW })
 C_130J:definePushButton("ADP_AIRDROP_JUMP", devices.MECH_INTERFACE, 3027, 326, AERIAL_DELIVERY, "Airdrop Jump Control Button")
-C_130J:defineIndicatorLight("ADP_AIRDROP_JUMP_LED", 4096, AERIAL_DELIVERY, "Airdrop Jump Light", { color = "Green" })
+C_130J:defineIndicatorLight("ADP_AIRDROP_JUMP_LED", 4096, AERIAL_DELIVERY, "Airdrop Jump Light", { color = Color.GREEN })
 C_130J:defineToggleSwitch("ADP_RELEASE_CHUTE_COVER", devices.MECH_INTERFACE, 3028, 76, AERIAL_DELIVERY, "Chute Release Button Cover", { positions = CommonPositions.COVER })
 C_130J:defineToggleSwitch("ADP_RELEASE_CHUTE_BUTTON", devices.MECH_INTERFACE, 3029, 77, AERIAL_DELIVERY, "Chute Release Button")
 C_130J:defineToggleSwitch("ADP_AIR_DEFLECTOR", devices.MECH_INTERFACE, 3024, 478, AERIAL_DELIVERY, "Air Deflector Control Switch", { positions = { "CLOSE", "OPEN" } })
@@ -1719,8 +1720,8 @@ C_130J:defineToggleSwitch("AFCS_PLT_ENGAGE_SWITCH", devices.AP_INTERFACE, 3011, 
 C_130J:defineToggleSwitch("AFCS_CPLT_ENGAGE_SWITCH", devices.AP_INTERFACE, 3012, 53, AFCS_PANEL, "Copilot AFCS Engage Switch")
 C_130J:definePushButton("AFCS_PITCH_AXIS_SWITCH", devices.AP_INTERFACE, 3013, 51, AFCS_PANEL, "AFCS Pitch Axis Deselect Switch")
 C_130J:definePushButton("AFCS_LATERAL_AXIS_SWITCH", devices.AP_INTERFACE, 3014, 73, AFCS_PANEL, "AFCS Lateral Axis Deselect Switch")
-C_130J:defineIndicatorLight("AFCS_PITCH_AXIS_SWITCH_LED", 4089, AFCS_PANEL, "AFCS Pitch Axis Deselect Light", { color = "Green" })
-C_130J:defineIndicatorLight("AFCS_LATERAL_AXIS_SWITCH_LED", 4090, AFCS_PANEL, "AFCS Lateral Axis Deselect Light", { color = "Green" })
+C_130J:defineIndicatorLight("AFCS_PITCH_AXIS_SWITCH_LED", 4089, AFCS_PANEL, "AFCS Pitch Axis Deselect Light", { color = Color.GREEN })
+C_130J:defineIndicatorLight("AFCS_LATERAL_AXIS_SWITCH_LED", 4090, AFCS_PANEL, "AFCS Lateral Axis Deselect Light", { color = Color.GREEN })
 
 -- ARC-210
 local ARC_210 = "ARC-210"

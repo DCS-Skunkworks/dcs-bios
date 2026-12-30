@@ -5,7 +5,7 @@ local DeprecatedAttributeDocumentation = require("Scripts.DCS-BIOS.lib.modules.d
 --- @class ControlAttributeDocumentation
 --- @field deprecated DeprecatedAttributeDocumentation? whether the control has been deprecated
 --- @field positions string[]? descriptions of each position of the control
---- @field color string? the color of the light, if any
+--- @field color Color? the color of the light, if any
 local ControlAttributeDocumentation = {}
 
 --- @param deprecated DeprecatedAttributeDocumentation? whether the control has been deprecated
