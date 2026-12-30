@@ -84,7 +84,7 @@ Getting started with DCS-BIOS is easy! Just follow these simple steps.
 
 The recommended way to install DCS-BIOS is with [Argus][argus-url]. Argus can be downloaded from [dcsbios.com][dcs-bios-site-url].
 
-![Static Badge](https://img.shields.io/badge/Get%20Argus-123a0c?style=for-the-badge&link=https%3A%2F%2Fdcsbios.com)
+[![Get Argus](https://img.shields.io/badge/Get%20Argus-123a0c?style=for-the-badge&link=https%3A%2F%2Fdcsbios.com)][dcs-bios-site-url]
 
 #### Manual
 
