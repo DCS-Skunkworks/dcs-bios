@@ -37,9 +37,6 @@
     <li>
       <a href="#getting-started">Getting Started</a>
       <ul>
-        <li><a href="#prerequisites">Prerequisites</a></li>
-      </ul>
-      <ul>
         <li><a href="#installation">Installation</a></li>
       </ul>
     </li>
@@ -81,9 +78,19 @@ DCS-BIOS is an `Export.lua` script for use with [DCS: World][dcs-url], enabling 
 
 Getting started with DCS-BIOS is easy! Just follow these simple steps. 
 
-### Prerequisites
+### Installation
 
-#### Find your DCS Scripts folder
+#### Automatic (Recommended)
+
+The recommended way to install DCS-BIOS is with [Argus][argus-url]. Argus can be downloaded from [dcsbios.com][dcs-bios-site-url].
+
+![Static Badge](https://img.shields.io/badge/Get%20Argus-123a0c?style=for-the-badge&link=https%3A%2F%2Fdcsbios.com)
+
+#### Manual
+
+##### Prerequisites
+
+###### Find your DCS Scripts folder
 
 Start by finding your DCS Saved Games folder. On Windows, this is likely either:
 - `C:\Users\USERNAME\Saved Games\DCS`
@@ -93,7 +100,7 @@ Within that folder, you find the folder called `Scripts`. Create one if it does 
 - `C:\Users\USERNAME\Saved Games\DCS\Scripts`
 - `C:\Users\USERNAME\Saved Games\DCS.openbeta\Scripts`
 
-### Installation
+##### Download & Extract
 
 > [!Note]
 > The process for updating DCS-BIOS is exactly the same as installing it.
@@ -301,5 +308,7 @@ For questions, consider asking in our [Discussions][discussions-url] page, or re
 [dcsbiosbridge-url]: https://github.com/DCS-Skunkworks/DCSBIOSBridge/releases
 [developer-guide-url]: https://github.com/DCS-Skunkworks/dcs-bios/blob/main/Scripts/DCS-BIOS/doc/developerguide.adoc
 [contributing-url]: https://github.com/DCS-Skunkworks/dcs-bios/blob/main/CONTRIBUTING.md
+[argus-url]: https://github.com/DCS-Skunkworks/argus
+[dcs-bios-site-url]: https://dcsbios.com
 
 [client-lib-dcs-bios-communicator-url]: https://github.com/charliefoxtwo/DCS-BIOS-Communicator
