@@ -1,5 +1,6 @@
 module("A_4E_C", package.seeall)
 
+local Color = require("Scripts.DCS-BIOS.lib.modules.Color")
 local Module = require("Scripts.DCS-BIOS.lib.modules.Module")
 
 --- @class A_4E_C: Module
@@ -62,12 +63,12 @@ A_4E_C:defineFloat("AOA_G", 840, { 0, 1 }, "Main Flight Instruments", "Angle Of 
 A_4E_C:defineFloat("D_GUNSIGHT_REFLECTOR", 894, { 0, 1 }, "Gunsight", "Gunsight Reflector Elevation")
 
 --Caution Light ladder
-A_4E_C:defineIndicatorLight("D_FUELBOOST_CAUTION", 860, "Warning Lamps", "Fuel Boost-Caution Ladder (yellow)")
-A_4E_C:defineIndicatorLight("D_CONTHYD_CAUTION", 861, "Warning Lamps", "Control Hydraulics-Caution Ladder (yellow)")
-A_4E_C:defineIndicatorLight("D_UTILHYD_CAUTION", 862, "Warning Lamps", "Utility Hydraulics-Caution Ladder (yellow)")
-A_4E_C:defineIndicatorLight("D_FUELTRANS_CAUTION", 863, "Warning Lamps", "Fuel Transfer-Caution Ladder (yellow)")
-A_4E_C:defineIndicatorLight("D_SPDBRK_CAUTION", 864, "Warning Lamps", "Speed Break-Caution Ladder (yellow)")
-A_4E_C:defineIndicatorLight("D_SPOILER_CAUTION", 865, "Warning Lamps", "Spoiler-Caution Ladder (yellow)")
+A_4E_C:defineIndicatorLight("D_FUELBOOST_CAUTION", 860, "Warning Lamps", "Fuel Boost-Caution Ladder", { color = Color.YELLOW })
+A_4E_C:defineIndicatorLight("D_CONTHYD_CAUTION", 861, "Warning Lamps", "Control Hydraulics-Caution Ladder", { color = Color.YELLOW })
+A_4E_C:defineIndicatorLight("D_UTILHYD_CAUTION", 862, "Warning Lamps", "Utility Hydraulics-Caution Ladder", { color = Color.YELLOW })
+A_4E_C:defineIndicatorLight("D_FUELTRANS_CAUTION", 863, "Warning Lamps", "Fuel Transfer-Caution Ladder", { color = Color.YELLOW })
+A_4E_C:defineIndicatorLight("D_SPDBRK_CAUTION", 864, "Warning Lamps", "Speed Break-Caution Ladder", { color = Color.YELLOW })
+A_4E_C:defineIndicatorLight("D_SPOILER_CAUTION", 865, "Warning Lamps", "Spoiler-Caution Ladder", { color = Color.YELLOW })
 
 --BDHI
 A_4E_C:defineFloat("BDHI_HDG", 780, { 0, 1 }, "BDHI", "BDHI Heading")
@@ -81,26 +82,26 @@ A_4E_C:defineFloat("BDHI_ILS_GS", 381, { -1, 1 }, "BDHI", "BDHI ILS GS")
 A_4E_C:defineFloat("BDHI_ILS_LOC", 382, { -1, 1 }, "BDHI", "BDHI ILS LOC")
 
 --WARN LAMPS
-A_4E_C:defineIndicatorLight("D_RADAR_WARN", 605, "Warning Lamps", "Radar Altitude Warning (red)")
-A_4E_C:defineIndicatorLight("D_OIL_LOW", 150, "Warning Lamps", "Oil Low Light (yellow)")
-A_4E_C:defineIndicatorLight("D_GLARE_WHEELS", 154, "Warning Lamps", "Glareshield Wheels (white)")
-A_4E_C:defineIndicatorLight("D_GLARE_LABS", 155, "Warning Lamps", "Glareshield LABS (yellow)")
-A_4E_C:defineIndicatorLight("D_GLARE_LAWS", 156, "Warning Lamps", "Glareshield LAWS (red)")
-A_4E_C:defineIndicatorLight("D_GLARE_OBST", 157, "Warning Lamps", "Glareshield OBST (yellow)")
-A_4E_C:defineIndicatorLight("D_GLARE_IFF", 158, "Warning Lamps", "Glareshield IFF (white)")
-A_4E_C:defineIndicatorLight("D_GLARE_FIRE", 159, "Warning Lamps", "Glareshield Fire (red)")
-A_4E_C:defineIndicatorLight("D_OXYGEN_LOW", 761, "Warning Lamps", "Oxygen Low (red)")
+A_4E_C:defineIndicatorLight("D_RADAR_WARN", 605, "Warning Lamps", "Radar Altitude Warning", { color = Color.RED })
+A_4E_C:defineIndicatorLight("D_OIL_LOW", 150, "Warning Lamps", "Oil Low Light", { color = Color.YELLOW })
+A_4E_C:defineIndicatorLight("D_GLARE_WHEELS", 154, "Warning Lamps", "Glareshield Wheels", { color = Color.WHITE })
+A_4E_C:defineIndicatorLight("D_GLARE_LABS", 155, "Warning Lamps", "Glareshield LABS", { color = Color.YELLOW })
+A_4E_C:defineIndicatorLight("D_GLARE_LAWS", 156, "Warning Lamps", "Glareshield LAWS", { color = Color.RED })
+A_4E_C:defineIndicatorLight("D_GLARE_OBST", 157, "Warning Lamps", "Glareshield OBST", { color = Color.YELLOW })
+A_4E_C:defineIndicatorLight("D_GLARE_IFF", 158, "Warning Lamps", "Glareshield IFF", { color = Color.WHITE })
+A_4E_C:defineIndicatorLight("D_GLARE_FIRE", 159, "Warning Lamps", "Glareshield Fire", { color = Color.RED })
+A_4E_C:defineIndicatorLight("D_OXYGEN_LOW", 761, "Warning Lamps", "Oxygen Low", { color = Color.RED })
 
 --LAMPS
-A_4E_C:defineIndicatorLight("GEAR_LIGHT", 27, "Mechanical Systems", "Landing Gear Light (red)")
-A_4E_C:defineIndicatorLight("AOA_GREEN", 850, "AOA Indicator", "AOA Indexer (green)")
-A_4E_C:defineIndicatorLight("AOA_YELLOW", 851, "AOA Indicator", "AOA Indexer (yellow)")
-A_4E_C:defineIndicatorLight("AOA_RED", 852, "AOA Indicator", "AOA Indexer (red)")
-A_4E_C:defineIndicatorLight("AWRS_POWER", 741, "Armament Panel", "AWRS Power Indicator Light (yellow)")
-A_4E_C:defineIndicatorLight("APC_LIGHT", 147, "ApproachPowerCompensator", "APC Indicator Light (red)")
-A_4E_C:defineIndicatorLight("D_ADVISORY_INRANGE", 866, "Advisory Lights", "In Range Light (yellow)")
-A_4E_C:defineIndicatorLight("D_ADVISORY_SETRANGE", 867, "Advisory Lights", "Set Range Light (yellow)")
-A_4E_C:defineIndicatorLight("D_ADVISORY_DIVE", 868, "Advisory Lights", "Dive Light (yellow)")
+A_4E_C:defineIndicatorLight("GEAR_LIGHT", 27, "Mechanical Systems", "Landing Gear Light", { color = Color.RED })
+A_4E_C:defineIndicatorLight("AOA_GREEN", 850, "AOA Indicator", "AOA Indexer", { color = Color.GREEN })
+A_4E_C:defineIndicatorLight("AOA_YELLOW", 851, "AOA Indicator", "AOA Indexer", { color = Color.YELLOW })
+A_4E_C:defineIndicatorLight("AOA_RED", 852, "AOA Indicator", "AOA Indexer", { color = Color.RED })
+A_4E_C:defineIndicatorLight("AWRS_POWER", 741, "Armament Panel", "AWRS Power Indicator Light", { color = Color.YELLOW })
+A_4E_C:defineIndicatorLight("APC_LIGHT", 147, "ApproachPowerCompensator", "APC Indicator Light", { color = Color.RED })
+A_4E_C:defineIndicatorLight("D_ADVISORY_INRANGE", 866, "Advisory Lights", "In Range Light", { color = Color.YELLOW })
+A_4E_C:defineIndicatorLight("D_ADVISORY_SETRANGE", 867, "Advisory Lights", "Set Range Light", { color = Color.YELLOW })
+A_4E_C:defineIndicatorLight("D_ADVISORY_DIVE", 868, "Advisory Lights", "Dive Light", { color = Color.YELLOW })
 
 --Radar Scope
 A_4E_C:defineFloat("APG53A_LEFTRANGE", 406, { 0, 1 }, "Radar Control Panel Gauges", "Radar Profile Range")
@@ -110,7 +111,7 @@ A_4E_C:defineFloat("AFCS_HDG_10S", 168, { 0, 1 }, "AFCS", "AFCS Heading 10's")
 A_4E_C:defineFloat("AFCS_HDG_1S", 169, { 0, 1 }, "AFCS", "AFCS Heading 1's")
 
 -- APN-153 Doppler Radar
-A_4E_C:defineIndicatorLight("APN153_MEMORYLIGHT", 171, "Doppler Nav Lights", "Memory Light (yellow)")
+A_4E_C:defineIndicatorLight("APN153_MEMORYLIGHT", 171, "Doppler Nav Lights", "Memory Light", { color = Color.YELLOW })
 A_4E_C:defineFloat("APN153_DRIFT_GAUGE", 172, { -1, 1 }, "Doppler Nav", "Drift Gauge")
 A_4E_C:defineFloat("APN153_SPEED_X00", 173, { 0, 1 }, "Doppler Nav", "Speed Xnn")
 A_4E_C:defineFloat("APN153_SPEED_0X0", 174, { 0, 1 }, "Doppler Nav", "Speed nXn")
@@ -179,13 +180,13 @@ A_4E_C:defineFloat("STOPWATCH_SECS", 145, { 0, 1 }, "Clock", "Stopwatch Seconds"
 
 --ECM Panel
 A_4E_C:defineIndicatorLight("RWR_LIGHT", 373, "ECM Panel Lights", "Glareshield RWR Light")
-A_4E_C:defineIndicatorLight("ECM_TEST_LIGHT", 514, "ECM Panel Lights", "ECM Test Light (white)")
-A_4E_C:defineIndicatorLight("ECM_GO_LIGHT", 515, "ECM Panel Lights", "ECM GO Light (green)")
-A_4E_C:defineIndicatorLight("ECM_NOGO_LIGHT", 516, "ECM Panel Lights", "ECM NO GO Light (red)")
-A_4E_C:defineIndicatorLight("ECM_SAM_LIGHT", 517, "ECM Panel Lights", "ECM SAM Light (red)")
-A_4E_C:defineIndicatorLight("ECM_RPT_LIGHT", 518, "ECM Panel Lights", "ECM RPT Light (green)")
-A_4E_C:defineIndicatorLight("ECM_STBY_LIGHT", 519, "ECM Panel Lights", "ECM STBY Light (yellow)")
-A_4E_C:defineIndicatorLight("ECM_REC_LIGHT", 500, "ECM Panel Lights", "ECM REC Light (red)")
+A_4E_C:defineIndicatorLight("ECM_TEST_LIGHT", 514, "ECM Panel Lights", "ECM Test Light", { color = Color.WHITE })
+A_4E_C:defineIndicatorLight("ECM_GO_LIGHT", 515, "ECM Panel Lights", "ECM GO Light", { color = Color.GREEN })
+A_4E_C:defineIndicatorLight("ECM_NOGO_LIGHT", 516, "ECM Panel Lights", "ECM NO GO Light", { color = Color.RED })
+A_4E_C:defineIndicatorLight("ECM_SAM_LIGHT", 517, "ECM Panel Lights", "ECM SAM Light", { color = Color.RED })
+A_4E_C:defineIndicatorLight("ECM_RPT_LIGHT", 518, "ECM Panel Lights", "ECM RPT Light", { color = Color.GREEN })
+A_4E_C:defineIndicatorLight("ECM_STBY_LIGHT", 519, "ECM Panel Lights", "ECM STBY Light", { color = Color.YELLOW })
+A_4E_C:defineIndicatorLight("ECM_REC_LIGHT", 500, "ECM Panel Lights", "ECM REC Light", { color = Color.RED })
 
 A_4E_C:defineFloat("CANOPY_POS", 26, { 0, 1 }, "Mechanical Systems", "Canopy Position")
 

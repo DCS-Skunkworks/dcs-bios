@@ -1,5 +1,6 @@
 module("I-16", package.seeall)
 
+local Color = require("Scripts.DCS-BIOS.lib.modules.Color")
 local Module = require("Scripts.DCS-BIOS.lib.modules.Module")
 
 --- @class I_16: Module
@@ -106,8 +107,8 @@ I_16:defineFloat("DOOR_POS_L", 251, { 0, 1 }, "Gauges", "Left Door Position")
 I_16:defineFloat("DOOR_POS_R", 249, { 0, 1 }, "Gauges", "Right Door Position")
 
 -- Warning, Caution and IndicatorLights
-I_16:defineIndicatorLight("PANEL_GLOW", 82, "Warning, Caution and IndicatorLights", "Panel Glow (yellow)")
-I_16:defineIndicatorLight("NEEDLE_GLOW", 195, "Warning, Caution and IndicatorLights", "Panel Needle Glow (yellow)")
+I_16:defineIndicatorLight("PANEL_GLOW", 82, "Warning, Caution and IndicatorLights", "Panel Glow", { color = Color.YELLOW })
+I_16:defineIndicatorLight("NEEDLE_GLOW", 195, "Warning, Caution and IndicatorLights", "Panel Needle Glow", { color = Color.YELLOW })
 
 I_16:defineToggleSwitch("EXT_FUEL_VALVE", 2, 3102, 102, "Motor", "External Fuel Tank Valve")
 I_16:definePushButton("JETT_FUEL_TANK", 7, 3103, 103, "Weapons", "Jettison Fuel Tank")

@@ -1,5 +1,6 @@
 module("F-86F Sabre", package.seeall)
 
+local Color = require("Scripts.DCS-BIOS.lib.modules.Color")
 local Module = require("Scripts.DCS-BIOS.lib.modules.Module")
 
 --- @class F_86F_Sabre: Module
@@ -185,19 +186,19 @@ F_86F_Sabre:definePotentiometer("WPN_SAFE_G_LIMIT_TEST_LGHT", 5, 3054, 226, { 0,
 F_86F_Sabre:defineRotary("WPN_RKT_INVL", 5, 3023, 1001, "Weapon System", "Rocket Intervalometer")
 F_86F_Sabre:defineTumb("WPN_TRG_DETENT", 5, 3048, 206, 0.5, { 0, 1 }, nil, false, "Stick", "Gun Trigger, SECOND DETENT/FIRST DETENT")
 
-F_86F_Sabre:defineIndicatorLight("LMP_ELEC_GENOFF", 617, "Lamps", "ELEC_GenOff Light (red)")
-F_86F_Sabre:defineIndicatorLight("LMP_ELEC_MAININVOFFSELECTALT", 610, "Lamps", "ELEC_MainInstInverterOffSelectAlt Light (yellow)")
-F_86F_Sabre:defineIndicatorLight("LMP_ELEC_BOTHINSTINVOFF", 611, "Lamps", "ELEC_BothInstInvertersOff Light (red)")
-F_86F_Sabre:defineIndicatorLight("LMP_ELEC_MAINRADARINVOFF", 612, "Lamps", "ELEC_MainRadarInverterOff Light (yellow)")
-F_86F_Sabre:defineIndicatorLight("LMP_HYDRO_ALTFLTCONTSYSOPER", 614, "Lamps", "HYDRO_AltFltContSysOper Light (yellow)")
+F_86F_Sabre:defineIndicatorLight("LMP_ELEC_GENOFF", 617, "Lamps", "ELEC_GenOff Light", { color = Color.RED })
+F_86F_Sabre:defineIndicatorLight("LMP_ELEC_MAININVOFFSELECTALT", 610, "Lamps", "ELEC_MainInstInverterOffSelectAlt Light", { color = Color.YELLOW })
+F_86F_Sabre:defineIndicatorLight("LMP_ELEC_BOTHINSTINVOFF", 611, "Lamps", "ELEC_BothInstInvertersOff Light", { color = Color.RED })
+F_86F_Sabre:defineIndicatorLight("LMP_ELEC_MAINRADARINVOFF", 612, "Lamps", "ELEC_MainRadarInverterOff Light", { color = Color.YELLOW })
+F_86F_Sabre:defineIndicatorLight("LMP_HYDRO_ALTFLTCONTSYSOPER", 614, "Lamps", "HYDRO_AltFltContSysOper Light", { color = Color.YELLOW })
 F_86F_Sabre:defineIndicatorLight("LMP_HYDRO_LEFTGEAR", 39, "Lamps", "Left Gear (as Lamp)")
 F_86F_Sabre:defineIndicatorLight("LMP_HYDRO_RIGHTGEAR", 41, "Lamps", "Right Gear (as Lamp)")
 F_86F_Sabre:defineIndicatorLight("LMP_HYDRO_NOSEGEAR", 40, "Lamps", "Nose Gear (as Lamp)")
-F_86F_Sabre:defineIndicatorLight("LMP_FUEL_OUTBDTANKSEMPTY", 625, "Lamps", "FUEL_OutbdTanksEmpty Light (yellow)")
-F_86F_Sabre:defineIndicatorLight("LMP_FIRE_DETECTION_FWDFIREWARNING", 615, "Lamps", "FIRE_DETECTION_FwdFireWarning Light (red)")
-F_86F_Sabre:defineIndicatorLight("LMP_FIRE_DETECTION_AFTFIREWARNING", 616, "Lamps", "FIRE_DETECTION_AftFireWarning Light (yellow)")
-F_86F_Sabre:defineIndicatorLight("LMP_CONTROL_TAKEOFFPOSIND", 613, "Lamps", "CONTROL_TakeOffPosInd Light (yellow)")
-F_86F_Sabre:defineIndicatorLight("LMP_WNW_SHLDANTIICE_HEAT", 621, "Lamps", "Windshield AntiIce Overheat Warning Light (yellow)")
+F_86F_Sabre:defineIndicatorLight("LMP_FUEL_OUTBDTANKSEMPTY", 625, "Lamps", "FUEL_OutbdTanksEmpty Light", { color = Color.YELLOW })
+F_86F_Sabre:defineIndicatorLight("LMP_FIRE_DETECTION_FWDFIREWARNING", 615, "Lamps", "FIRE_DETECTION_FwdFireWarning Light", { color = Color.RED })
+F_86F_Sabre:defineIndicatorLight("LMP_FIRE_DETECTION_AFTFIREWARNING", 616, "Lamps", "FIRE_DETECTION_AftFireWarning Light", { color = Color.YELLOW })
+F_86F_Sabre:defineIndicatorLight("LMP_CONTROL_TAKEOFFPOSIND", 613, "Lamps", "CONTROL_TakeOffPosInd Light", { color = Color.YELLOW })
+F_86F_Sabre:defineIndicatorLight("LMP_WNW_SHLDANTIICE_HEAT", 621, "Lamps", "Windshield AntiIce Overheat Warning Light", { color = Color.YELLOW })
 
 F_86F_Sabre:defineFloat("MIRRORS_DRAW", 3, { 0, 1 }, "Indicator", "mirrors_draw")
 F_86F_Sabre:defineFloat("STICKPITCH", 74, { 1, -1 }, "Indicator", "StickPitch")
@@ -366,11 +367,11 @@ F_86F_Sabre:defineIntegerFromGetter("HEADING_VALUE", getHDG, 65000, "Gauge Value
 -- F_86F_Sabre:defineIntegerFromGetter("VVI_VALUE", getVVI, 65000, "Gauge Values", "Verticl Velocity VVI")
 F_86F_Sabre:reserveIntValue(65000) -- negatives can't be sent, so this control serves no purpose
 
-F_86F_Sabre:defineIndicatorLight("RADAR_TGT_L", 618, "Lamps", "Radar Target Indicator Light (red)")
-F_86F_Sabre:defineIndicatorLight("BOMB_FRAG_L", 619, "Weapon System Lights", "Fragmentation Bombs Indicator Light (red)")
-F_86F_Sabre:defineIndicatorLight("GUN_UP_ARM_L", 622, "Weapon System Lights", "Upper Gun Arming Light (yellow)")
-F_86F_Sabre:defineIndicatorLight("GUN_MID_ARM_L", 623, "Weapon System Lights", "Middle Gun Arming Light (yellow)")
-F_86F_Sabre:defineIndicatorLight("GUN_LOW_ARM_L", 624, "Weapon System Lights", "Lower Gun Arming Light (yellow)")
+F_86F_Sabre:defineIndicatorLight("RADAR_TGT_L", 618, "Lamps", "Radar Target Indicator Light", { color = Color.RED })
+F_86F_Sabre:defineIndicatorLight("BOMB_FRAG_L", 619, "Weapon System Lights", "Fragmentation Bombs Indicator Light", { color = Color.RED })
+F_86F_Sabre:defineIndicatorLight("GUN_UP_ARM_L", 622, "Weapon System Lights", "Upper Gun Arming Light", { color = Color.YELLOW })
+F_86F_Sabre:defineIndicatorLight("GUN_MID_ARM_L", 623, "Weapon System Lights", "Middle Gun Arming Light", { color = Color.YELLOW })
+F_86F_Sabre:defineIndicatorLight("GUN_LOW_ARM_L", 624, "Weapon System Lights", "Lower Gun Arming Light", { color = Color.YELLOW })
 F_86F_Sabre:defineFloat("MISSLE_G_LIMIT_L", 823, { 0, 1 }, "Lamps", "Missle G Limit Light (as Float) (red)")
 F_86F_Sabre:defineFloat("BOMB_ALT_G", 728, { 0, 1 }, "Indicator", "Bombing Altimeter Altitude Gauge")
 F_86F_Sabre:defineFloat("WPN_RKT_INVL_G", 1000, { 0, 1 }, "Weapon System Lights", "Rocket Intervalometer Gauge")

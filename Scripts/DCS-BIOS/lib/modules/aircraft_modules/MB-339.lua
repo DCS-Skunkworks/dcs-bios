@@ -1,5 +1,6 @@
 module("MB-339", package.seeall)
 
+local Color = require("Scripts.DCS-BIOS.lib.modules.Color")
 local Control = require("Scripts.DCS-BIOS.lib.modules.documentation.Control")
 local ControlAttributeDocumentation = require("Scripts.DCS-BIOS.lib.modules.documentation.ControlAttributeDocumentation")
 local ControlType = require("Scripts.DCS-BIOS.lib.modules.documentation.ControlType")
@@ -987,8 +988,8 @@ MB_339:defineToggleSwitch("AFT_FC_MIRRORS", 1, COMMANDS.MirrorToggle, 594, "Flig
 MB_339:defineToggleSwitch("AFT_FC_AILERON_SERVO_CV", 1, COMMANDS.AftGuardAilServo, 288, "Flight Controls AFT", "Aft Aileron Servo Guard")
 MB_339:defineToggleSwitch("AFT_FC_AILERON_SERVO", 1, COMMANDS.AftAilServo, 289, "Flight Controls AFT", "Aft Aileron Servo Switch")
 
-MB_339:defineIndicatorLight("FW_FC_MARK_BEACON_L", 165, "Flight Controls Light", "Forward Marker Beacon Light (red)")
-MB_339:defineIndicatorLight("AFT_FC_MARK_BEACON_L", 167, "Flight Controls Light", "Aft Marker Beacon Light (red)")
+MB_339:defineIndicatorLight("FW_FC_MARK_BEACON_L", 165, "Flight Controls Light", "Forward Marker Beacon Light", { color = Color.RED })
+MB_339:defineIndicatorLight("AFT_FC_MARK_BEACON_L", 167, "Flight Controls Light", "Aft Marker Beacon Light", { color = Color.RED })
 
 --Pressurisation
 MB_339:defineToggleSwitch("PRESS_RAMAIR_SCOOP", 1, COMMANDS.RamAirScoop, 590, "Pressurisation", "Ram Air Scoop")
@@ -1126,13 +1127,13 @@ MB_339:defineFloat("WP_STAT6_G", 64, { 0, 1 }, "Weapons Gauges", "Station 6 Drum
 MB_339:defineFloat("WP_SEQU_G", 161, { 0, 1 }, "Weapons Gauges", "Sequence Drum")
 MB_339:defineFloat("WP_BOMB_FUZE_G", 162, { -1, 1 }, "Weapons Gauges", "Bomb Fuze Drum")
 
-MB_339:defineIndicatorLight("WP_MASTER_ARM_L", 163, "Weapons Lights", "Master Arm Light (red)")
-MB_339:defineIndicatorLight("WP_STAT1_L", 496, "Weapons Lights", "Station 1 Light (green)")
-MB_339:defineIndicatorLight("WP_STAT2_L", 497, "Weapons Lights", "Station 2 Light (green)")
-MB_339:defineIndicatorLight("WP_STAT3_L", 498, "Weapons Lights", "Station 3 Light (green)")
-MB_339:defineIndicatorLight("WP_STAT4_L", 499, "Weapons Lights", "Station 4 Light (green)")
-MB_339:defineIndicatorLight("WP_STAT5_L", 500, "Weapons Lights", "Station 5 Light (green)")
-MB_339:defineIndicatorLight("WP_STAT6_L", 501, "Weapons Lights", "Station 6 Light (green)")
+MB_339:defineIndicatorLight("WP_MASTER_ARM_L", 163, "Weapons Lights", "Master Arm Light", { color = Color.RED })
+MB_339:defineIndicatorLight("WP_STAT1_L", 496, "Weapons Lights", "Station 1 Light", { color = Color.GREEN })
+MB_339:defineIndicatorLight("WP_STAT2_L", 497, "Weapons Lights", "Station 2 Light", { color = Color.GREEN })
+MB_339:defineIndicatorLight("WP_STAT3_L", 498, "Weapons Lights", "Station 3 Light", { color = Color.GREEN })
+MB_339:defineIndicatorLight("WP_STAT4_L", 499, "Weapons Lights", "Station 4 Light", { color = Color.GREEN })
+MB_339:defineIndicatorLight("WP_STAT5_L", 500, "Weapons Lights", "Station 5 Light", { color = Color.GREEN })
+MB_339:defineIndicatorLight("WP_STAT6_L", 501, "Weapons Lights", "Station 6 Light", { color = Color.GREEN })
 
 --Gunsight
 MB_339:define3PosTumb("GUN_PWR", 1, COMMANDS.GunsightPower, 478, "Gunsight", "Gunsight Power")
@@ -1181,8 +1182,8 @@ MB_339:defineMultipositionSwitch("AFT_TCN_1", 1, COMMANDS.AftTacanChannelUnit, 5
 MB_339:defineMultipositionSwitch("AFT_TCN_10", 1, COMMANDS.AftTacanChannelTens, 574, 13, 0.08333, "TACAN AFT", "Aft TACAN Tens")
 MB_339:definePushButton("AFT_TCN_TEST", 1, COMMANDS.AftTacanTestButton, 575, "TACAN AFT", "Aft TACAN Test")
 
-MB_339:defineIndicatorLight("FW_TCN_TEST_L", 556, "TACAN Lights", "Forward TACAN Test Light (red)")
-MB_339:defineIndicatorLight("AFT_TCN_TEST_L", 576, "TACAN Lights", "Aft TACAN Test Light (red)")
+MB_339:defineIndicatorLight("FW_TCN_TEST_L", 556, "TACAN Lights", "Forward TACAN Test Light", { color = Color.RED })
+MB_339:defineIndicatorLight("AFT_TCN_TEST_L", 576, "TACAN Lights", "Aft TACAN Test Light", { color = Color.RED })
 
 MB_339:defineFloat("FW_TCN_XY_G", 557, { 0, 1 }, "TACAN Gauges", "Forward TACAN X/Y Drum")
 MB_339:defineFloat("FW_TCN_1_G", 558, { 0, 1 }, "TACAN Gauges", "Forward TACAN 1 Drum")
@@ -1247,8 +1248,8 @@ MB_339:defineSpringloaded_3PosTumb("AFT_COM2_SQUELCH", 1, COMMANDS.AftComm2Squel
 MB_339:defineToggleSwitch("AFT_COM2_MOD", 1, COMMANDS.AftComm2Modulation, 157, "Comm2 AFT", "Aft Comm 2 Modulation")
 MB_339:defineToggleSwitch("AFT_COM2_TOD", 1, COMMANDS.AftComm2Tod, 159, "Comm2 AFT", "Aft Comm 2 TOD")
 
-MB_339:defineIndicatorLight("FW_COM2_FAIL_L", 653, "Comm2 Lights", "Forward Comm 2 FAIL Light (red)")
-MB_339:defineIndicatorLight("AFT_COM2_FAIL_L", 293, "Comm2 Lights", "Aft Comm 2 FAIL Light (red)")
+MB_339:defineIndicatorLight("FW_COM2_FAIL_L", 653, "Comm2 Lights", "Forward Comm 2 FAIL Light", { color = Color.RED })
+MB_339:defineIndicatorLight("AFT_COM2_FAIL_L", 293, "Comm2 Lights", "Aft Comm 2 FAIL Light", { color = Color.RED })
 
 --ICS
 MB_339:defineToggleSwitch("FW_ICS_COM1_SW", 1, COMMANDS.FwdIcsComm1Switch, 115, "ICS FW", "Forward ICS COM1 Switch")
@@ -1319,7 +1320,7 @@ MB_339:defineFloat("CURTAIN_POS_G", 1999, { 0, 1 }, "Cockpit Gauges", "Curtain P
 --ELT
 MB_339:defineSpringloaded_3PosTumb("ELT_SW", 1, COMMANDS.EltSwitch, COMMANDS.EltSwitch, 727, "ELT", "ELT Switch")
 
-MB_339:defineIndicatorLight("ELT_L", 740, "ELT Lights", "ELT Light (red)")
+MB_339:defineIndicatorLight("ELT_L", 740, "ELT Lights", "ELT Light", { color = Color.RED })
 
 --IFF
 MB_339:defineMultipositionSwitch("IFF_MASTER", 1, COMMANDS.IffMaster, 714, 5, 0.25, "IFF", "IFF Master")
@@ -1350,12 +1351,12 @@ MB_339:defineFloat("IFF_MODE3A_100_G", 731, { 0, 1 }, "IFF Gauges", "IFF Mode 3/
 MB_339:defineFloat("IFF_MODE3A_10_G", 732, { 0, 1 }, "IFF Gauges", "IFF Mode 3/A 10 Drum")
 MB_339:defineFloat("IFF_MODE3A_1_G", 733, { 0, 1 }, "IFF Gauges", "IFF Mode 3/A 1 Drum")
 
-MB_339:defineIndicatorLight("IFF_TEST_GO_L", 724, "IFF Lights", "IFF Test Switch GO Light (green)")
-MB_339:defineIndicatorLight("IFF_TEST_NOGO_L", 725, "IFF Lights", "IFF Test Switch NOGO Light (red)")
-MB_339:defineIndicatorLight("IFF_TEST_REPLY_L", 726, "IFF Lights", "IFF Test Switch REPLY Light (green)")
-MB_339:defineIndicatorLight("IFF_ALT_L", 724, "IFF Lights", "IFF ALT Light (red)")
-MB_339:defineIndicatorLight("IFF_KIT_L", 725, "IFF Lights", "IFF KIT Light (red)")
-MB_339:defineIndicatorLight("IFF_ANT_L", 726, "IFF Lights", "IFF ANT Light (red)")
+MB_339:defineIndicatorLight("IFF_TEST_GO_L", 724, "IFF Lights", "IFF Test Switch GO Light", { color = Color.GREEN })
+MB_339:defineIndicatorLight("IFF_TEST_NOGO_L", 725, "IFF Lights", "IFF Test Switch NOGO Light", { color = Color.RED })
+MB_339:defineIndicatorLight("IFF_TEST_REPLY_L", 726, "IFF Lights", "IFF Test Switch REPLY Light", { color = Color.GREEN })
+MB_339:defineIndicatorLight("IFF_ALT_L", 724, "IFF Lights", "IFF ALT Light", { color = Color.RED })
+MB_339:defineIndicatorLight("IFF_KIT_L", 725, "IFF Lights", "IFF KIT Light", { color = Color.RED })
+MB_339:defineIndicatorLight("IFF_ANT_L", 726, "IFF Lights", "IFF ANT Light", { color = Color.RED })
 
 --Externals
 MB_339:defineFloatFromDrawArgument("EXT_SPEED_BRAKE", 21, "External Aircraft Model", "Speed Brake")

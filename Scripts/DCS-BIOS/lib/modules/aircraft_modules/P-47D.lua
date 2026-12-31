@@ -1,5 +1,6 @@
 module("P-47D", package.seeall)
 
+local Color = require("Scripts.DCS-BIOS.lib.modules.Color")
 local Module = require("Scripts.DCS-BIOS.lib.modules.Module")
 
 --- @class P_47D: Module
@@ -202,23 +203,23 @@ P_47D:definePotentiometer("TARGET_RANGE_SEL", 6, 3020, 36, { 0, 1 }, "Gun Sight"
 P_47D:defineToggleSwitch("RET_MASK_LVR", 6, 3006, 37, "Gun Sight", "Fixed Reticle Mask Lever")
 
 --Warning, Caution and IndicatorLights
-P_47D:defineIndicatorLight("TURB_OVER_SP_L", 59, "Warning, Caution and IndicatorLights", "Turbine Overspeed Light (red)")
-P_47D:defineIndicatorLight("FUEL_LVL_WARN_L", 69, "Warning, Caution and IndicatorLights", "Fuel Level Warning Light (yellow)")
-P_47D:defineIndicatorLight("GEAR_GN_L", 80, "Warning, Caution and IndicatorLights", "Landing Warning Light Right (green)")
-P_47D:defineIndicatorLight("GEAR_RD_L", 82, "Warning, Caution and IndicatorLights", "Landing Warning Light Left (red)")
-P_47D:defineIndicatorLight("RECOC_L_KEY_L", 95, "Warning, Caution and IndicatorLights", "Recognition Lights KEY Light (yellow)")
-P_47D:defineIndicatorLight("INSTR_L", 191, "Warning, Caution and IndicatorLights", "Instrument Lights (white)")
-P_47D:defineIndicatorLight("GAUGES_GLOW", 192, "Warning, Caution and IndicatorLights", "Photoluminescence Gauges (green)")
-P_47D:defineIndicatorLight("VHF_RADIO_A_L", 120, "Warning, Caution and IndicatorLights", "VHF Radio A Light (green)")
-P_47D:defineIndicatorLight("VHF_RADIO_B_L", 121, "Warning, Caution and IndicatorLights", "VHF Radio B Light (green)")
-P_47D:defineIndicatorLight("VHF_RADIO_C_L", 122, "Warning, Caution and IndicatorLights", "VHF Radio C Light (green)")
-P_47D:defineIndicatorLight("VHF_RADIO_D_L", 123, "Warning, Caution and IndicatorLights", "VHF Radio D Light (green)")
-P_47D:defineIndicatorLight("VHF_RADIO_TX_L", 124, "Warning, Caution and IndicatorLights", "VHF Radio TX Light (white)")
+P_47D:defineIndicatorLight("TURB_OVER_SP_L", 59, "Warning, Caution and IndicatorLights", "Turbine Overspeed Light", { color = Color.RED })
+P_47D:defineIndicatorLight("FUEL_LVL_WARN_L", 69, "Warning, Caution and IndicatorLights", "Fuel Level Warning Light", { color = Color.YELLOW })
+P_47D:defineIndicatorLight("GEAR_GN_L", 80, "Warning, Caution and IndicatorLights", "Landing Warning Light Right", { color = Color.GREEN })
+P_47D:defineIndicatorLight("GEAR_RD_L", 82, "Warning, Caution and IndicatorLights", "Landing Warning Light Left", { color = Color.RED })
+P_47D:defineIndicatorLight("RECOC_L_KEY_L", 95, "Warning, Caution and IndicatorLights", "Recognition Lights KEY Light", { color = Color.YELLOW })
+P_47D:defineIndicatorLight("INSTR_L", 191, "Warning, Caution and IndicatorLights", "Instrument Lights", { color = Color.WHITE })
+P_47D:defineIndicatorLight("GAUGES_GLOW", 192, "Warning, Caution and IndicatorLights", "Photoluminescence Gauges", { color = Color.GREEN })
+P_47D:defineIndicatorLight("VHF_RADIO_A_L", 120, "Warning, Caution and IndicatorLights", "VHF Radio A Light", { color = Color.GREEN })
+P_47D:defineIndicatorLight("VHF_RADIO_B_L", 121, "Warning, Caution and IndicatorLights", "VHF Radio B Light", { color = Color.GREEN })
+P_47D:defineIndicatorLight("VHF_RADIO_C_L", 122, "Warning, Caution and IndicatorLights", "VHF Radio C Light", { color = Color.GREEN })
+P_47D:defineIndicatorLight("VHF_RADIO_D_L", 123, "Warning, Caution and IndicatorLights", "VHF Radio D Light", { color = Color.GREEN })
+P_47D:defineIndicatorLight("VHF_RADIO_TX_L", 124, "Warning, Caution and IndicatorLights", "VHF Radio TX Light", { color = Color.WHITE })
 --defineIndicatorLightMulti1("L_UV_LAMP_RD", 167, "Warning, Caution and IndicatorLights","Left UV Instruments Lamp (red)")-------WIP C5lamp#= 173/174
 P_47D:defineGatedIndicatorLight("L_UV_LAMP_BL", 167, nil, 0.5, "Warning, Caution and IndicatorLights", "Left UV Instruments Lamp (blue)")
 --defineIndicatorLightMulti1("R_UV_LAMP_RD", 169, "Warning, Caution and IndicatorLights","Right UV Instruments Lamp (red)") -----WIP
 P_47D:defineGatedIndicatorLight("R_UV_LAMP_BL", 169, 0.5, nil, "Warning, Caution and IndicatorLights", "Right UV Instruments Lamp (blue)")
-P_47D:defineIndicatorLight("OXY_LOW_L", 179, "Warning, Caution and IndicatorLights", "Oxygen Low Light (red)")
+P_47D:defineIndicatorLight("OXY_LOW_L", 179, "Warning, Caution and IndicatorLights", "Oxygen Low Light", { color = Color.RED })
 
 --Gauges
 P_47D:defineFloat("CANOPY_POS", 38, { 0, 1 }, "Cockpit", "Canopy Position")
