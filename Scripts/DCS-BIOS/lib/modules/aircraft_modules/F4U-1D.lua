@@ -1,5 +1,6 @@
 module("F4U-1D", package.seeall)
 
+local Color = require("Scripts.DCS-BIOS.lib.modules.Color")
 local Module = require("Scripts.DCS-BIOS.lib.modules.Module")
 
 --- @class F4U_1D: Module
@@ -138,9 +139,9 @@ local FRONT_DASH = "Front Dashboard"
 F4U_1D:reserveIntValue(3) -- drop tank lock not working properly
 F4U_1D:definePushButton("DASH_STALL_WARN_TEST", devices.UTILITY, 3817, 136, FRONT_DASH, "Stall Warning Test Button")
 
-F4U_1D:defineIndicatorLight("DASH_WATER_INJECT_LOW", 300, FRONT_DASH, "Water Inject Low Lamp (Green)")
-F4U_1D:defineIndicatorLight("DASH_STALL_WARN", 302, FRONT_DASH, "Stall Warning Lamp (Red)")
-F4U_1D:defineIndicatorLight("DASH_CARB_AIR_TEMP", 301, FRONT_DASH, "Carb Air Temp Lamp (Red)")
+F4U_1D:defineIndicatorLight("DASH_WATER_INJECT_LOW", 300, FRONT_DASH, "Water Inject Low Lamp", { color = Color.GREEN })
+F4U_1D:defineIndicatorLight("DASH_STALL_WARN", 302, FRONT_DASH, "Stall Warning Lamp", { color = Color.RED })
+F4U_1D:defineIndicatorLight("DASH_CARB_AIR_TEMP", 301, FRONT_DASH, "Carb Air Temp Lamp", { color = Color.RED })
 
 F4U_1D:reserveIntValue(65535) -- stall warn dimmer
 F4U_1D:reserveIntValue(65535) -- carb air temp dimmer
@@ -313,7 +314,7 @@ F4U_1D:defineToggleSwitch("ROCKET_STATION_SELECTOR_PULL", devices.WEAPON, 3954, 
 F4U_1D:reserveIntValue(3) --F4U_1D:defineMultipositionSwitch("ROCKET_STATION_SELECTOR_TURN", devices.WEAPON, 3955, 172, 4, 0.25, ROCKET_STATION, "Rocket Station Selector Turn")
 F4U_1D:definePotentiometer("ROCKET_STATION_DIMMING_LIGHT", devices.WEAPON, 3957, 173, { 0, 1 }, ROCKET_STATION, "Rocket Station Dimming Light")
 F4U_1D:defineIntegerFromArg("ROCKET_STATION_SELECTOR_INDICATOR", 170, 7, ROCKET_STATION, "Rocket Station Selector Indicator")
-F4U_1D:defineIndicatorLight("ROCKET_STATION_READY_LIGHT", 267, ROCKET_STATION, "Rocket Station Ready Light (Red)")
+F4U_1D:defineIndicatorLight("ROCKET_STATION_READY_LIGHT", 267, ROCKET_STATION, "Rocket Station Ready Light", { color = Color.RED })
 
 -- Cooling Flaps Controls
 local COOLING_FLAPS = "Cooling Flaps Controls"
@@ -425,7 +426,7 @@ F4U_1D:definePushButton("BAT_BOMB_LOCK_TARGET", devices.BATBOMB, 3881, 811, BAT_
 F4U_1D:definePotentiometer("BAT_BOMB_GAIN", devices.BATBOMB, 3883, 812, { 0, 1 }, BAT_BOMB_PANEL, "Bat Bomb Gain Knob")
 F4U_1D:definePotentiometer("BAT_BOMB_SCOPE_BRIGHTNESS", devices.BATBOMB, 3886, 815, { 0, 1 }, BAT_BOMB_PANEL, "Bat Bomb Scope Brightness Knob")
 F4U_1D:define3PosTumb("BAT_BOMB_RADAR_ON_OFF", devices.BATBOMB, 3889, 813, BAT_BOMB_PANEL, "Bat Bomb Radar", { positions = { "OFF", "MIN", "RUN" } })
-F4U_1D:defineIndicatorLight("BAT_BOMB_TARGET_ALARM_LIGHT", 814, BAT_BOMB_PANEL, "Bat Bomb Target Alarm Light (Red)")
+F4U_1D:defineIndicatorLight("BAT_BOMB_TARGET_ALARM_LIGHT", 814, BAT_BOMB_PANEL, "Bat Bomb Target Alarm Light", { color = Color.RED })
 F4U_1D:defineIndicatorLight("BAT_BOMB_PANEL_SCOPE_VISIBILITY", 902, BAT_BOMB_PANEL, "Bat Bomb Panel and Scope Visibility (Not Visible/Visible)")
 
 -- Canopy

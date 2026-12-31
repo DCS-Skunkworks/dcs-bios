@@ -1,5 +1,6 @@
 module("SpitfireLFMkIX", package.seeall)
 
+local Color = require("Scripts.DCS-BIOS.lib.modules.Color")
 local Module = require("Scripts.DCS-BIOS.lib.modules.Module")
 
 --- @class SpitfireLFMkIX: Module
@@ -159,13 +160,13 @@ SpitfireLFMkIX:defineFloat("RADIATORTEMPERATUREGAUGE", 42, { 0, 0.7 }, "Indicato
 SpitfireLFMkIX:defineFloat("FUELRESERVEGAUGE", 43, { 0, 1 }, "Indicator", "Fuel Reserve Gauge")
 
 -- Warning, Caution and IndicatorLights
-SpitfireLFMkIX:defineIndicatorLight("FUEL_PRESS_LIGHT", 45, "Warning, Caution and IndicatorLights", "Fuel Pressure Warning Light (red)")
-SpitfireLFMkIX:defineIndicatorLight("GEAR_UP", 48, "Warning, Caution and IndicatorLights", "Gear UP Lamp (red)")
-SpitfireLFMkIX:defineIndicatorLight("GEAR_DOWN", 49, "Warning, Caution and IndicatorLights", "Gear DOWN Lamp (green)")
-SpitfireLFMkIX:defineIndicatorLight("CHARGER_SEC_GEAR_LIGHT", 59, "Warning, Caution and IndicatorLights", "Supercharger Second Gear Warning Light (yellow)")
-SpitfireLFMkIX:defineIndicatorLight("CONSOLE_R_LIGHT", 62, "Warning, Caution and IndicatorLights", "Right Console Light (red)")
-SpitfireLFMkIX:defineIndicatorLight("CONSOLE_L_LIGHT", 63, "Warning, Caution and IndicatorLights", "Left Console Light (red)")
-SpitfireLFMkIX:defineIndicatorLight("PANEL_BACKLIGHT", 163, "Warning, Caution and IndicatorLights", "Main Panel Backlight (white)")
+SpitfireLFMkIX:defineIndicatorLight("FUEL_PRESS_LIGHT", 45, "Warning, Caution and IndicatorLights", "Fuel Pressure Warning Light", { color = Color.RED })
+SpitfireLFMkIX:defineIndicatorLight("GEAR_UP", 48, "Warning, Caution and IndicatorLights", "Gear UP Lamp", { color = Color.RED })
+SpitfireLFMkIX:defineIndicatorLight("GEAR_DOWN", 49, "Warning, Caution and IndicatorLights", "Gear DOWN Lamp", { color = Color.GREEN })
+SpitfireLFMkIX:defineIndicatorLight("CHARGER_SEC_GEAR_LIGHT", 59, "Warning, Caution and IndicatorLights", "Supercharger Second Gear Warning Light", { color = Color.YELLOW })
+SpitfireLFMkIX:defineIndicatorLight("CONSOLE_R_LIGHT", 62, "Warning, Caution and IndicatorLights", "Right Console Light", { color = Color.RED })
+SpitfireLFMkIX:defineIndicatorLight("CONSOLE_L_LIGHT", 63, "Warning, Caution and IndicatorLights", "Left Console Light", { color = Color.RED })
+SpitfireLFMkIX:defineIndicatorLight("PANEL_BACKLIGHT", 163, "Warning, Caution and IndicatorLights", "Main Panel Backlight", { color = Color.WHITE })
 
 --Externals
 SpitfireLFMkIX:defineBitFromDrawArgument("EXT_POSITION_LIGHT_LEFT", 190, "External Aircraft Model", "Left Position Light (red)")
@@ -185,11 +186,11 @@ SpitfireLFMkIX:defineFloat("PANEL_SHAKE_X", 144, { -0.8, 0.8 }, "Indicator", "Co
 SpitfireLFMkIX:defineFloat("COMPASS_PITCH", 71, { -1, 1 }, "Indicator", "Compass Pitch")
 SpitfireLFMkIX:defineFloat("COMPASS_BANK", 72, { -1, 1 }, "Indicator", "Compass Bank")
 SpitfireLFMkIX:defineFloat("COMPASS_HDG", 73, { -1, 1 }, "Indicator", "Compass Heading")
-SpitfireLFMkIX:defineIndicatorLight("RADIO_A_LIGHT", 120, "Radio Lights", "Radio A Light (white)")
-SpitfireLFMkIX:defineIndicatorLight("RADIO_B_LIGHT", 121, "Radio Lights", "Radio B Light (white)")
-SpitfireLFMkIX:defineIndicatorLight("RADIO_C_LIGHT", 122, "Radio Lights", "Radio C Light (white)")
-SpitfireLFMkIX:defineIndicatorLight("RADIO_D_LIGHT", 123, "Radio Lights", "Radio D Light (white)")
-SpitfireLFMkIX:defineIndicatorLight("RADIO_TX_LIGHT", 124, "Radio Lights", "Radio TX Light (white)")
+SpitfireLFMkIX:defineIndicatorLight("RADIO_A_LIGHT", 120, "Radio Lights", "Radio A Light", { color = Color.WHITE })
+SpitfireLFMkIX:defineIndicatorLight("RADIO_B_LIGHT", 121, "Radio Lights", "Radio B Light", { color = Color.WHITE })
+SpitfireLFMkIX:defineIndicatorLight("RADIO_C_LIGHT", 122, "Radio Lights", "Radio C Light", { color = Color.WHITE })
+SpitfireLFMkIX:defineIndicatorLight("RADIO_D_LIGHT", 123, "Radio Lights", "Radio D Light", { color = Color.WHITE })
+SpitfireLFMkIX:defineIndicatorLight("RADIO_TX_LIGHT", 124, "Radio Lights", "Radio TX Light", { color = Color.WHITE })
 
 SpitfireLFMkIX:defineReadWriteRadio("VHF_RADIO", 15, 7, 3, 1000, "VHF RADIO")
 

@@ -1,5 +1,6 @@
 module("MiG-15bis", package.seeall)
 
+local Color = require("Scripts.DCS-BIOS.lib.modules.Color")
 local Module = require("Scripts.DCS-BIOS.lib.modules.Module")
 
 --- @class MiG_15bis: Module
@@ -163,12 +164,12 @@ MiG_15bis:definePushButton("NR23_RELOAD_BOTTOM", 4, 3007, 91, "Weapon System", "
 MiG_15bis:defineToggleSwitch("TACTIC_RELEASE", 4, 3008, 96, "Weapon System", "Tactical Release Switch")
 MiG_15bis:definePushButton("EMERG_RELEASE", 4, 3004, 97, "Weapon System", "Emergency Release Button")
 MiG_15bis:defineToggleSwitch("EMERG_RELEASE_COVER", 4, 3009, 104, "Weapon System", "Emergency Release Button Cover")
-MiG_15bis:defineIndicatorLight("N37_READY_L", 95, "Weapon System", "N37D Ready Indicator Light (red)")
-MiG_15bis:defineIndicatorLight("NR23_TOP_READY_L", 93, "Weapon System", "NR23 TOP Ready Indicator Light (red)")
-MiG_15bis:defineIndicatorLight("NR23_BOTTOM_READY_L", 94, "Weapon System", "NR23 BOTTOM Ready Indicator Light (red)")
-MiG_15bis:defineIndicatorLight("TACTIC_RELEASE_L", 100, "Weapon System", "Tactical Release Indicator Light (red)")
-MiG_15bis:defineIndicatorLight("L_BOMB_L", 98, "Weapon System", "Left BOMB Indicator Light (green)")
-MiG_15bis:defineIndicatorLight("R_BOMB_L", 99, "Weapon System", "Right BOMB Indicator Light (green)")
+MiG_15bis:defineIndicatorLight("N37_READY_L", 95, "Weapon System", "N37D Ready Indicator Light", { color = Color.RED })
+MiG_15bis:defineIndicatorLight("NR23_TOP_READY_L", 93, "Weapon System", "NR23 TOP Ready Indicator Light", { color = Color.RED })
+MiG_15bis:defineIndicatorLight("NR23_BOTTOM_READY_L", 94, "Weapon System", "NR23 BOTTOM Ready Indicator Light", { color = Color.RED })
+MiG_15bis:defineIndicatorLight("TACTIC_RELEASE_L", 100, "Weapon System", "Tactical Release Indicator Light", { color = Color.RED })
+MiG_15bis:defineIndicatorLight("L_BOMB_L", 98, "Weapon System", "Left BOMB Indicator Light", { color = Color.GREEN })
+MiG_15bis:defineIndicatorLight("R_BOMB_L", 99, "Weapon System", "Right BOMB Indicator Light", { color = Color.GREEN })
 
 -- Stick buttons
 MiG_15bis:definePushButton("N37_FIRE", 4, 3001, 193, "Stick Buttons", "N-37D Cannon Fire Button")
@@ -202,7 +203,7 @@ MiG_15bis:defineFloat("ARC5_TUNE_METER", 176, { 0, 1 }, "ARC5", "ARC-5 Tuning Me
 MiG_15bis:defineFloat("ARC5_TUNE", 175, { 0, 1 }, "ARC5", "ARC-5 Tuning")
 MiG_15bis:defineFloat("ARC5_BEARING", 38, { 0, 1 }, "ARC5", "ARC-5 Bearing")
 MiG_15bis:defineFloat("ARC5_FREQ", 239, { 0.0, 1.0 }, "ARC5", "ARC-5 Freq Scale")
-MiG_15bis:defineIndicatorLight("ARC5_PW_LIGHT", 183, "ARC5", "ARC-5 Power Light (green)")
+MiG_15bis:defineIndicatorLight("ARC5_PW_LIGHT", 183, "ARC5", "ARC-5 Power Light", { color = Color.GREEN })
 
 -- RSI-6K Radio
 MiG_15bis:defineRotary("RSI6K_VOL", 30, 3001, 126, "RSI6K", "RSI-6K Audio Volume Knob")
@@ -241,24 +242,24 @@ MiG_15bis:defineFloat("SBY_COMPASS_PITCH", 2, { -1, 1 }, "Gauges", "Standby Comp
 MiG_15bis:defineFloat("SBY_COMPASS_BANK", 1, { -1, 1 }, "Gauges", "Standby Compass Bank")
 
 -- Warning, Caution and IndicatorLights
-MiG_15bis:defineIndicatorLight("FIRE_TEST_LIGHT", 135, "Warning, Caution and IndicatorLights", "Fire Alarm Test Light (red)")
-MiG_15bis:defineIndicatorLight("ISO_VALVE_LIGHT", 119, "Warning, Caution and IndicatorLights", "Isolating Valve Indicator Light (green)")
-MiG_15bis:defineIndicatorLight("AIRBRAKE_LIGHT", 124, "Warning, Caution and IndicatorLights", "Airbrake Light (green)")
-MiG_15bis:defineIndicatorLight("FUEL2_EMPTY_LIGHT", 50, "Warning, Caution and IndicatorLights", "Fuel Tank 2 Empty Warning Light (green)")
-MiG_15bis:defineIndicatorLight("FUEL_LINE_LIGHT", 51, "Warning, Caution and IndicatorLights", "Fuel Line Warning Light (red)")
-MiG_15bis:defineIndicatorLight("FUEL_WING_EMPTY_LIGHT", 52, "Warning, Caution and IndicatorLights", "Fuel Tank Wing Empty Warning Light (green)")
-MiG_15bis:defineIndicatorLight("GEAR_WARN_LIGHT", 53, "Warning, Caution and IndicatorLights", "Landing Gear Warning Light (white)")
-MiG_15bis:defineIndicatorLight("BEACON_ALARM_LIGHT", 54, "Warning, Caution and IndicatorLights", "Radio Beacon Alarm Light (red)")
-MiG_15bis:defineIndicatorLight("FUEL_300_LIGHT", 56, "Warning, Caution and IndicatorLights", "Fuel 300L Warning Light (red)")
-MiG_15bis:defineIndicatorLight("GEN_OFF_LIGHT", 57, "Warning, Caution and IndicatorLights", "Generator OFF Warning Light (red)")
-MiG_15bis:defineIndicatorLight("ING_LIGHT", 58, "Warning, Caution and IndicatorLights", "Ingnition Warning Light (red)")
-MiG_15bis:defineIndicatorLight("FLAPS_LIGHT", 59, "Warning, Caution and IndicatorLights", "Flaps Warning Light (green)")
-MiG_15bis:defineIndicatorLight("L_GEAR_UP", 74, "Warning, Caution and IndicatorLights", "Left Gear UP Lamp (red)")
-MiG_15bis:defineIndicatorLight("N_GEAR_UP", 76, "Warning, Caution and IndicatorLights", "Nose Gear UP Lamp (red)")
-MiG_15bis:defineIndicatorLight("R_GEAR_UP", 78, "Warning, Caution and IndicatorLights", "Right Gear UP Lamp (red)")
-MiG_15bis:defineIndicatorLight("L_GEAR_DOWN", 75, "Warning, Caution and IndicatorLights", "Left Gear DOWN Lamp (green)")
-MiG_15bis:defineIndicatorLight("N_GEAR_DOWN", 77, "Warning, Caution and IndicatorLights", "Nose Gear DOWN Lamp (green)")
-MiG_15bis:defineIndicatorLight("R_GEAR_DOWN", 79, "Warning, Caution and IndicatorLights", "Right Gear DOWN Lamp (green)")
+MiG_15bis:defineIndicatorLight("FIRE_TEST_LIGHT", 135, "Warning, Caution and IndicatorLights", "Fire Alarm Test Light", { color = Color.RED })
+MiG_15bis:defineIndicatorLight("ISO_VALVE_LIGHT", 119, "Warning, Caution and IndicatorLights", "Isolating Valve Indicator Light", { color = Color.GREEN })
+MiG_15bis:defineIndicatorLight("AIRBRAKE_LIGHT", 124, "Warning, Caution and IndicatorLights", "Airbrake Light", { color = Color.GREEN })
+MiG_15bis:defineIndicatorLight("FUEL2_EMPTY_LIGHT", 50, "Warning, Caution and IndicatorLights", "Fuel Tank 2 Empty Warning Light", { color = Color.GREEN })
+MiG_15bis:defineIndicatorLight("FUEL_LINE_LIGHT", 51, "Warning, Caution and IndicatorLights", "Fuel Line Warning Light", { color = Color.RED })
+MiG_15bis:defineIndicatorLight("FUEL_WING_EMPTY_LIGHT", 52, "Warning, Caution and IndicatorLights", "Fuel Tank Wing Empty Warning Light", { color = Color.GREEN })
+MiG_15bis:defineIndicatorLight("GEAR_WARN_LIGHT", 53, "Warning, Caution and IndicatorLights", "Landing Gear Warning Light", { color = Color.WHITE })
+MiG_15bis:defineIndicatorLight("BEACON_ALARM_LIGHT", 54, "Warning, Caution and IndicatorLights", "Radio Beacon Alarm Light", { color = Color.RED })
+MiG_15bis:defineIndicatorLight("FUEL_300_LIGHT", 56, "Warning, Caution and IndicatorLights", "Fuel 300L Warning Light", { color = Color.RED })
+MiG_15bis:defineIndicatorLight("GEN_OFF_LIGHT", 57, "Warning, Caution and IndicatorLights", "Generator OFF Warning Light", { color = Color.RED })
+MiG_15bis:defineIndicatorLight("ING_LIGHT", 58, "Warning, Caution and IndicatorLights", "Ingnition Warning Light", { color = Color.RED })
+MiG_15bis:defineIndicatorLight("FLAPS_LIGHT", 59, "Warning, Caution and IndicatorLights", "Flaps Warning Light", { color = Color.GREEN })
+MiG_15bis:defineIndicatorLight("L_GEAR_UP", 74, "Warning, Caution and IndicatorLights", "Left Gear UP Lamp", { color = Color.RED })
+MiG_15bis:defineIndicatorLight("N_GEAR_UP", 76, "Warning, Caution and IndicatorLights", "Nose Gear UP Lamp", { color = Color.RED })
+MiG_15bis:defineIndicatorLight("R_GEAR_UP", 78, "Warning, Caution and IndicatorLights", "Right Gear UP Lamp", { color = Color.RED })
+MiG_15bis:defineIndicatorLight("L_GEAR_DOWN", 75, "Warning, Caution and IndicatorLights", "Left Gear DOWN Lamp", { color = Color.GREEN })
+MiG_15bis:defineIndicatorLight("N_GEAR_DOWN", 77, "Warning, Caution and IndicatorLights", "Nose Gear DOWN Lamp", { color = Color.GREEN })
+MiG_15bis:defineIndicatorLight("R_GEAR_DOWN", 79, "Warning, Caution and IndicatorLights", "Right Gear DOWN Lamp", { color = Color.GREEN })
 
 --Externals
 MiG_15bis:defineFloatFromDrawArgument("EXT_SPEED_BRAKE_RIGHT", 183, "External Aircraft Model", "Right Speed Brake")

@@ -2,6 +2,7 @@ module("FA-18C_hornet", package.seeall)
 
 local ActionArgument = require("Scripts.DCS-BIOS.lib.modules.documentation.ActionArgument")
 local ActionInput = require("Scripts.DCS-BIOS.lib.modules.documentation.ActionInput")
+local Color = require("Scripts.DCS-BIOS.lib.modules.Color")
 local Control = require("Scripts.DCS-BIOS.lib.modules.documentation.Control")
 local ControlType = require("Scripts.DCS-BIOS.lib.modules.documentation.ControlType")
 local FixedStepInput = require("Scripts.DCS-BIOS.lib.modules.documentation.FixedStepInput")
@@ -422,59 +423,59 @@ FA_18C_hornet:reserveIntValue(2047) -- previous control reserved 65535, new cont
 
 ---- INSTRUMENT PANEL
 -- 1. Lock/Shoot Lights
-FA_18C_hornet:defineIndicatorLight("LS_LOCK", 1, "Lock Shoot Lights", "LOCK (green)")
-FA_18C_hornet:defineIndicatorLight("LS_SHOOT", 2, "Lock Shoot Lights", "SHOOT (green)")
-FA_18C_hornet:defineIndicatorLight("LS_SHOOT_STROBE", 3, "Lock Shoot Lights", "SHOOT STROBE (green)")
+FA_18C_hornet:defineIndicatorLight("LS_LOCK", 1, "Lock Shoot Lights", "LOCK", { color = Color.GREEN })
+FA_18C_hornet:defineIndicatorLight("LS_SHOOT", 2, "Lock Shoot Lights", "SHOOT", { color = Color.GREEN })
+FA_18C_hornet:defineIndicatorLight("LS_SHOOT_STROBE", 3, "Lock Shoot Lights", "SHOOT STROBE", { color = Color.GREEN })
 
 -- 3. Angle of Attack Indexer Lights
-FA_18C_hornet:defineIndicatorLight("AOA_INDEXER_HIGH", 4, "Angle of Attack Indexer Lights", "AOA Indexer High (green)")
-FA_18C_hornet:defineIndicatorLight("AOA_INDEXER_NORMAL", 5, "Angle of Attack Indexer Lights", "AOA Indexer Normal (yellow)")
-FA_18C_hornet:defineIndicatorLight("AOA_INDEXER_LOW", 6, "Angle of Attack Indexer Lights", "AOA Indexer Low (red)")
+FA_18C_hornet:defineIndicatorLight("AOA_INDEXER_HIGH", 4, "Angle of Attack Indexer Lights", "AOA Indexer High", { color = Color.GREEN })
+FA_18C_hornet:defineIndicatorLight("AOA_INDEXER_NORMAL", 5, "Angle of Attack Indexer Lights", "AOA Indexer Normal", { color = Color.YELLOW })
+FA_18C_hornet:defineIndicatorLight("AOA_INDEXER_LOW", 6, "Angle of Attack Indexer Lights", "AOA Indexer Low", { color = Color.RED })
 
 -- 4. Left Engine Fire Warning / Extinguisher Light
-FA_18C_hornet:defineIndicatorLight("FIRE_LEFT_LT", 10, "Left Engine Fire Warning Extinguisher Light", "FIRE LEFT (red)")
+FA_18C_hornet:defineIndicatorLight("FIRE_LEFT_LT", 10, "Left Engine Fire Warning Extinguisher Light", "FIRE LEFT", { color = Color.RED })
 FA_18C_hornet:definePushButton("LEFT_FIRE_BTN", 12, 3010, 11, "Left Engine Fire Warning Extinguisher Light", "Left Engine/AMAD Fire Warning/Extinguisher Light")
 FA_18C_hornet:defineToggleSwitch("LEFT_FIRE_BTN_COVER", 12, 3012, 12, "Left Engine Fire Warning Extinguisher Light", "Left Engine/AMAD Fire Warning Cover")
 
 -- 5. Master Caution Light
-FA_18C_hornet:defineIndicatorLight("MASTER_CAUTION_LT", 13, "Master Caution Light", "MASTER CAUTION (yellow)")
+FA_18C_hornet:defineIndicatorLight("MASTER_CAUTION_LT", 13, "Master Caution Light", "MASTER CAUTION", { color = Color.YELLOW })
 FA_18C_hornet:defineToggleSwitch("MASTER_CAUTION_RESET_SW", 9, 3008, 14, "Master Caution Light", "MASTER CAUTION Reset Button - Press to reset")
 
 -- 6. LH Advisory and Threat Warning Indicator Panel
-FA_18C_hornet:defineIndicatorLight("LH_ADV_L_BLEED", 17, "LH Advisory Panel", "L BLEED (red)")
-FA_18C_hornet:defineIndicatorLight("LH_ADV_R_BLEED", 18, "LH Advisory Panel", "R BLEED (red)")
-FA_18C_hornet:defineIndicatorLight("LH_ADV_SPD_BRK", 19, "LH Advisory Panel", "SPD BRK (green)")
-FA_18C_hornet:defineIndicatorLight("LH_ADV_STBY", 20, "LH Advisory Panel", "STBY (green)")
-FA_18C_hornet:defineIndicatorLight("LH_ADV_L_BAR_RED", 21, "LH Advisory Panel", "L BAR (red)")
-FA_18C_hornet:defineIndicatorLight("LH_ADV_REC", 22, "LH Advisory Panel", "REC (green)")
-FA_18C_hornet:defineIndicatorLight("LH_ADV_L_BAR_GREEN", 23, "LH Advisory Panel", "L BAR (green)")
-FA_18C_hornet:defineIndicatorLight("LH_ADV_XMIT", 24, "LH Advisory Panel", "XMIT (green)")
-FA_18C_hornet:defineIndicatorLight("LH_ADV_ASPJ_OH", 25, "LH Advisory Panel", "ASPJ OH (yellow)")
-FA_18C_hornet:defineIndicatorLight("LH_ADV_GO", 15, "LH Advisory Panel", "GO (green)")
-FA_18C_hornet:defineIndicatorLight("LH_ADV_NO_GO", 16, "LH Advisory Panel", "NO GO (yellow)")
+FA_18C_hornet:defineIndicatorLight("LH_ADV_L_BLEED", 17, "LH Advisory Panel", "L BLEED", { color = Color.RED })
+FA_18C_hornet:defineIndicatorLight("LH_ADV_R_BLEED", 18, "LH Advisory Panel", "R BLEED", { color = Color.RED })
+FA_18C_hornet:defineIndicatorLight("LH_ADV_SPD_BRK", 19, "LH Advisory Panel", "SPD BRK", { color = Color.GREEN })
+FA_18C_hornet:defineIndicatorLight("LH_ADV_STBY", 20, "LH Advisory Panel", "STBY", { color = Color.GREEN })
+FA_18C_hornet:defineIndicatorLight("LH_ADV_L_BAR_RED", 21, "LH Advisory Panel", "L BAR", { color = Color.RED })
+FA_18C_hornet:defineIndicatorLight("LH_ADV_REC", 22, "LH Advisory Panel", "REC", { color = Color.GREEN })
+FA_18C_hornet:defineIndicatorLight("LH_ADV_L_BAR_GREEN", 23, "LH Advisory Panel", "L BAR", { color = Color.GREEN })
+FA_18C_hornet:defineIndicatorLight("LH_ADV_XMIT", 24, "LH Advisory Panel", "XMIT", { color = Color.GREEN })
+FA_18C_hornet:defineIndicatorLight("LH_ADV_ASPJ_OH", 25, "LH Advisory Panel", "ASPJ OH", { color = Color.YELLOW })
+FA_18C_hornet:defineIndicatorLight("LH_ADV_GO", 15, "LH Advisory Panel", "GO", { color = Color.GREEN })
+FA_18C_hornet:defineIndicatorLight("LH_ADV_NO_GO", 16, "LH Advisory Panel", "NO GO", { color = Color.YELLOW })
 
 -- 7. HUD Video Bit Panel
 FA_18C_hornet:definePushButton("HUD_VIDEO_BIT", 0, 3107, 7, "HUD Video Bit Panel", "HUD Video BIT Initiate Pushbutton - Push to initiate BIT")
 
 -- 8. RH Advisory and Threat Warning Indicator Panel
-FA_18C_hornet:defineIndicatorLight("RH_ADV_RCDR_ON", 31, "RH Advisory Panel", "RCDR ON (green)")
-FA_18C_hornet:defineIndicatorLight("RH_ADV_DISP", 32, "RH Advisory Panel", "DISP (green)")
-FA_18C_hornet:defineIndicatorLight("RH_ADV_SAM", 38, "RH Advisory Panel", "SAM (green)")
-FA_18C_hornet:defineIndicatorLight("RH_ADV_AI", 39, "RH Advisory Panel", "AI (green)")
-FA_18C_hornet:defineIndicatorLight("RH_ADV_AAA", 40, "RH Advisory Panel", "AAA (green)")
-FA_18C_hornet:defineIndicatorLight("RH_ADV_CW", 41, "RH Advisory Panel", "CW (green)")
-FA_18C_hornet:defineIndicatorLight("RH_ADV_SPARE_RH1", 33, "RH Advisory Panel", "SPARE RH1 (green)")
-FA_18C_hornet:defineIndicatorLight("RH_ADV_SPARE_RH2", 34, "RH Advisory Panel", "SPARE RH2 (green)")
-FA_18C_hornet:defineIndicatorLight("RH_ADV_SPARE_RH3", 35, "RH Advisory Panel", "SPARE RH3 (green)")
-FA_18C_hornet:defineIndicatorLight("RH_ADV_SPARE_RH4", 36, "RH Advisory Panel", "SPARE RH4 (green)")
-FA_18C_hornet:defineIndicatorLight("RH_ADV_SPARE_RH5", 37, "RH Advisory Panel", "SPARE RH5 (green)")
+FA_18C_hornet:defineIndicatorLight("RH_ADV_RCDR_ON", 31, "RH Advisory Panel", "RCDR ON", { color = Color.GREEN })
+FA_18C_hornet:defineIndicatorLight("RH_ADV_DISP", 32, "RH Advisory Panel", "DISP", { color = Color.GREEN })
+FA_18C_hornet:defineIndicatorLight("RH_ADV_SAM", 38, "RH Advisory Panel", "SAM", { color = Color.GREEN })
+FA_18C_hornet:defineIndicatorLight("RH_ADV_AI", 39, "RH Advisory Panel", "AI", { color = Color.GREEN })
+FA_18C_hornet:defineIndicatorLight("RH_ADV_AAA", 40, "RH Advisory Panel", "AAA", { color = Color.GREEN })
+FA_18C_hornet:defineIndicatorLight("RH_ADV_CW", 41, "RH Advisory Panel", "CW", { color = Color.GREEN })
+FA_18C_hornet:defineIndicatorLight("RH_ADV_SPARE_RH1", 33, "RH Advisory Panel", "SPARE RH1", { color = Color.GREEN })
+FA_18C_hornet:defineIndicatorLight("RH_ADV_SPARE_RH2", 34, "RH Advisory Panel", "SPARE RH2", { color = Color.GREEN })
+FA_18C_hornet:defineIndicatorLight("RH_ADV_SPARE_RH3", 35, "RH Advisory Panel", "SPARE RH3", { color = Color.GREEN })
+FA_18C_hornet:defineIndicatorLight("RH_ADV_SPARE_RH4", 36, "RH Advisory Panel", "SPARE RH4", { color = Color.GREEN })
+FA_18C_hornet:defineIndicatorLight("RH_ADV_SPARE_RH5", 37, "RH Advisory Panel", "SPARE RH5", { color = Color.GREEN })
 
 -- 9. APU Fire Warning / Extinguisher Light
-FA_18C_hornet:defineIndicatorLight("FIRE_APU_LT", 29, "APU Fire Warning Extinguisher Light", "FIRE APU Light (red)")
+FA_18C_hornet:defineIndicatorLight("FIRE_APU_LT", 29, "APU Fire Warning Extinguisher Light", "FIRE APU Light", { color = Color.RED })
 FA_18C_hornet:definePushButton("APU_FIRE_BTN", 12, 3009, 30, "APU Fire Warning Extinguisher Light", "APU Fire Warning/Extinguisher Button")
 
 -- 10. Right Engine Fire Warning / Extinguisher Light
-FA_18C_hornet:defineIndicatorLight("FIRE_RIGHT_LT", 26, "Right Engine Fire Warning Extinguisher Light", "FIRE RIGHT (red)")
+FA_18C_hornet:defineIndicatorLight("FIRE_RIGHT_LT", 26, "Right Engine Fire Warning Extinguisher Light", "FIRE RIGHT", { color = Color.RED })
 FA_18C_hornet:definePushButton("RIGHT_FIRE_BTN", 12, 3011, 27, "Right Engine Fire Warning Extinguisher Light", "Right Engine/AMAD Fire Warning/Extinguisher Light")
 FA_18C_hornet:defineToggleSwitch("RIGHT_FIRE_BTN_COVER", 12, 3013, 28, "Right Engine Fire Warning Extinguisher Light", "Right Engine/AMAD Fire Warning Cover")
 
@@ -483,13 +484,13 @@ FA_18C_hornet:defineToggleSwitch("CANOPY_JETT_HANDLE_UNLOCK", 7, 3004, 43, "Cano
 FA_18C_hornet:defineToggleSwitch("CANOPY_JETT_HANDLE_PULL", 7, 3003, 42, "Canopy Internal Jettison Handle", "Canopy Jettison Handle Unlock Button - Press to jettison")
 
 -- 12. Master Arm Panel
-FA_18C_hornet:defineIndicatorLight("MASTER_MODE_AA_LT", 47, "Master Arm Panel", "AA Light (green)")
-FA_18C_hornet:defineIndicatorLight("MASTER_MODE_AG_LT", 48, "Master Arm Panel", "AG Light (green)")
+FA_18C_hornet:defineIndicatorLight("MASTER_MODE_AA_LT", 47, "Master Arm Panel", "AA Light", { color = Color.GREEN })
+FA_18C_hornet:defineIndicatorLight("MASTER_MODE_AG_LT", 48, "Master Arm Panel", "AG Light", { color = Color.GREEN })
 FA_18C_hornet:definePushButton("MASTER_MODE_AA", 23, 3001, 458, "Master Arm Panel", "Master Mode Button, A/A")
 FA_18C_hornet:definePushButton("MASTER_MODE_AG", 23, 3002, 459, "Master Arm Panel", "Master Mode Button, A/G")
 FA_18C_hornet:defineToggleSwitch("MASTER_ARM_SW", 23, 3003, 49, "Master Arm Panel", "Master Arm Switch, ARM/SAFE")
-FA_18C_hornet:defineIndicatorLight("MC_DISCH", 45, "Master Arm Panel", "DISCH Light (green)")
-FA_18C_hornet:defineIndicatorLight("MC_READY", 44, "Master Arm Panel", "READY Light (yellow)")
+FA_18C_hornet:defineIndicatorLight("MC_DISCH", 45, "Master Arm Panel", "DISCH Light", { color = Color.GREEN })
+FA_18C_hornet:defineIndicatorLight("MC_READY", 44, "Master Arm Panel", "READY Light", { color = Color.YELLOW })
 FA_18C_hornet:definePushButton("FIRE_EXT_BTN", 12, 3008, 46, "Fire Systems", "Fire Extinguisher Pushbutton")
 
 -- 13. Left DDI
@@ -628,7 +629,7 @@ FA_18C_hornet:definePushButton("RIGHT_DDI_PB_19", 36, 3029, 97, "Right DDI", "Pu
 FA_18C_hornet:definePushButton("RIGHT_DDI_PB_20", 36, 3030, 98, "Right DDI", "Pushbutton 20")
 
 -- 16. Map Gain/Spin Recovery Panel
-FA_18C_hornet:defineIndicatorLight("SPIN_LT", 137, "Map Gain/Spin Recovery Panel", "Spin Light (yellow)")
+FA_18C_hornet:defineIndicatorLight("SPIN_LT", 137, "Map Gain/Spin Recovery Panel", "Spin Light", { color = Color.YELLOW })
 FA_18C_hornet:defineToggleSwitch("SPIN_RECOVERY_COVER", 2, 3008, 139, "Map Gain/Spin Recovery Panel", "Spin Recovery Switch Cover, OPEN/CLOSE")
 FA_18C_hornet:defineToggleSwitch("SPIN_RECOVERY_SW", 2, 3009, 138, "Map Gain/Spin Recovery Panel", "Spin Recovery Switch, RCVY/NORM")
 FA_18C_hornet:definePotentiometer("HMD_OFF_BRT", 58, 3001, 136, { 0, 0.75 }, "Map Gain/Spin Recovery Panel", "HMD OFF/BRT Knob")
@@ -659,19 +660,19 @@ FA_18C_hornet:definePushButton("SJ_LI", 23, 3006, 155, "Station Jettison Select"
 FA_18C_hornet:definePushButton("SJ_LO", 23, 3007, 157, "Station Jettison Select", "Station Jettison Select Button, LEFT OUT")
 FA_18C_hornet:definePushButton("SJ_RI", 23, 3008, 159, "Station Jettison Select", "Station Jettison Select Button, RIGHT IN")
 FA_18C_hornet:definePushButton("SJ_RO", 23, 3009, 161, "Station Jettison Select", "Station Jettison Select Button, RIGHT OUT")
-FA_18C_hornet:defineIndicatorLight("SJ_CTR_LT", 152, "Station Jettison Select", "CTR Light (green)")
-FA_18C_hornet:defineIndicatorLight("SJ_LI_LT", 154, "Station Jettison Select", "LI Light (green)")
-FA_18C_hornet:defineIndicatorLight("SJ_LO_LT", 156, "Station Jettison Select", "LO Light (green)")
-FA_18C_hornet:defineIndicatorLight("SJ_RI_LT", 158, "Station Jettison Select", "RI Light (green)")
-FA_18C_hornet:defineIndicatorLight("SJ_RO_LT", 160, "Station Jettison Select", "RO Light (green)")
+FA_18C_hornet:defineIndicatorLight("SJ_CTR_LT", 152, "Station Jettison Select", "CTR Light", { color = Color.GREEN })
+FA_18C_hornet:defineIndicatorLight("SJ_LI_LT", 154, "Station Jettison Select", "LI Light", { color = Color.GREEN })
+FA_18C_hornet:defineIndicatorLight("SJ_LO_LT", 156, "Station Jettison Select", "LO Light", { color = Color.GREEN })
+FA_18C_hornet:defineIndicatorLight("SJ_RI_LT", 158, "Station Jettison Select", "RI Light", { color = Color.GREEN })
+FA_18C_hornet:defineIndicatorLight("SJ_RO_LT", 160, "Station Jettison Select", "RO Light", { color = Color.GREEN })
 
 -- 21. Flaps, Landing Gear and Stores Indicator Panel
-FA_18C_hornet:defineIndicatorLight("FLP_LG_NOSE_GEAR_LT", 166, "Flaps, Landing Gear, Stores Indicator Panel", "NOSE GEAR (green)")
-FA_18C_hornet:defineIndicatorLight("FLP_LG_LEFT_GEAR_LT", 165, "Flaps, Landing Gear, Stores Indicator Panel", "LEFT GEAR (green)")
-FA_18C_hornet:defineIndicatorLight("FLP_LG_RIGHT_GEAR_LT", 167, "Flaps, Landing Gear, Stores Indicator Panel", "RIGHT GEAR (green)")
-FA_18C_hornet:defineIndicatorLight("FLP_LG_HALF_FLAPS_LT", 163, "Flaps, Landing Gear, Stores Indicator Panel", "HALF FLAPS (green)")
-FA_18C_hornet:defineIndicatorLight("FLP_LG_FULL_FLAPS_LT", 164, "Flaps, Landing Gear, Stores Indicator Panel", "FULL FLAPS (green)")
-FA_18C_hornet:defineIndicatorLight("FLP_LG_FLAPS_LT", 162, "Flaps, Landing Gear, Stores Indicator Panel", "FLAPS (yellow)")
+FA_18C_hornet:defineIndicatorLight("FLP_LG_NOSE_GEAR_LT", 166, "Flaps, Landing Gear, Stores Indicator Panel", "NOSE GEAR", { color = Color.GREEN })
+FA_18C_hornet:defineIndicatorLight("FLP_LG_LEFT_GEAR_LT", 165, "Flaps, Landing Gear, Stores Indicator Panel", "LEFT GEAR", { color = Color.GREEN })
+FA_18C_hornet:defineIndicatorLight("FLP_LG_RIGHT_GEAR_LT", 167, "Flaps, Landing Gear, Stores Indicator Panel", "RIGHT GEAR", { color = Color.GREEN })
+FA_18C_hornet:defineIndicatorLight("FLP_LG_HALF_FLAPS_LT", 163, "Flaps, Landing Gear, Stores Indicator Panel", "HALF FLAPS", { color = Color.GREEN })
+FA_18C_hornet:defineIndicatorLight("FLP_LG_FULL_FLAPS_LT", 164, "Flaps, Landing Gear, Stores Indicator Panel", "FULL FLAPS", { color = Color.GREEN })
+FA_18C_hornet:defineIndicatorLight("FLP_LG_FLAPS_LT", 162, "Flaps, Landing Gear, Stores Indicator Panel", "FLAPS", { color = Color.YELLOW })
 
 -- 22. Integrated Fuel/Engine Indicator (IFEI)
 FA_18C_hornet:definePushButton("IFEI_MODE_BTN", 33, 3001, 168, "Integrated Fuel/Engine Indicator (IFEI)", "Mode Button")
@@ -910,15 +911,15 @@ FA_18C_hornet:definePushButton("RWR_BIT_BTN", 53, 3005, 266, "RWR Control Indica
 FA_18C_hornet:definePotentiometer("RWR_DMR_CTRL", 53, 3006, 263, { 0, 1 }, "RWR Control Indicator", "ALR-67 DMR Control Knob")
 FA_18C_hornet:defineTumb("RWR_DIS_TYPE_SW", 53, 3007, 261, 0.1, { 0, 0.4 }, nil, false, "RWR Control Indicator", "ALR-67 DIS TYPE Switch", { positions = { "N", "I", "A", "U", "F" } })
 FA_18C_hornet:definePotentiometer("RWR_RWR_INTESITY", 53, 3008, 216, { 0, 1 }, "RWR Control Indicator", "RWR Intensity Knob")
-FA_18C_hornet:defineIndicatorLight("RWR_LOWER_LT", 276, "RWR Control Indicator", "ALR-67 POWER Light ON (green)")
-FA_18C_hornet:defineIndicatorLight("RWR_LIMIT_LT", 273, "RWR Control Indicator", "ALR-67 LIMIT Light (green)")
-FA_18C_hornet:defineIndicatorLight("RWR_DISPLAY_LT", 274, "RWR Control Indicator", "ALR-67 DISPLAY Light (green)")
-FA_18C_hornet:defineIndicatorLight("RWR_SPECIAL_EN_LT", 270, "RWR Control Indicator", "ALR-67 SPECIAL ENABLE Light (green)")
-FA_18C_hornet:defineIndicatorLight("RWR_SPECIAL_LT", 271, "RWR Control Indicator", "ALR-67 SPECIAL Light (green)")
-FA_18C_hornet:defineIndicatorLight("RWR_ENABLE_LT", 267, "RWR Control Indicator", "ALR-67 ENABLE Light (green)")
-FA_18C_hornet:defineIndicatorLight("RWR_OFFSET_LT", 268, "RWR Control Indicator", "ALR-67 OFFSET Light (green)")
-FA_18C_hornet:defineIndicatorLight("RWR_FAIL_LT", 264, "RWR Control Indicator", "ALR-67 FAIL Light (red)")
-FA_18C_hornet:defineIndicatorLight("RWR_BIT_LT", 265, "RWR Control Indicator", "ALR-67 BIT Light (green)")
+FA_18C_hornet:defineIndicatorLight("RWR_LOWER_LT", 276, "RWR Control Indicator", "ALR-67 POWER Light ON", { color = Color.GREEN })
+FA_18C_hornet:defineIndicatorLight("RWR_LIMIT_LT", 273, "RWR Control Indicator", "ALR-67 LIMIT Light", { color = Color.GREEN })
+FA_18C_hornet:defineIndicatorLight("RWR_DISPLAY_LT", 274, "RWR Control Indicator", "ALR-67 DISPLAY Light", { color = Color.GREEN })
+FA_18C_hornet:defineIndicatorLight("RWR_SPECIAL_EN_LT", 270, "RWR Control Indicator", "ALR-67 SPECIAL ENABLE Light", { color = Color.GREEN })
+FA_18C_hornet:defineIndicatorLight("RWR_SPECIAL_LT", 271, "RWR Control Indicator", "ALR-67 SPECIAL Light", { color = Color.GREEN })
+FA_18C_hornet:defineIndicatorLight("RWR_ENABLE_LT", 267, "RWR Control Indicator", "ALR-67 ENABLE Light", { color = Color.GREEN })
+FA_18C_hornet:defineIndicatorLight("RWR_OFFSET_LT", 268, "RWR Control Indicator", "ALR-67 OFFSET Light", { color = Color.GREEN })
+FA_18C_hornet:defineIndicatorLight("RWR_FAIL_LT", 264, "RWR Control Indicator", "ALR-67 FAIL Light", { color = Color.RED })
+FA_18C_hornet:defineIndicatorLight("RWR_BIT_LT", 265, "RWR Control Indicator", "ALR-67 BIT Light", { color = Color.GREEN })
 
 -- 37. Clock
 FA_18C_hornet:defineFloat("CLOCK_HOURS", 278, { 0, 1 }, "Clock", "Hours")
@@ -935,11 +936,11 @@ FA_18C_hornet:defineFloat("PRESSURE_ALT", 285, { 0, 1 }, "Cockpit Altimeter", "P
 -- 41. Radar Altimeter
 FA_18C_hornet:definePushButton("RADALT_TEST_SW", 30, 3001, 292, "Radar Altimeter", "Push to Test Switch")
 FA_18C_hornet:defineRotary("RADALT_HEIGHT", 30, 3002, 291, "Radar Altimeter", "Set low altitude pointer")
-FA_18C_hornet:defineIndicatorLight("LOW_ALT_WARN_LT", 290, "Radar Altimeter", "Low Alt Warning (red)")
+FA_18C_hornet:defineIndicatorLight("LOW_ALT_WARN_LT", 290, "Radar Altimeter", "Low Alt Warning", { color = Color.RED })
 FA_18C_hornet:defineFloat("RADALT_MIN_HEIGHT_PTR", 287, { 0, 1 }, "Radar Altimeter", "Min Height Pointer")
 FA_18C_hornet:defineFloat("RADALT_ALT_PTR", 286, { 0, 1 }, "Radar Altimeter", "Altitude Pointer")
 FA_18C_hornet:defineFloat("RADALT_OFF_FLAG", 288, { 0, 1 }, "Radar Altimeter", "OFF Flag")
-FA_18C_hornet:defineIndicatorLight("RADALT_GREEN_LAMP", 289, "Radar Altimeter", "Radar Altimeter Green Lamp (green)")
+FA_18C_hornet:defineIndicatorLight("RADALT_GREEN_LAMP", 289, "Radar Altimeter", "Radar Altimeter Green Lamp", { color = Color.GREEN })
 
 -- 43. Arresting Hook Handle and Light
 FA_18C_hornet:defineToggleSwitch("HOOK_LEVER", 5, 3009, 293, "Arresting Hook Handle and Light", "Hook Lever")
@@ -953,18 +954,18 @@ FA_18C_hornet:define3PosTumb("WING_FOLD_ROTATE", 2, 3011, 295, "Wing Fold Switch
 FA_18C_hornet:defineToggleSwitch("AV_COOL_SW", 11, 3008, 297, "Flight Computer Cool Switch", "AV COOL Switch, NORM/EMERG")
 
 -- 46. Caution Lights Panel
-FA_18C_hornet:defineIndicatorLight("CLIP_CK_SEAT_LT", 298, "Caution Light Panel", "CK SEAT (yellow)")
-FA_18C_hornet:defineIndicatorLight("CLIP_APU_ACC_LT", 299, "Caution Light Panel", "APU ACC (yellow)")
-FA_18C_hornet:defineIndicatorLight("CLIP_BATT_SW_LT", 300, "Caution Light Panel", "BATT SW (yellow)")
-FA_18C_hornet:defineIndicatorLight("CLIP_FCS_HOT_LT", 301, "Caution Light Panel", "FCS HOT (yellow)")
-FA_18C_hornet:defineIndicatorLight("CLIP_GEN_TIE_LT", 302, "Caution Light Panel", "GEN TIE (yellow)")
-FA_18C_hornet:defineIndicatorLight("CLIP_SPARE_CTN1_LT", 303, "Caution Light Panel", "SPARE CTN1 (yellow)")
-FA_18C_hornet:defineIndicatorLight("CLIP_FUEL_LO_LT", 304, "Caution Light Panel", "FUEL LO (yellow)")
-FA_18C_hornet:defineIndicatorLight("CLIP_FCES_LT", 305, "Caution Light Panel", "FCES (yellow)")
-FA_18C_hornet:defineIndicatorLight("CLIP_SPARE_CTN2_LT", 306, "Caution Light Panel", "SPARE CTN2 (yellow)")
-FA_18C_hornet:defineIndicatorLight("CLIP_L_GEN_LT", 307, "Caution Light Panel", "L GEN (yellow)")
-FA_18C_hornet:defineIndicatorLight("CLIP_R_GEN_LT", 308, "Caution Light Panel", "R GEN (yellow)")
-FA_18C_hornet:defineIndicatorLight("CLIP_SPARE_CTN3_LT", 309, "Caution Light Panel", "SPARE CTN3 (yellow)")
+FA_18C_hornet:defineIndicatorLight("CLIP_CK_SEAT_LT", 298, "Caution Light Panel", "CK SEAT", { color = Color.YELLOW })
+FA_18C_hornet:defineIndicatorLight("CLIP_APU_ACC_LT", 299, "Caution Light Panel", "APU ACC", { color = Color.YELLOW })
+FA_18C_hornet:defineIndicatorLight("CLIP_BATT_SW_LT", 300, "Caution Light Panel", "BATT SW", { color = Color.YELLOW })
+FA_18C_hornet:defineIndicatorLight("CLIP_FCS_HOT_LT", 301, "Caution Light Panel", "FCS HOT", { color = Color.YELLOW })
+FA_18C_hornet:defineIndicatorLight("CLIP_GEN_TIE_LT", 302, "Caution Light Panel", "GEN TIE", { color = Color.YELLOW })
+FA_18C_hornet:defineIndicatorLight("CLIP_SPARE_CTN1_LT", 303, "Caution Light Panel", "SPARE CTN1", { color = Color.YELLOW })
+FA_18C_hornet:defineIndicatorLight("CLIP_FUEL_LO_LT", 304, "Caution Light Panel", "FUEL LO", { color = Color.YELLOW })
+FA_18C_hornet:defineIndicatorLight("CLIP_FCES_LT", 305, "Caution Light Panel", "FCES", { color = Color.YELLOW })
+FA_18C_hornet:defineIndicatorLight("CLIP_SPARE_CTN2_LT", 306, "Caution Light Panel", "SPARE CTN2", { color = Color.YELLOW })
+FA_18C_hornet:defineIndicatorLight("CLIP_L_GEN_LT", 307, "Caution Light Panel", "L GEN", { color = Color.YELLOW })
+FA_18C_hornet:defineIndicatorLight("CLIP_R_GEN_LT", 308, "Caution Light Panel", "R GEN", { color = Color.YELLOW })
+FA_18C_hornet:defineIndicatorLight("CLIP_SPARE_CTN3_LT", 309, "Caution Light Panel", "SPARE CTN3", { color = Color.YELLOW })
 
 -- 47. HYD 1 and HYD Pressure Indicator
 FA_18C_hornet:defineFloat("HYD_IND_LEFT", 310, { 0, 1 }, "HYD 1 and HYD Pressure Indicator", "HYD Indicator Left")
@@ -1039,7 +1040,7 @@ FA_18C_hornet:define3PosTumb("IFF_ANT_SELECT_SW", 50, 3002, 374, "Antenna Select
 -- 14. Auxiliary Power Unit Panel
 FA_18C_hornet:defineElectricallyHeldSwitch("APU_CONTROL_SW", 12, 3001, 375, "Auxiliary Power Unit Panel", "APU Control Switch, ON/OFF")
 FA_18C_hornet:defineElectricallyHeld3PosTumb("ENGINE_CRANK_SW", 12, 3003, 3002, 377, "Auxiliary Power Unit Panel", "Engine Crank Switch", { -1, 1 }, { positions = { "LEFT", "OFF", "RIGHT" } })
-FA_18C_hornet:defineIndicatorLight("APU_READY_LT", 376, "Auxiliary Power Unit Panel", "APU Ready Light (green)")
+FA_18C_hornet:defineIndicatorLight("APU_READY_LT", 376, "Auxiliary Power Unit Panel", "APU Ready Light", { color = Color.GREEN })
 
 -- 15. Generator Tie Control Switch
 FA_18C_hornet:defineToggleSwitch("GEN_TIE_COVER", 3, 3007, 379, "Generator Tie Control Switch", "Generator TIE Control Switch Cover, OPEN/CLOSE")
@@ -1152,7 +1153,7 @@ FA_18C_hornet:defineFloat("INSTR_INT_LT", 466, { 0, 1 }, "Internal Lights", "Ins
 FA_18C_hornet:defineFloat("STBY_COMPASS_INT_LT", 467, { 0, 1 }, "Internal Lights", "Stby Compass Lightning (light green)")
 FA_18C_hornet:defineFloat("IFEI_DISP_INT_LT", 468, { 0, 1 }, "Internal Lights", "IFEI Display Lightning (light green)")
 FA_18C_hornet:defineFloat("IFEI_BTN_INT_LT", 469, { 0, 1 }, "Internal Lights", "IFEI Buttons Lightning (light green)")
-FA_18C_hornet:defineIndicatorLight("CMSD_JET_SEL_L", 516, "Dispenser/EMC Panel", "ECM JETT JETT SEL Button Light (green)")
+FA_18C_hornet:defineIndicatorLight("CMSD_JET_SEL_L", 516, "Dispenser/EMC Panel", "ECM JETT JETT SEL Button Light", { color = Color.GREEN })
 FA_18C_hornet:defineFloat("RWR_LT_BRIGHT", 520, { 0, 1 }, "RWR Control Indicator", "RWR Lights Brightness")
 
 FA_18C_hornet:defineFloat("SAI_POINTER_VER", 211, { -1, 1 }, "Standby Attitude Reference Indicator", "SAI Vertical Pointer")

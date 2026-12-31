@@ -1,5 +1,6 @@
 module("Edge540", package.seeall)
 
+local Color = require("Scripts.DCS-BIOS.lib.modules.Color")
 local Module = require("Scripts.DCS-BIOS.lib.modules.Module")
 
 --- @class Edge540: Module
@@ -46,9 +47,9 @@ Edge540:definePushButton("CONF_CUSTOM_5_BTN", 2, 3006, 0, "Config Page", "Config
 Edge540:defineToggleSwitch("SMK_ARM", 1, 3025, 27, "Smoke", "Smoke Arm")
 
 -- Warning, Caution and IndicatorLights
-Edge540:defineIndicatorLight("DISPLAY_L", 20, "Warning, Caution and IndicatorLights", "Display Background Light (white)")
-Edge540:defineIndicatorLight("COCKPIT_L", 41, "Warning, Caution and IndicatorLights", "Cockpit Light (white)")
-Edge540:defineIndicatorLight("INSTR_L", 42, "Warning, Caution and IndicatorLights", "Instrument Lights (white)")
+Edge540:defineIndicatorLight("DISPLAY_L", 20, "Warning, Caution and IndicatorLights", "Display Background Light", { color = Color.WHITE })
+Edge540:defineIndicatorLight("COCKPIT_L", 41, "Warning, Caution and IndicatorLights", "Cockpit Light", { color = Color.WHITE })
+Edge540:defineIndicatorLight("INSTR_L", 42, "Warning, Caution and IndicatorLights", "Instrument Lights", { color = Color.WHITE })
 
 --Gauges
 Edge540:defineFloat("CANOPY_POS", 181, { 0, 1 }, "Gauges", "Canopy Position")

@@ -1,5 +1,6 @@
 module("Mosquito", package.seeall)
 
+local Color = require("Scripts.DCS-BIOS.lib.modules.Color")
 local Control = require("Scripts.DCS-BIOS.lib.modules.documentation.Control")
 local ControlType = require("Scripts.DCS-BIOS.lib.modules.documentation.ControlType")
 local FixedStepInput = require("Scripts.DCS-BIOS.lib.modules.documentation.FixedStepInput")
@@ -100,7 +101,7 @@ Mosquito:definePotentiometer("BOX_B_L_DIM", 4, 3056, 15, { 0, 1 }, "JBA", "J.B.B
 Mosquito:defineToggleSwitch("AIR_FILTER", 4, 3066, 114, "JBA", "Tropical Air Filter Switch")
 Mosquito:defineToggleSwitch("FUEL_PUMP_L_CVR", 2, 3065, 282, "JBA", "Fuel Pump Light Cover")
 
-Mosquito:defineIndicatorLight("FUEL_PUMP_L", 281, "JBA Lights", "Fuel Pump Light (yellow)")
+Mosquito:defineIndicatorLight("FUEL_PUMP_L", 281, "JBA Lights", "Fuel Pump Light", { color = Color.YELLOW })
 
 --Main Panel
 Mosquito:defineRotary("REP_COMP", 8, 3001, 49, "Main Panel", "Repeater Compass Course Set")
@@ -178,9 +179,9 @@ Mosquito:defineFloat("WHEEL_BRK_R_G", 87, { 0, 1 }, "Main Panel Gauges", "Right 
 Mosquito:defineFloat("AIR_TEMP_G", 314, { -1, 1 }, "Main Panel Gauges", "Air Temperature Gauge")
 Mosquito:defineFloat("VOLTMETER_G", 103, { 0, 1 }, "Main Panel Gauges", "Voltmeter Gauge")
 
-Mosquito:defineIndicatorLight("BOMB_DOOR_L", 283, "Main Panel Lights", "Bomb Door Light (yellow)")
-Mosquito:defineIndicatorLight("MAIN_PANEL_C_LAMP_L", 271, "Main Panel Lights", "Main Panel Center Lamp (white)")
-Mosquito:defineIndicatorLight("MAIN_PANEL_L_LAMP_L", 270, "Main Panel Lights", "Main Panel Left Lamp (white)")
+Mosquito:defineIndicatorLight("BOMB_DOOR_L", 283, "Main Panel Lights", "Bomb Door Light", { color = Color.YELLOW })
+Mosquito:defineIndicatorLight("MAIN_PANEL_C_LAMP_L", 271, "Main Panel Lights", "Main Panel Center Lamp", { color = Color.WHITE })
+Mosquito:defineIndicatorLight("MAIN_PANEL_L_LAMP_L", 270, "Main Panel Lights", "Main Panel Left Lamp", { color = Color.WHITE })
 
 --Clock
 Mosquito:definePushButton("CLOCK_PIN_PULL", 19, 3003, 101, "Clock", "Clock Set (Pull)")
@@ -223,11 +224,11 @@ Mosquito:defineToggleSwitch("RADIO_TLOCK", 24, 3017, 43, "Radio", "Radio Transmi
 Mosquito:defineSpringloaded_3PosTumb("RADIO_T_MODE", 24, 3008, 3007, 44, "Radio", "Radio Mode Switch")
 Mosquito:definePotentiometer("RADIO_VOL", 24, 3015, 364, { 0, 1 }, "Radio", "Radio Volume")
 
-Mosquito:defineIndicatorLight("RADIO_A_L", 37, "Radio Lights", "Radio A Light (white)")
-Mosquito:defineIndicatorLight("RADIO_B_L", 38, "Radio Lights", "Radio B Light (white)")
-Mosquito:defineIndicatorLight("RADIO_C_L", 39, "Radio Lights", "Radio C Light (white)")
-Mosquito:defineIndicatorLight("RADIO_D_L", 40, "Radio Lights", "Radio D Light (white)")
-Mosquito:defineIndicatorLight("RADIO_TX_L", 41, "Radio Lights", "Radio TX Light (white)")
+Mosquito:defineIndicatorLight("RADIO_A_L", 37, "Radio Lights", "Radio A Light", { color = Color.WHITE })
+Mosquito:defineIndicatorLight("RADIO_B_L", 38, "Radio Lights", "Radio B Light", { color = Color.WHITE })
+Mosquito:defineIndicatorLight("RADIO_C_L", 39, "Radio Lights", "Radio C Light", { color = Color.WHITE })
+Mosquito:defineIndicatorLight("RADIO_D_L", 40, "Radio Lights", "Radio D Light", { color = Color.WHITE })
+Mosquito:defineIndicatorLight("RADIO_TX_L", 41, "Radio Lights", "Radio TX Light", { color = Color.WHITE })
 
 --Throttle Quadrant
 Mosquito:definePotentiometer("THROTTLE_FRICTION", 3, 3030, 25, { 0, 1 }, "Throttle Quadrant", "Throttle Friction")
@@ -277,7 +278,7 @@ Mosquito:defineToggleSwitch("TRANS_TYPF_SW", 4, 3113, 307, "Starboard Wall", "Tr
 Mosquito:defineToggleSwitch("LT_T1154_PW", 28, 3001, 305, "Starboard Wall", "T.1154 R.1155 L.T. Power Unit Switch")
 Mosquito:defineToggleSwitch("HT_T1154_PW", 28, 3003, 306, "Starboard Wall", "T.1154 R.1155 H.T. Power Unit Switch")
 
-Mosquito:defineIndicatorLight("GEN_WARN_L", 177, "Starboard Wall Lights", "Generator Warning Light (red)")
+Mosquito:defineIndicatorLight("GEN_WARN_L", 177, "Starboard Wall Lights", "Generator Warning Light", { color = Color.RED })
 
 --Lower Fuselage Part
 Mosquito:defineToggleSwitch("PORT_CUT_OUT", 3, 3071, 192, "Lower Fuselage Part", "Engine Cut-Out Handle Port")
@@ -308,8 +309,8 @@ Mosquito:defineToggleSwitch("IFF_DETONATE_CVR", 4, 3107, 363, "Quarter", "IFF De
 Mosquito:defineToggleSwitch("IFF_DETONATE", 4, 3109, 189, "Quarter", "IFF Detonate Switch")
 Mosquito:defineToggleSwitch("IFF_PW", 4, 3111, 190, "Quarter", "IFF Power Switch")
 
-Mosquito:defineIndicatorLight("DOME_LAMP_L", 276, "Quarter Lights", "Dome Lamp (white)")
-Mosquito:defineIndicatorLight("LOOP_ANT_LAMP_L", 275, "Quarter Lights", "Antenna Lamp (white)")
+Mosquito:defineIndicatorLight("DOME_LAMP_L", 276, "Quarter Lights", "Dome Lamp", { color = Color.WHITE })
+Mosquito:defineIndicatorLight("LOOP_ANT_LAMP_L", 275, "Quarter Lights", "Antenna Lamp", { color = Color.WHITE })
 
 --T.1154
 Mosquito:definePushButton("T1154_KEY", 25, 3001, 365, "T1154", "T.1154 Key")
@@ -366,20 +367,20 @@ Mosquito:defineFloat("R1155_DFRH_G", 89, { -1, 1 }, "R1155 Gauges", "R.1155 DFRH
 Mosquito:defineFloat("COCKPIT_HATCH", 255, { 0, 1 }, "Cockpit", "Cockpit Hatch Position")
 
 --Lights
-Mosquito:defineIndicatorLight("TRANS_TYPF_L", 308, "Cockpit Lights", "Transmitter TypeF Light (yellow)")
-Mosquito:defineIndicatorLight("RED_LAMP_L_L", 379, "Cockpit Lights", "Left Red Lamp (red)")
-Mosquito:defineIndicatorLight("WH_LAMP_R_L", 301, "Cockpit Lights", "Right White Lamp (white)")
-Mosquito:defineIndicatorLight("WH_LAMP_F_L", 300, "Cockpit Lights", "Front White Lamp (white)")
-Mosquito:defineIndicatorLight("WH_LAMP_L_L", 299, "Cockpit Lights", "Left White Lamp (white)")
-Mosquito:defineIndicatorLight("GAUGES_GLOW_L", 297, "Cockpit Lights", "Gauges Glow (green)")
+Mosquito:defineIndicatorLight("TRANS_TYPF_L", 308, "Cockpit Lights", "Transmitter TypeF Light", { color = Color.YELLOW })
+Mosquito:defineIndicatorLight("RED_LAMP_L_L", 379, "Cockpit Lights", "Left Red Lamp", { color = Color.RED })
+Mosquito:defineIndicatorLight("WH_LAMP_R_L", 301, "Cockpit Lights", "Right White Lamp", { color = Color.WHITE })
+Mosquito:defineIndicatorLight("WH_LAMP_F_L", 300, "Cockpit Lights", "Front White Lamp", { color = Color.WHITE })
+Mosquito:defineIndicatorLight("WH_LAMP_L_L", 299, "Cockpit Lights", "Left White Lamp", { color = Color.WHITE })
+Mosquito:defineIndicatorLight("GAUGES_GLOW_L", 297, "Cockpit Lights", "Gauges Glow", { color = Color.GREEN })
 
-Mosquito:defineIndicatorLight("GEAR_UP_L_L", 77, "Main Panel Lights", "Under Carriage (Gear) Left UP Light (red)")
-Mosquito:defineIndicatorLight("GEAR_UP_R_L", 79, "Main Panel Lights", "Under Carriage (Gear) Right UP Light (red)")
-Mosquito:defineIndicatorLight("GEAR_DN_L_L", 78, "Main Panel Lights", "Under Carriage (Gear) Left DOWN Light (green)")
-Mosquito:defineIndicatorLight("GEAR_DN_R_L", 80, "Main Panel Lights", "Under Carriage (Gear) Right DOWN Light (green)")
+Mosquito:defineIndicatorLight("GEAR_UP_L_L", 77, "Main Panel Lights", "Under Carriage (Gear) Left UP Light", { color = Color.RED })
+Mosquito:defineIndicatorLight("GEAR_UP_R_L", 79, "Main Panel Lights", "Under Carriage (Gear) Right UP Light", { color = Color.RED })
+Mosquito:defineIndicatorLight("GEAR_DN_L_L", 78, "Main Panel Lights", "Under Carriage (Gear) Left DOWN Light", { color = Color.GREEN })
+Mosquito:defineIndicatorLight("GEAR_DN_R_L", 80, "Main Panel Lights", "Under Carriage (Gear) Right DOWN Light", { color = Color.GREEN })
 
-Mosquito:defineIndicatorLight("FUEL_PRESS_WARN_L_L", 277, "Main Panel Lights", "Left Fuel Pressure Warning Light (red)")
-Mosquito:defineIndicatorLight("FUEL_PRESS_WARN_L_R", 278, "Main Panel Lights", "Right Fuel Pressure Warning Light (red)")
+Mosquito:defineIndicatorLight("FUEL_PRESS_WARN_L_L", 277, "Main Panel Lights", "Left Fuel Pressure Warning Light", { color = Color.RED })
+Mosquito:defineIndicatorLight("FUEL_PRESS_WARN_L_R", 278, "Main Panel Lights", "Right Fuel Pressure Warning Light", { color = Color.RED })
 
 Mosquito:defineToggleSwitch("FUEL_PRESS_WARN_L_L_CVR", 2, 3000, 377, "Main Panel", "Left Fuel Pressure Warning Light Cover") --WIP
 Mosquito:defineToggleSwitch("FUEL_PRESS_WARN_L_R_CVR", 2, 3000, 378, "Main Panel", "Left Fuel Pressure Warning Light Cover") --WIP

@@ -1,5 +1,6 @@
 module("MiG-21Bis", package.seeall)
 
+local Color = require("Scripts.DCS-BIOS.lib.modules.Color")
 local Module = require("Scripts.DCS-BIOS.lib.modules.Module")
 
 --- @class MiG_21Bis: Module
@@ -363,11 +364,11 @@ MiG_21Bis:defineFloat("O2_PRES", 58, { 0, 1 }, "Left Vertical Forward Panel", "O
 
 --Gear Lights
 MiG_21Bis:defineIndicatorLightInverted("GEAR_NOSE_UP", 9, "Landing Gear Control", "Gear Nose Up Light (red)")
-MiG_21Bis:defineIndicatorLight("GEAR_NOSE_DOWN", 12, "Landing Gear Control", "Gear Nose Down Light (green)")
+MiG_21Bis:defineIndicatorLight("GEAR_NOSE_DOWN", 12, "Landing Gear Control", "Gear Nose Down Light", { color = Color.GREEN })
 MiG_21Bis:defineIndicatorLightInverted("GEAR_LEFT_UP", 10, "Landing Gear Control", "Gear Left Up Light (red)")
-MiG_21Bis:defineIndicatorLight("GEAR_LEFT_DOWN", 13, "Landing Gear Control", "Gear Left Down Light (green)")
+MiG_21Bis:defineIndicatorLight("GEAR_LEFT_DOWN", 13, "Landing Gear Control", "Gear Left Down Light", { color = Color.GREEN })
 MiG_21Bis:defineIndicatorLightInverted("GEAR_RIGHT_UP", 11, "Landing Gear Control", "Gear Right Up Light (red)")
-MiG_21Bis:defineIndicatorLight("GEAR_RIGHT_DOWN", 14, "Landing Gear Control", "Gear Right Down Light (green)")
+MiG_21Bis:defineIndicatorLight("GEAR_RIGHT_DOWN", 14, "Landing Gear Control", "Gear Right Down Light", { color = Color.GREEN })
 
 --Airspeed Gauges
 MiG_21Bis:defineFloat("IAS_IND", 100, { 0, 1 }, "Flight Status/Navigation Panel", "Airspeed Gauge IAS")
@@ -383,8 +384,8 @@ MiG_21Bis:defineFloat("NPP_CRS_IND", 111, { 0, 1 }, "Flight Status/Navigation Pa
 MiG_21Bis:defineFloat("NPP_CRS_SET", 68, { 0, 1 }, "Flight Status/Navigation Panel", "NPP Course Set Needle")
 
 --RSBN lights/indicators
-MiG_21Bis:defineIndicatorLight("RSBN_ASM", 548, "RSBN", "RSBN Asimuth Correction Light (green)")
-MiG_21Bis:defineIndicatorLight("RSBN_DIST_LGHT", 549, "RSBN", "RSBN Distance Correction Light (green)")
+MiG_21Bis:defineIndicatorLight("RSBN_ASM", 548, "RSBN", "RSBN Asimuth Correction Light", { color = Color.GREEN })
+MiG_21Bis:defineIndicatorLight("RSBN_DIST_LGHT", 549, "RSBN", "RSBN Distance Correction Light", { color = Color.GREEN })
 MiG_21Bis:defineFloat("RSBN_DIST_HUND", 355, { 0, 1 }, "Engine Status Panel", "RSBN Distance Gauge Hundreds")
 MiG_21Bis:defineFloat("RSBN_DIST_TENS", 356, { 0, 1 }, "Engine Status Panel", "RSBN Distance Gauge Tens")
 MiG_21Bis:defineFloat("RSBN_DIST_ONES", 357, { 0, 1 }, "Engine Status Panel", "RSBN Distance Gauge Ones")
@@ -402,17 +403,17 @@ MiG_21Bis:defineFloat("ARK_RSBN_ND", 36, { 0, 1 }, "Flight Status/Navigation Pan
 
 --Radio Altimeter
 MiG_21Bis:defineFloat("RALT_ND", 103, { 0, 1 }, "Flight Status/Navigation Panel", "Radio Altimeter Needle")
-MiG_21Bis:defineIndicatorLight("LOW_ALT_LIGHT", 500, "Flight Status/Navigation Panel", "Low Altitude Warn Light (red)")
+MiG_21Bis:defineIndicatorLight("LOW_ALT_LIGHT", 500, "Flight Status/Navigation Panel", "Low Altitude Warn Light", { color = Color.RED })
 
 --UUA/AOA
 MiG_21Bis:defineFloat("AOA_ND", 105, { -0.30, 1 }, "Accelerometer, AoA Gauge Panel", "AOA Gauge")
-MiG_21Bis:defineIndicatorLight("AOA_WARN_LGHT", 537, "Canopy Frame", "AOA Warning Lights (red)")
+MiG_21Bis:defineIndicatorLight("AOA_WARN_LGHT", 537, "Canopy Frame", "AOA Warning Lights", { color = Color.RED })
 
 --DA-200 Subgroup
 MiG_21Bis:defineFloat("DA200_TURN", 107, { -1, 1 }, "Flight Status/Navigation Panel", "DA-200 Turn Needle")
 MiG_21Bis:defineFloat("DA200_VVI", 106, { -1, 1 }, "Flight Status/Navigation Panel", "DA-200 VVI Needle")
 MiG_21Bis:defineFloat("DA200_SLIP", 31, { -1, 1 }, "Flight Status/Navigation Panel", "DA-200 Slip Ball") -- Also used for the KPP slip ball
-MiG_21Bis:defineIndicatorLight("KPP_ARR_LIGHT", 535, "Flight Status/Navigation Panel", "KPP Cage Light (red)")
+MiG_21Bis:defineIndicatorLight("KPP_ARR_LIGHT", 535, "Flight Status/Navigation Panel", "KPP Cage Light", { color = Color.RED })
 MiG_21Bis:defineFloat("KPP_BANK", 108, { -1, 1 }, "Flight Status/Navigation Panel", "KPP Bank")
 MiG_21Bis:defineFloat("KPP_PITCH", 109, { -1, 1 }, "Flight Status/Navigation Panel", "KPP Pitch")
 
@@ -422,111 +423,111 @@ MiG_21Bis:defineFloat("ACCEL_MAX", 113, { 0, 1 }, "Accelerometer, AoA Gauge Pane
 MiG_21Bis:defineFloat("ACCEL_MIN", 114, { 0, 1 }, "Accelerometer, AoA Gauge Panel", "Accelerometer Min G Marker")
 
 --Trimmer Light
-MiG_21Bis:defineIndicatorLight("TRM_LIGHT", 519, "Engine Status Panel", "Trimmer Light (green)")
+MiG_21Bis:defineIndicatorLight("TRM_LIGHT", 519, "Engine Status Panel", "Trimmer Light", { color = Color.GREEN })
 
 --DC Bus
 MiG_21Bis:defineFloat("DC_V_NEEDLE", 124, { 0, 1 }, "Engine Status Panel", "Voltmeter Needle")
-MiG_21Bis:defineIndicatorLight("DC_GEN_LIGHT", 510, "Main Warning Lights", "DC Generator Light (red)")
+MiG_21Bis:defineIndicatorLight("DC_GEN_LIGHT", 510, "Main Warning Lights", "DC Generator Light", { color = Color.RED })
 MiG_21Bis:defineFloat("DC_BAT_GAUGE", 55, { 0, 1 }, "Center Pedestal Panel", "Battery Gauge Needle")
 
 --AC Bus
-MiG_21Bis:defineIndicatorLight("AC_GEN_LIGHT", 511, "Main Warning Lights", "AC Generator Light (red)")
+MiG_21Bis:defineIndicatorLight("AC_GEN_LIGHT", 511, "Main Warning Lights", "AC Generator Light", { color = Color.RED })
 
 --Fuel System
 MiG_21Bis:defineFloat("FUEL_QTY", 52, { 0, 1 }, "Engine Status Panel", "Fuel Qty Needle")
 
 --Fuel Lights
-MiG_21Bis:defineIndicatorLight("FUEL_PODC", 505, "Center Pedestal Panel", "Center Drop Tank Empty Light (green)")
-MiG_21Bis:defineIndicatorLight("FUEL_1GR", 502, "Main Warning Lights", "Fuel Tank Gr. 1 Empty Light (green)")
-MiG_21Bis:defineIndicatorLight("FUEL_450", 503, "Main Warning Lights", "Fuel 450L Warning Light (red)")
-MiG_21Bis:defineIndicatorLight("FUEL_3GR", 504, "Main Warning Lights", "Fuel Tank Gr. 3 Empty Light (green)")
-MiG_21Bis:defineIndicatorLight("FUEL_PODW", 501, "Main Warning Lights", "Wing Drop Tanks Empty Light (green)")
-MiG_21Bis:defineIndicatorLight("FUEL_RASHOD", 506, "Main Warning Lights", "No Fuel Warning Light (red)")
+MiG_21Bis:defineIndicatorLight("FUEL_PODC", 505, "Center Pedestal Panel", "Center Drop Tank Empty Light", { color = Color.GREEN })
+MiG_21Bis:defineIndicatorLight("FUEL_1GR", 502, "Main Warning Lights", "Fuel Tank Gr. 1 Empty Light", { color = Color.GREEN })
+MiG_21Bis:defineIndicatorLight("FUEL_450", 503, "Main Warning Lights", "Fuel 450L Warning Light", { color = Color.RED })
+MiG_21Bis:defineIndicatorLight("FUEL_3GR", 504, "Main Warning Lights", "Fuel Tank Gr. 3 Empty Light", { color = Color.GREEN })
+MiG_21Bis:defineIndicatorLight("FUEL_PODW", 501, "Main Warning Lights", "Wing Drop Tanks Empty Light", { color = Color.GREEN })
+MiG_21Bis:defineIndicatorLight("FUEL_RASHOD", 506, "Main Warning Lights", "No Fuel Warning Light", { color = Color.RED })
 
 --Engine Start Systems
-MiG_21Bis:defineIndicatorLight("ENG_START_LIGHT", 509, "Main Warning Lights", "Engine Start Light (red)")
+MiG_21Bis:defineIndicatorLight("ENG_START_LIGHT", 509, "Main Warning Lights", "Engine Start Light", { color = Color.RED })
 MiG_21Bis:defineFloat("ENG_OXY_ST", 61, { 0, 1 }, "Left Vertical Aft Panel", "Engine Oxygen Status")
 
 --Engine and Throttle
 MiG_21Bis:defineFloat("ENGINE_RPM", 50, { 0, 1 }, "Engine Status Panel", "Engine RPM 1 Needle")
 MiG_21Bis:defineFloat("ENGINE_RPM2", 670, { 0, 1 }, "Engine Status Panel", "Engine RPM 2 Needle")
 MiG_21Bis:defineFloat("ENGINE_TEMP", 51, { 0, 1 }, "Engine Status Panel", "EGT Needle")
-MiG_21Bis:defineIndicatorLight("FORSAZ_1", 507, "Main Warning Lights", "Afterburner Active Light (green)")
-MiG_21Bis:defineIndicatorLight("FORSAZ_2", 508, "Main Warning Lights", "Emergency Afterburner Light (green)")
-MiG_21Bis:defineIndicatorLight("NOZZLE_LIGHT", 512, "Main Warning Lights", "Nozzle Open Light (green)")
-MiG_21Bis:defineIndicatorLight("KONUS_LIGHT", 517, "Engine Status Panel", "Nosecone Light (green)")
-MiG_21Bis:defineIndicatorLight("OIL_LIGHT", 513, "Engine Status Panel", "Oil Pressure Light (red)")
+MiG_21Bis:defineIndicatorLight("FORSAZ_1", 507, "Main Warning Lights", "Afterburner Active Light", { color = Color.GREEN })
+MiG_21Bis:defineIndicatorLight("FORSAZ_2", 508, "Main Warning Lights", "Emergency Afterburner Light", { color = Color.GREEN })
+MiG_21Bis:defineIndicatorLight("NOZZLE_LIGHT", 512, "Main Warning Lights", "Nozzle Open Light", { color = Color.GREEN })
+MiG_21Bis:defineIndicatorLight("KONUS_LIGHT", 517, "Engine Status Panel", "Nosecone Light", { color = Color.GREEN })
+MiG_21Bis:defineIndicatorLight("OIL_LIGHT", 513, "Engine Status Panel", "Oil Pressure Light", { color = Color.RED })
 MiG_21Bis:defineFloat("OIL_PRES", 627, { 0, 1 }, "Center Pedestal Panel", "Oil Pressure Gauge")
-MiG_21Bis:defineIndicatorLight("FIRE_LIGHT", 534, "Main Warning Lights", "Fire Warning Light (red)")
+MiG_21Bis:defineIndicatorLight("FIRE_LIGHT", 534, "Main Warning Lights", "Fire Warning Light", { color = Color.RED })
 
 --Hydraulics
 MiG_21Bis:defineFloat("HYDRO_P", 126, { 0, 1 }, "Engine Status Panel", "Primary Hydraulics Needle")
 MiG_21Bis:defineFloat("HYDRO_S", 125, { 0, 1 }, "Engine Status Panel", "Secondary Hydraulics Needle")
-MiG_21Bis:defineIndicatorLight("HYDR_LIGHT", 515, "Main Warning Lights", "Hydraulic Pressure Light (yellow)")
-MiG_21Bis:defineIndicatorLight("BOOST_LIGHT", 514, "Main Warning Lights", "Booster Pressure Light (yellow)")
+MiG_21Bis:defineIndicatorLight("HYDR_LIGHT", 515, "Main Warning Lights", "Hydraulic Pressure Light", { color = Color.YELLOW })
+MiG_21Bis:defineIndicatorLight("BOOST_LIGHT", 514, "Main Warning Lights", "Booster Pressure Light", { color = Color.YELLOW })
 
 --Warning Lights
-MiG_21Bis:defineIndicatorLight("CAN_WARN_LIGHT", 541, "Canopy Frame", "Canopy Warning Light (red)")
-MiG_21Bis:defineIndicatorLight("MASTER_CAUTION", 542, "Flight Status/Navigation Panel", "Master Caution/SORC Light (red)")
-MiG_21Bis:defineIndicatorLight("MARK_LIGHT", 516, "Engine Status Panel", "Marker Light (red)")
-MiG_21Bis:defineIndicatorLight("STAB_LIGHT", 518, "Engine Status Panel", "Stabilizer Light (green)")
-MiG_21Bis:defineIndicatorLight("CHK_GEAR_LIGHT", 520, "Landing Gear Control", "Check Gear Light (yellow)")
-MiG_21Bis:defineIndicatorLight("FLAPS_LIGHT", 521, "Landing Gear Control", "Flaps Light (green)")
-MiG_21Bis:defineIndicatorLight("AIRBRK_LIGHT", 522, "Landing Gear Control", "Airbrakes Light (green)")
-MiG_21Bis:defineIndicatorLight("CENT_PYL_LIGHT", 523, "Center Pedestal Panel", "Central Pylon Light (green)")
-MiG_21Bis:defineIndicatorLight("RATO_L_LIGHT", 524, "Center Pedestal Panel", "RATO Left Light (green)")
-MiG_21Bis:defineIndicatorLight("RATO_R_LIGHT", 525, "Center Pedestal Panel", "RATO Right Light (green)")
-MiG_21Bis:defineIndicatorLight("PYL1_LIGHT", 526, "Center Pedestal Panel", "Pylon 1 On Light (green)")
-MiG_21Bis:defineIndicatorLight("PYL2_LIGHT", 527, "Center Pedestal Panel", "Pylon 2 On Light (green)")
-MiG_21Bis:defineIndicatorLight("PYL3_LIGHT", 528, "Center Pedestal Panel", "Pylon 3 On Light (green)")
-MiG_21Bis:defineIndicatorLight("PYL4_LIGHT", 529, "Center Pedestal Panel", "Pylon 4 On Light (green)")
-MiG_21Bis:defineIndicatorLight("PYL1_OFF_LIGHT", 530, "Center Pedestal Panel", "Pylon 1 Off Light (green)")
-MiG_21Bis:defineIndicatorLight("PYL2_OFF_LIGHT", 531, "Center Pedestal Panel", "Pylon 2 Off Light (green)")
-MiG_21Bis:defineIndicatorLight("PYL3_OFF_LIGHT", 532, "Center Pedestal Panel", "Pylon 3 Off Light (green)")
-MiG_21Bis:defineIndicatorLight("PYL4_OFF_LIGHT", 533, "Center Pedestal Panel", "Pylon 4 Off Light (green)")
+MiG_21Bis:defineIndicatorLight("CAN_WARN_LIGHT", 541, "Canopy Frame", "Canopy Warning Light", { color = Color.RED })
+MiG_21Bis:defineIndicatorLight("MASTER_CAUTION", 542, "Flight Status/Navigation Panel", "Master Caution/SORC Light", { color = Color.RED })
+MiG_21Bis:defineIndicatorLight("MARK_LIGHT", 516, "Engine Status Panel", "Marker Light", { color = Color.RED })
+MiG_21Bis:defineIndicatorLight("STAB_LIGHT", 518, "Engine Status Panel", "Stabilizer Light", { color = Color.GREEN })
+MiG_21Bis:defineIndicatorLight("CHK_GEAR_LIGHT", 520, "Landing Gear Control", "Check Gear Light", { color = Color.YELLOW })
+MiG_21Bis:defineIndicatorLight("FLAPS_LIGHT", 521, "Landing Gear Control", "Flaps Light", { color = Color.GREEN })
+MiG_21Bis:defineIndicatorLight("AIRBRK_LIGHT", 522, "Landing Gear Control", "Airbrakes Light", { color = Color.GREEN })
+MiG_21Bis:defineIndicatorLight("CENT_PYL_LIGHT", 523, "Center Pedestal Panel", "Central Pylon Light", { color = Color.GREEN })
+MiG_21Bis:defineIndicatorLight("RATO_L_LIGHT", 524, "Center Pedestal Panel", "RATO Left Light", { color = Color.GREEN })
+MiG_21Bis:defineIndicatorLight("RATO_R_LIGHT", 525, "Center Pedestal Panel", "RATO Right Light", { color = Color.GREEN })
+MiG_21Bis:defineIndicatorLight("PYL1_LIGHT", 526, "Center Pedestal Panel", "Pylon 1 On Light", { color = Color.GREEN })
+MiG_21Bis:defineIndicatorLight("PYL2_LIGHT", 527, "Center Pedestal Panel", "Pylon 2 On Light", { color = Color.GREEN })
+MiG_21Bis:defineIndicatorLight("PYL3_LIGHT", 528, "Center Pedestal Panel", "Pylon 3 On Light", { color = Color.GREEN })
+MiG_21Bis:defineIndicatorLight("PYL4_LIGHT", 529, "Center Pedestal Panel", "Pylon 4 On Light", { color = Color.GREEN })
+MiG_21Bis:defineIndicatorLight("PYL1_OFF_LIGHT", 530, "Center Pedestal Panel", "Pylon 1 Off Light", { color = Color.GREEN })
+MiG_21Bis:defineIndicatorLight("PYL2_OFF_LIGHT", 531, "Center Pedestal Panel", "Pylon 2 Off Light", { color = Color.GREEN })
+MiG_21Bis:defineIndicatorLight("PYL3_OFF_LIGHT", 532, "Center Pedestal Panel", "Pylon 3 Off Light", { color = Color.GREEN })
+MiG_21Bis:defineIndicatorLight("PYL4_OFF_LIGHT", 533, "Center Pedestal Panel", "Pylon 4 Off Light", { color = Color.GREEN })
 
 --Gyro Devices
-MiG_21Bis:defineIndicatorLight("GYRO_RST_LIGHT", 536, "Engine Status Panel", "Gyro Reset Light (red)")
+MiG_21Bis:defineIndicatorLight("GYRO_RST_LIGHT", 536, "Engine Status Panel", "Gyro Reset Light", { color = Color.RED })
 
 --ASP/RADAR/fire control systems
-MiG_21Bis:defineIndicatorLight("ASP_LOCK_LIGHT", 539, "ASP Gunsight", "ASP Lock Light (green)")
-MiG_21Bis:defineIndicatorLight("ASP_LNCH", 538, "ASP Gunsight", "ASP Launch Light (red)")
-MiG_21Bis:defineIndicatorLight("ASP_BRK", 540, "ASP Gunsight", "ASP Break Attack Light (red)")
+MiG_21Bis:defineIndicatorLight("ASP_LOCK_LIGHT", 539, "ASP Gunsight", "ASP Lock Light", { color = Color.GREEN })
+MiG_21Bis:defineIndicatorLight("ASP_LNCH", 538, "ASP Gunsight", "ASP Launch Light", { color = Color.RED })
+MiG_21Bis:defineIndicatorLight("ASP_BRK", 540, "ASP Gunsight", "ASP Break Attack Light", { color = Color.RED })
 MiG_21Bis:defineFloat("ASP_DIST", 551, { 0, 1 }, "ASP Gunsight", "ASP Target Distance Gauge")
 MiG_21Bis:defineFloat("ASP_MSL_DIST", 552, { 0, 1 }, "ASP Gunsight", "ASP Missile Target Distance Needle")
-MiG_21Bis:defineIndicatorLight("RADAR_ERR", 553, "RADAR Power", "Radar Error Light (red)")
-MiG_21Bis:defineIndicatorLight("RADAR_LOW_LIGHT", 554, "RADAR Power", "Radar Low Light (green)")
-MiG_21Bis:defineIndicatorLight("RADAR_FIX_BM_LIGHT", 555, "RADAR Power", "Radar Fixed Beam Light (green)")
-MiG_21Bis:defineIndicatorLight("RADAR_LNCH", 558, "RADAR Scope, Interrupts", "Radar Launch Light (red)")
-MiG_21Bis:defineIndicatorLight("MSL_HEAD_RDY", 559, "RADAR Scope, Interrupts", "Missile Head Ready Light (red)")
-MiG_21Bis:defineIndicatorLight("RADAR_JMD", 560, "RADAR Scope, Interrupts", "Radar Jammed Light (red)")
-MiG_21Bis:defineIndicatorLight("RADAR_BRKN", 561, "RADAR Scope, Interrupts", "Radar Broken Light (red)")
-MiG_21Bis:defineIndicatorLight("RADAR_DENG", 562, "RADAR Scope, Interrupts", "Radar Disengage Light (red)")
-MiG_21Bis:defineIndicatorLight("RADAR_19A_1", 571, "RADAR Scope, Interrupts", "Radar Continuous Interferes Light (red)")
-MiG_21Bis:defineIndicatorLight("RADAR_19A_2", 572, "RADAR Scope, Interrupts", "Radar Temporary Interferes Light (red)")
-MiG_21Bis:defineIndicatorLight("RADAR_19A_3", 573, "RADAR Scope, Interrupts", "Radar Passive Interferes Light (red)")
-MiG_21Bis:defineIndicatorLight("RADAR_19A_4", 574, "RADAR Scope, Interrupts", "Radar Weather Interferes Light (red)")
-MiG_21Bis:defineIndicatorLight("RADAR_19A_5", 575, "RADAR Scope, Interrupts", "Radar IFF Light (red)")
-MiG_21Bis:defineIndicatorLight("RADAR_19A_6", 576, "RADAR Scope, Interrupts", "Radar Low Speed Light (red)")
-MiG_21Bis:defineIndicatorLight("RADAR_19A_7", 577, "RADAR Scope, Interrupts", "Radar Self-Test Light (red)")
-MiG_21Bis:defineIndicatorLight("RADAR_19A_8", 578, "RADAR Scope, Interrupts", "Radar Reset Light (red)")
-MiG_21Bis:defineIndicatorLight("IAB_1", 581, "IAB Nuclear Control Panel", "Nuke Panel Loaded Light (green)")
-MiG_21Bis:defineIndicatorLight("IAB_2", 582, "IAB Nuclear Control Panel", "Nuke Panel Armed Light (red)")
-MiG_21Bis:defineIndicatorLight("IAB_3", 583, "IAB Nuclear Control Panel", "Nuke Panel Safe Light (green)")
-MiG_21Bis:defineIndicatorLight("MIS_55_1", 584, "Accelerometer, AoA Gauge Panel", "Missile 55-1 Light (green)")
-MiG_21Bis:defineIndicatorLight("MIS_55_2", 585, "Accelerometer, AoA Gauge Panel", "Missile 55-2 Light (green)")
-MiG_21Bis:defineIndicatorLight("MIS_62", 586, "Accelerometer, AoA Gauge Panel", "Missile 62 Light (green)")
-MiG_21Bis:defineIndicatorLight("TAC_DRP_ARM", 63, "Center Pedestal Panel", "Tactical Drop Armed (red)")
-MiG_21Bis:defineIndicatorLight("SPS_RDY", 592, "SPS-141-100 Panel", "SPS 141-100 Ready (green)")
-MiG_21Bis:defineIndicatorLight("SPS_ILL", 593, "SPS-141-100 Panel", "SPS 141-100 Illuminated (red)")
-MiG_21Bis:defineIndicatorLight("SPS_LNCH", 594, "SPS-141-100 Panel", "SPS 141-100 Countermeasures Ready/Launching (green)")
-MiG_21Bis:defineIndicatorLight("GUV_PWR_LGHT", 701, "UPK-23-250-2 Panel", "UPK-23-250-2 On Light (green)")
+MiG_21Bis:defineIndicatorLight("RADAR_ERR", 553, "RADAR Power", "Radar Error Light", { color = Color.RED })
+MiG_21Bis:defineIndicatorLight("RADAR_LOW_LIGHT", 554, "RADAR Power", "Radar Low Light", { color = Color.GREEN })
+MiG_21Bis:defineIndicatorLight("RADAR_FIX_BM_LIGHT", 555, "RADAR Power", "Radar Fixed Beam Light", { color = Color.GREEN })
+MiG_21Bis:defineIndicatorLight("RADAR_LNCH", 558, "RADAR Scope, Interrupts", "Radar Launch Light", { color = Color.RED })
+MiG_21Bis:defineIndicatorLight("MSL_HEAD_RDY", 559, "RADAR Scope, Interrupts", "Missile Head Ready Light", { color = Color.RED })
+MiG_21Bis:defineIndicatorLight("RADAR_JMD", 560, "RADAR Scope, Interrupts", "Radar Jammed Light", { color = Color.RED })
+MiG_21Bis:defineIndicatorLight("RADAR_BRKN", 561, "RADAR Scope, Interrupts", "Radar Broken Light", { color = Color.RED })
+MiG_21Bis:defineIndicatorLight("RADAR_DENG", 562, "RADAR Scope, Interrupts", "Radar Disengage Light", { color = Color.RED })
+MiG_21Bis:defineIndicatorLight("RADAR_19A_1", 571, "RADAR Scope, Interrupts", "Radar Continuous Interferes Light", { color = Color.RED })
+MiG_21Bis:defineIndicatorLight("RADAR_19A_2", 572, "RADAR Scope, Interrupts", "Radar Temporary Interferes Light", { color = Color.RED })
+MiG_21Bis:defineIndicatorLight("RADAR_19A_3", 573, "RADAR Scope, Interrupts", "Radar Passive Interferes Light", { color = Color.RED })
+MiG_21Bis:defineIndicatorLight("RADAR_19A_4", 574, "RADAR Scope, Interrupts", "Radar Weather Interferes Light", { color = Color.RED })
+MiG_21Bis:defineIndicatorLight("RADAR_19A_5", 575, "RADAR Scope, Interrupts", "Radar IFF Light", { color = Color.RED })
+MiG_21Bis:defineIndicatorLight("RADAR_19A_6", 576, "RADAR Scope, Interrupts", "Radar Low Speed Light", { color = Color.RED })
+MiG_21Bis:defineIndicatorLight("RADAR_19A_7", 577, "RADAR Scope, Interrupts", "Radar Self-Test Light", { color = Color.RED })
+MiG_21Bis:defineIndicatorLight("RADAR_19A_8", 578, "RADAR Scope, Interrupts", "Radar Reset Light", { color = Color.RED })
+MiG_21Bis:defineIndicatorLight("IAB_1", 581, "IAB Nuclear Control Panel", "Nuke Panel Loaded Light", { color = Color.GREEN })
+MiG_21Bis:defineIndicatorLight("IAB_2", 582, "IAB Nuclear Control Panel", "Nuke Panel Armed Light", { color = Color.RED })
+MiG_21Bis:defineIndicatorLight("IAB_3", 583, "IAB Nuclear Control Panel", "Nuke Panel Safe Light", { color = Color.GREEN })
+MiG_21Bis:defineIndicatorLight("MIS_55_1", 584, "Accelerometer, AoA Gauge Panel", "Missile 55-1 Light", { color = Color.GREEN })
+MiG_21Bis:defineIndicatorLight("MIS_55_2", 585, "Accelerometer, AoA Gauge Panel", "Missile 55-2 Light", { color = Color.GREEN })
+MiG_21Bis:defineIndicatorLight("MIS_62", 586, "Accelerometer, AoA Gauge Panel", "Missile 62 Light", { color = Color.GREEN })
+MiG_21Bis:defineIndicatorLight("TAC_DRP_ARM", 63, "Center Pedestal Panel", "Tactical Drop Armed", { color = Color.RED })
+MiG_21Bis:defineIndicatorLight("SPS_RDY", 592, "SPS-141-100 Panel", "SPS 141-100 Ready", { color = Color.GREEN })
+MiG_21Bis:defineIndicatorLight("SPS_ILL", 593, "SPS-141-100 Panel", "SPS 141-100 Illuminated", { color = Color.RED })
+MiG_21Bis:defineIndicatorLight("SPS_LNCH", 594, "SPS-141-100 Panel", "SPS 141-100 Countermeasures Ready/Launching", { color = Color.GREEN })
+MiG_21Bis:defineIndicatorLight("GUV_PWR_LGHT", 701, "UPK-23-250-2 Panel", "UPK-23-250-2 On Light", { color = Color.GREEN })
 
 --SAU
-MiG_21Bis:defineIndicatorLight("SAU_STAB_LGHT", 546, "SAU", "SAU Stabilization Light (green)")
-MiG_21Bis:defineIndicatorLight("SAU_PRIV", 547, "SAU", "SAU Recover Mode Light (green)")
-MiG_21Bis:defineIndicatorLight("SAU_CMD_LND", 544, "SAU", "SAU Command Landing Light (green)")
-MiG_21Bis:defineIndicatorLight("SAU_AUTO_LND", 545, "SAU", "SAU Auto Landing Light (green)")
+MiG_21Bis:defineIndicatorLight("SAU_STAB_LGHT", 546, "SAU", "SAU Stabilization Light", { color = Color.GREEN })
+MiG_21Bis:defineIndicatorLight("SAU_PRIV", 547, "SAU", "SAU Recover Mode Light", { color = Color.GREEN })
+MiG_21Bis:defineIndicatorLight("SAU_CMD_LND", 544, "SAU", "SAU Command Landing Light", { color = Color.GREEN })
+MiG_21Bis:defineIndicatorLight("SAU_AUTO_LND", 545, "SAU", "SAU Auto Landing Light", { color = Color.GREEN })
 
 --ARU
 MiG_21Bis:defineFloat("ARU_ND", 64, { 0, 1 }, "ARU/Nosecone Panel", "ARU Needle")
@@ -535,23 +536,23 @@ MiG_21Bis:defineFloat("ARU_ND", 64, { 0, 1 }, "ARU/Nosecone Panel", "ARU Needle"
 MiG_21Bis:defineFloat("CONE_ND", 66, { 0, 1 }, "ARU/Nosecone Panel", "Nosecone Position Needle")
 
 --Gun Arming
-MiG_21Bis:defineIndicatorLight("GUN_GOTOVN", 550, "Weapon Select Panel", "Gun Loaded Light (green)")
+MiG_21Bis:defineIndicatorLight("GUN_GOTOVN", 550, "Weapon Select Panel", "Gun Loaded Light", { color = Color.GREEN })
 
 --SPO Lights
-MiG_21Bis:defineIndicatorLight("SPO_LF", 601, "SPO RWR", "SPO RWR Left Front Light (yellow)")
-MiG_21Bis:defineIndicatorLight("SPO_RF", 602, "SPO RWR", "SPO RWR Right Front Light (yellow)")
-MiG_21Bis:defineIndicatorLight("SPO_RB", 603, "SPO RWR", "SPO RWR Right Rear Light (yellow)")
-MiG_21Bis:defineIndicatorLight("SPO_LB", 604, "SPO RWR", "SPO RWR Left Rear Light (yellow)")
-MiG_21Bis:defineIndicatorLight("SPO_MUTE", 605, "SPO RWR", "SPO RWR Mute Light (red)")
+MiG_21Bis:defineIndicatorLight("SPO_LF", 601, "SPO RWR", "SPO RWR Left Front Light", { color = Color.YELLOW })
+MiG_21Bis:defineIndicatorLight("SPO_RF", 602, "SPO RWR", "SPO RWR Right Front Light", { color = Color.YELLOW })
+MiG_21Bis:defineIndicatorLight("SPO_RB", 603, "SPO RWR", "SPO RWR Right Rear Light", { color = Color.YELLOW })
+MiG_21Bis:defineIndicatorLight("SPO_LB", 604, "SPO RWR", "SPO RWR Left Rear Light", { color = Color.YELLOW })
+MiG_21Bis:defineIndicatorLight("SPO_MUTE", 605, "SPO RWR", "SPO RWR Mute Light", { color = Color.RED })
 
 --SOD
-MiG_21Bis:defineIndicatorLight("SOD_ANS", 606, "SPO RWR", "SOD Answer Light (yellow)")
+MiG_21Bis:defineIndicatorLight("SOD_ANS", 606, "SPO RWR", "SOD Answer Light", { color = Color.YELLOW })
 
 --SRZO
-MiG_21Bis:defineIndicatorLight("SRZO_PWR_LGHT", 607, "Avionics Power Panel", "SRZO Power Light (green)")
-MiG_21Bis:defineIndicatorLight("SRZO_CODE_L", 608, "Avionics Power Panel", "SRZO Code Light (green)")
-MiG_21Bis:defineIndicatorLight("SRZO_CIPH_L", 609, "Avionics Power Panel", "SRZO Cipher Light (green)")
-MiG_21Bis:defineIndicatorLight("SRZO_ERR_L", 611, "SRZO/Fuse Panel", "SOD Error Light (red)")
+MiG_21Bis:defineIndicatorLight("SRZO_PWR_LGHT", 607, "Avionics Power Panel", "SRZO Power Light", { color = Color.GREEN })
+MiG_21Bis:defineIndicatorLight("SRZO_CODE_L", 608, "Avionics Power Panel", "SRZO Code Light", { color = Color.GREEN })
+MiG_21Bis:defineIndicatorLight("SRZO_CIPH_L", 609, "Avionics Power Panel", "SRZO Cipher Light", { color = Color.GREEN })
+MiG_21Bis:defineIndicatorLight("SRZO_ERR_L", 611, "SRZO/Fuse Panel", "SOD Error Light", { color = Color.RED })
 
 --Backlights Intensity (Under SRZO category in mainpanel_init)
 MiG_21Bis:defineIndicatorLight("ASP_LGHT_ON", 613, "Backlighting", "ASP Backlight On") --When sight is powered off, all ASP lighting shuts off; Unsure if this will be useful
@@ -593,7 +594,7 @@ MiG_21Bis:defineFloat("CLOCK_MT_H", 119, { 0, 1 }, "Center Pedestal Panel", "Clo
 MiG_21Bis:defineFloat("CLOCK_MT_M", 120, { 0, 1 }, "Center Pedestal Panel", "Clock Missiontimer Minutes Pointer")
 MiG_21Bis:defineFloat("CLOCK_T_M", 121, { 0, 1 }, "Center Pedestal Panel", "Clock Timer Minutes Pointer")
 MiG_21Bis:defineFloat("CLOCK_T_S", 122, { 0, 1 }, "Center Pedestal Panel", "Clock Timer Seconds Pointer")
-MiG_21Bis:defineIndicatorLight("ARC_IBN_LIGHT", 145, "Center Pedestal Panel", "ARC IBN Light (green)")
+MiG_21Bis:defineIndicatorLight("ARC_IBN_LIGHT", 145, "Center Pedestal Panel", "ARC IBN Light", { color = Color.GREEN })
 MiG_21Bis:defineFloat("WBRAKE_L_GAUGE", 56, { 0, 1 }, "Center Pedestal Panel", "Wheelbrake Left Pressure Gauge Needle")
 MiG_21Bis:defineFloat("WBRAKE_R_GAUGE", 56, { 0, 1 }, "Center Pedestal Panel", "Wheelbrake Right Pressure Gauge Needle")
 --INSTRUMENTS NOT REPRESENTED:

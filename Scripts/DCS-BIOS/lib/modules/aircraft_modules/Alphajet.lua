@@ -1,5 +1,6 @@
 module("Alphajet", package.seeall)
 
+local Color = require("Scripts.DCS-BIOS.lib.modules.Color")
 local Module = require("Scripts.DCS-BIOS.lib.modules.Module")
 
 --- @class Alphajet: Module
@@ -95,19 +96,19 @@ Alphajet:defineFloat("HYD_PRESS1", 55, { 0, 0.3 }, "Gauges", "Hydraulic Pressure
 Alphajet:defineFloat("HYD_PRESS2", 56, { 0, 0.3 }, "Gauges", "Hydraulic Pressure Gauge 2")
 Alphajet:defineFloat("FLAP_POS", 58, { 0, 1 }, "Gauges", "FLAP Position Gauge")
 
-Alphajet:defineIndicatorLight("GEAR_BAY_L", 53, "Warning, Caution and IndicatorLights", "Gear Baydoor Light (red)")
-Alphajet:defineIndicatorLight("GEAR_L", 54, "Warning, Caution and IndicatorLights", "Gear Lights (green)")
-Alphajet:defineIndicatorLight("AF_L", 45, "Warning, Caution and IndicatorLights", "AF Lamp (yellow)")
-Alphajet:defineIndicatorLight("LIGHT_10K_FT", 57, "Warning, Caution and IndicatorLights", "Warning Lamp 10000ft (yellow)")
-Alphajet:defineIndicatorLight("GEAR_HND_L", 63, "Warning, Caution and IndicatorLights", "Gear Handle Light (red)")
-Alphajet:defineIndicatorLight("SMOKE_L", 62, "Warning, Caution and IndicatorLights", "Smoke Light (green)")
-Alphajet:defineIndicatorLight("BRAKE_L", 15, "Warning, Caution and IndicatorLights", "Brake Lamp (yellow)")
-Alphajet:defineIndicatorLight("FUEL_250_L", 20, "Warning, Caution and IndicatorLights", "Fuel 250L Light (red)")
-Alphajet:defineIndicatorLight("FUEL_LWING_L", 21, "Warning, Caution and IndicatorLights", "Left Wing Fuel Lamp (yellow)")
-Alphajet:defineIndicatorLight("FUEL_RWING_L", 22, "Warning, Caution and IndicatorLights", "Right Wing Fuel Lamp (yellow)")
-Alphajet:defineIndicatorLight("FLAP_L", 64, "Warning, Caution and IndicatorLights", "FLAP Lamp (yellow)")
-Alphajet:defineIndicatorLight("TEMP_L_L", 65, "Warning, Caution and IndicatorLights", "Left Temperature Lamp (yellow)")
-Alphajet:defineIndicatorLight("TEMP_R_L", 66, "Warning, Caution and IndicatorLights", "Right Temperature Lamp (yellow)")
+Alphajet:defineIndicatorLight("GEAR_BAY_L", 53, "Warning, Caution and IndicatorLights", "Gear Baydoor Light", { color = Color.RED })
+Alphajet:defineIndicatorLight("GEAR_L", 54, "Warning, Caution and IndicatorLights", "Gear Lights", { color = Color.GREEN })
+Alphajet:defineIndicatorLight("AF_L", 45, "Warning, Caution and IndicatorLights", "AF Lamp", { color = Color.YELLOW })
+Alphajet:defineIndicatorLight("LIGHT_10K_FT", 57, "Warning, Caution and IndicatorLights", "Warning Lamp 10000ft", { color = Color.YELLOW })
+Alphajet:defineIndicatorLight("GEAR_HND_L", 63, "Warning, Caution and IndicatorLights", "Gear Handle Light", { color = Color.RED })
+Alphajet:defineIndicatorLight("SMOKE_L", 62, "Warning, Caution and IndicatorLights", "Smoke Light", { color = Color.GREEN })
+Alphajet:defineIndicatorLight("BRAKE_L", 15, "Warning, Caution and IndicatorLights", "Brake Lamp", { color = Color.YELLOW })
+Alphajet:defineIndicatorLight("FUEL_250_L", 20, "Warning, Caution and IndicatorLights", "Fuel 250L Light", { color = Color.RED })
+Alphajet:defineIndicatorLight("FUEL_LWING_L", 21, "Warning, Caution and IndicatorLights", "Left Wing Fuel Lamp", { color = Color.YELLOW })
+Alphajet:defineIndicatorLight("FUEL_RWING_L", 22, "Warning, Caution and IndicatorLights", "Right Wing Fuel Lamp", { color = Color.YELLOW })
+Alphajet:defineIndicatorLight("FLAP_L", 64, "Warning, Caution and IndicatorLights", "FLAP Lamp", { color = Color.YELLOW })
+Alphajet:defineIndicatorLight("TEMP_L_L", 65, "Warning, Caution and IndicatorLights", "Left Temperature Lamp", { color = Color.YELLOW })
+Alphajet:defineIndicatorLight("TEMP_R_L", 66, "Warning, Caution and IndicatorLights", "Right Temperature Lamp", { color = Color.YELLOW })
 
 --Externals
 Alphajet:defineFloatFromDrawArgument("EXT_SPEED_BRAKE", 21, "External Aircraft Model", "Speed Brake")

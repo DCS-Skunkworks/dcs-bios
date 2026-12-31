@@ -1,5 +1,6 @@
 module("F-22A", package.seeall)
 
+local Color = require("Scripts.DCS-BIOS.lib.modules.Color")
 local Module = require("Scripts.DCS-BIOS.lib.modules.Module")
 
 --- @class F_22A: Module
@@ -177,13 +178,13 @@ F_22A:definePotentiometer("ICP_WHEEL_DWN", 7, 3030, 918, { 0, 1 }, "ICP System",
 F_22A:defineFloat("CANOPY_POS", 181, { 0, 1 }, "Gauges", "Canopy Position")
 
 -- WARNING, CAUTION AND INDICATORLIGHTS
-F_22A:defineIndicatorLight("FLOOD_LIGHTS", 750, "Warning, Caution and IndicatorLights", "Flood Lights (green)")
+F_22A:defineIndicatorLight("FLOOD_LIGHTS", 750, "Warning, Caution and IndicatorLights", "Flood Lights", { color = Color.GREEN })
 F_22A:defineFloat("FLOOD_LIGHTS_F", 750, { 0, 1 }, "Warning, Caution and IndicatorLights", "Flood Lights as Float (green)")
-F_22A:defineIndicatorLight("PANEL_LIGHTS", 751, "Warning, Caution and IndicatorLights", "Panel Lights (green)")
-F_22A:defineIndicatorLight("BATTERY_L", 700, "Warning, Caution and IndicatorLights", "Battery Lamp (green)")
-F_22A:defineIndicatorLight("GEAR_NOSE_L", 723, "Warning, Caution and IndicatorLights", "Gear Nose Lamp (green)")
-F_22A:defineIndicatorLight("GEAR_LEFT_L", 724, "Warning, Caution and IndicatorLights", "Gear Left Lamp (green)")
-F_22A:defineIndicatorLight("GEAR_RIGHT_L", 725, "Warning, Caution and IndicatorLights", "Gear Right Lamp (green)")
+F_22A:defineIndicatorLight("PANEL_LIGHTS", 751, "Warning, Caution and IndicatorLights", "Panel Lights", { color = Color.GREEN })
+F_22A:defineIndicatorLight("BATTERY_L", 700, "Warning, Caution and IndicatorLights", "Battery Lamp", { color = Color.GREEN })
+F_22A:defineIndicatorLight("GEAR_NOSE_L", 723, "Warning, Caution and IndicatorLights", "Gear Nose Lamp", { color = Color.GREEN })
+F_22A:defineIndicatorLight("GEAR_LEFT_L", 724, "Warning, Caution and IndicatorLights", "Gear Left Lamp", { color = Color.GREEN })
+F_22A:defineIndicatorLight("GEAR_RIGHT_L", 725, "Warning, Caution and IndicatorLights", "Gear Right Lamp", { color = Color.GREEN })
 
 F_22A:defineIndicatorLight("CLIPBOARD_L", 752, "Warning, Caution and IndicatorLights", "Clipboard Left")
 F_22A:defineIndicatorLight("CLIPBOARD_R", 753, "Warning, Caution and IndicatorLights", "Clipboard Right")

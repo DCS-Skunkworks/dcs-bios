@@ -1,6 +1,7 @@
 module("CH-47F", package.seeall)
 
 local CH_47F_CDU = require("Scripts.DCS-BIOS.lib.modules.displays.CH_47F_CDU")
+local Color = require("Scripts.DCS-BIOS.lib.modules.Color")
 local Functions = require("Scripts.DCS-BIOS.lib.common.Functions")
 local Log = require("Scripts.DCS-BIOS.lib.common.Log")
 local Module = require("Scripts.DCS-BIOS.lib.modules.Module")
@@ -198,11 +199,11 @@ CH_47F:definePushButton("PLT_LPCAP_HOT_MIC_BUTTON", devices.COMM_PANEL_RIGHT, 30
 CH_47F:definePushButton("PLT_LPCAP_CALL_BUTTON", devices.COMM_PANEL_RIGHT, 3062, 618, PILOT_AUDIO_PANEL, "Call Button")
 CH_47F:defineMultipositionSwitch("PLT_LPCAP_TX_SELECTOR", devices.COMM_PANEL_RIGHT, 3063, 613, 11, 0.05, PILOT_AUDIO_PANEL, "TX Selector Switch")
 
-CH_47F:defineIndicatorLight("PLT_LPCAP_ICU_LIGHT", 619, PILOT_AUDIO_PANEL, "ICU Light (Orange)")
-CH_47F:defineIndicatorLight("PLT_LPCAP_ICS_LIGHT", 620, PILOT_AUDIO_PANEL, "ICS Button Light (Yellow)")
-CH_47F:defineIndicatorLight("PLT_LPCAP_VOX_LIGHT", 621, PILOT_AUDIO_PANEL, "VOX Button Light (Yellow)")
-CH_47F:defineIndicatorLight("PLT_LPCAP_HOT_MIC_LIGHT", 622, PILOT_AUDIO_PANEL, "Hot Mic Button Light (Yellow)")
-CH_47F:defineIndicatorLight("PLT_LPCAP_CALL_LIGHT", 623, PILOT_AUDIO_PANEL, "Call Button Light (Yellow)")
+CH_47F:defineIndicatorLight("PLT_LPCAP_ICU_LIGHT", 619, PILOT_AUDIO_PANEL, "ICU Light", { color = Color.ORANGE })
+CH_47F:defineIndicatorLight("PLT_LPCAP_ICS_LIGHT", 620, PILOT_AUDIO_PANEL, "ICS Button Light", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("PLT_LPCAP_VOX_LIGHT", 621, PILOT_AUDIO_PANEL, "VOX Button Light", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("PLT_LPCAP_HOT_MIC_LIGHT", 622, PILOT_AUDIO_PANEL, "Hot Mic Button Light", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("PLT_LPCAP_CALL_LIGHT", 623, PILOT_AUDIO_PANEL, "Call Button Light", { color = Color.YELLOW })
 
 -- Copilot Low Profile Control Audio Panel
 local COPILOT_AUDIO_PANEL = "CPLT Low Profile Audio Panel"
@@ -236,11 +237,11 @@ CH_47F:definePushButton("CPLT_LPCAP_HOT_MIC_BUTTON", devices.COMM_PANEL_LEFT, 30
 CH_47F:definePushButton("CPLT_LPCAP_CALL_BUTTON", devices.COMM_PANEL_LEFT, 3062, 651, COPILOT_AUDIO_PANEL, "Call Button")
 CH_47F:defineMultipositionSwitch("CPLT_LPCAP_TX_SELECTOR", devices.COMM_PANEL_LEFT, 3063, 646, 11, 0.05, COPILOT_AUDIO_PANEL, "TX Selector Switch")
 
-CH_47F:defineIndicatorLight("CPLT_LPCAP_ICU_LIGHT", 652, COPILOT_AUDIO_PANEL, "ICU Light (Orange)")
-CH_47F:defineIndicatorLight("CPLT_LPCAP_ICS_LIGHT", 653, COPILOT_AUDIO_PANEL, "ICS Button Light (Yellow)")
-CH_47F:defineIndicatorLight("CPLT_LPCAP_VOX_LIGHT", 654, COPILOT_AUDIO_PANEL, "VOX Button Light (Yellow)")
-CH_47F:defineIndicatorLight("CPLT_LPCAP_HOT_MIC_LIGHT", 655, COPILOT_AUDIO_PANEL, "Hot Mic Button Light (Yellow)")
-CH_47F:defineIndicatorLight("CPLT_LPCAP_CALL_LIGHT", 656, COPILOT_AUDIO_PANEL, "Call Button Light (Yellow)")
+CH_47F:defineIndicatorLight("CPLT_LPCAP_ICU_LIGHT", 652, COPILOT_AUDIO_PANEL, "ICU Light", { color = Color.ORANGE })
+CH_47F:defineIndicatorLight("CPLT_LPCAP_ICS_LIGHT", 653, COPILOT_AUDIO_PANEL, "ICS Button Light", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("CPLT_LPCAP_VOX_LIGHT", 654, COPILOT_AUDIO_PANEL, "VOX Button Light", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("CPLT_LPCAP_HOT_MIC_LIGHT", 655, COPILOT_AUDIO_PANEL, "Hot Mic Button Light", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("CPLT_LPCAP_CALL_LIGHT", 656, COPILOT_AUDIO_PANEL, "Call Button Light", { color = Color.YELLOW })
 
 -- Troop Commander Low Profile Control Audio Panel
 local TC_AUDIO_PANEL = "TC Low Profile Audio Panel"
@@ -274,11 +275,11 @@ CH_47F:definePushButton("TC_LPCAP_HOT_MIC_BUTTON", devices.COMM_PANEL_TROOP_COMM
 CH_47F:definePushButton("TC_LPCAP_CALL_BUTTON", devices.COMM_PANEL_TROOP_COMMANDER, 3062, 684, TC_AUDIO_PANEL, "Call Button")
 CH_47F:defineMultipositionSwitch("TC_LPCAP_TX_SELECTOR", devices.COMM_PANEL_TROOP_COMMANDER, 3063, 679, 11, 0.05, TC_AUDIO_PANEL, "TX Selector Switch")
 
-CH_47F:defineIndicatorLight("TC_LPCAP_ICU_LIGHT", 685, TC_AUDIO_PANEL, "ICU Light (Orange)")
-CH_47F:defineIndicatorLight("TC_LPCAP_ICS_LIGHT", 686, TC_AUDIO_PANEL, "ICS Button Light (Yellow)")
-CH_47F:defineIndicatorLight("TC_LPCAP_VOX_LIGHT", 687, TC_AUDIO_PANEL, "VOX Button Light (Yellow)")
-CH_47F:defineIndicatorLight("TC_LPCAP_HOT_MIC_LIGHT", 688, TC_AUDIO_PANEL, "Hot Mic Button Light (Yellow)")
-CH_47F:defineIndicatorLight("TC_LPCAP_CALL_LIGHT", 689, TC_AUDIO_PANEL, "Call Button Light (Yellow)")
+CH_47F:defineIndicatorLight("TC_LPCAP_ICU_LIGHT", 685, TC_AUDIO_PANEL, "ICU Light", { color = Color.ORANGE })
+CH_47F:defineIndicatorLight("TC_LPCAP_ICS_LIGHT", 686, TC_AUDIO_PANEL, "ICS Button Light", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("TC_LPCAP_VOX_LIGHT", 687, TC_AUDIO_PANEL, "VOX Button Light", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("TC_LPCAP_HOT_MIC_LIGHT", 688, TC_AUDIO_PANEL, "Hot Mic Button Light", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("TC_LPCAP_CALL_LIGHT", 689, TC_AUDIO_PANEL, "Call Button Light", { color = Color.YELLOW })
 
 -- Left Gunner Low Profile Control Audio Panel
 local LG_AUDIO_PANEL = "Gunner (L) Low Profile Audio Panel"
@@ -312,11 +313,11 @@ CH_47F:definePushButton("LG_LPCAP_HOT_MIC_BUTTON", devices.COMM_PANEL_LH_GUNNER,
 CH_47F:definePushButton("LG_LPCAP_CALL_BUTTON", devices.COMM_PANEL_LH_GUNNER, 3062, 1093, LG_AUDIO_PANEL, "Call Button")
 CH_47F:defineMultipositionSwitch("LG_LPCAP_TX_SELECTOR", devices.COMM_PANEL_LH_GUNNER, 3063, 1088, 11, 0.05, LG_AUDIO_PANEL, "TX Selector Switch")
 
-CH_47F:defineIndicatorLight("LG_LPCAP_ICU_LIGHT", 1094, LG_AUDIO_PANEL, "ICU Light (Orange)")
-CH_47F:defineIndicatorLight("LG_LPCAP_ICS_LIGHT", 1095, LG_AUDIO_PANEL, "ICS Button Light (Yellow)")
-CH_47F:defineIndicatorLight("LG_LPCAP_VOX_LIGHT", 1096, LG_AUDIO_PANEL, "VOX Button Light (Yellow)")
-CH_47F:defineIndicatorLight("LG_LPCAP_HOT_MIC_LIGHT", 1097, LG_AUDIO_PANEL, "Hot Mic Button Light (Yellow)")
-CH_47F:defineIndicatorLight("LG_LPCAP_CALL_LIGHT", 1098, LG_AUDIO_PANEL, "Call Button Light (Yellow)")
+CH_47F:defineIndicatorLight("LG_LPCAP_ICU_LIGHT", 1094, LG_AUDIO_PANEL, "ICU Light", { color = Color.ORANGE })
+CH_47F:defineIndicatorLight("LG_LPCAP_ICS_LIGHT", 1095, LG_AUDIO_PANEL, "ICS Button Light", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("LG_LPCAP_VOX_LIGHT", 1096, LG_AUDIO_PANEL, "VOX Button Light", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("LG_LPCAP_HOT_MIC_LIGHT", 1097, LG_AUDIO_PANEL, "Hot Mic Button Light", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("LG_LPCAP_CALL_LIGHT", 1098, LG_AUDIO_PANEL, "Call Button Light", { color = Color.YELLOW })
 
 -- Right Gunner Low Profile Control Audio Panel
 local RG_AUDIO_PANEL = "Gunner (R) Low Profile Audio Panel"
@@ -349,11 +350,11 @@ CH_47F:definePushButton("RG_LPCAP_HOT_MIC_BUTTON", devices.COMM_PANEL_RH_GUNNER,
 CH_47F:definePushButton("RG_LPCAP_CALL_BUTTON", devices.COMM_PANEL_RH_GUNNER, 3062, 1126, RG_AUDIO_PANEL, "Call Button")
 CH_47F:defineMultipositionSwitch("RG_LPCAP_TX_SELECTOR", devices.COMM_PANEL_RH_GUNNER, 3063, 1121, 11, 0.05, RG_AUDIO_PANEL, "TX Selector Switch")
 
-CH_47F:defineIndicatorLight("RG_LPCAP_ICU_LIGHT", 1127, RG_AUDIO_PANEL, "ICU Light (Orange)")
-CH_47F:defineIndicatorLight("RG_LPCAP_ICS_LIGHT", 1128, RG_AUDIO_PANEL, "ICS Button Light (Yellow)")
-CH_47F:defineIndicatorLight("RG_LPCAP_VOX_LIGHT", 1129, RG_AUDIO_PANEL, "VOX Button Light (Yellow)")
-CH_47F:defineIndicatorLight("RG_LPCAP_HOT_MIC_LIGHT", 1130, RG_AUDIO_PANEL, "Hot Mic Button Light (Yellow)")
-CH_47F:defineIndicatorLight("RG_LPCAP_CALL_LIGHT", 1131, RG_AUDIO_PANEL, "Call Button Light (Yellow)")
+CH_47F:defineIndicatorLight("RG_LPCAP_ICU_LIGHT", 1127, RG_AUDIO_PANEL, "ICU Light", { color = Color.ORANGE })
+CH_47F:defineIndicatorLight("RG_LPCAP_ICS_LIGHT", 1128, RG_AUDIO_PANEL, "ICS Button Light", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("RG_LPCAP_VOX_LIGHT", 1129, RG_AUDIO_PANEL, "VOX Button Light", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("RG_LPCAP_HOT_MIC_LIGHT", 1130, RG_AUDIO_PANEL, "Hot Mic Button Light", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("RG_LPCAP_CALL_LIGHT", 1131, RG_AUDIO_PANEL, "Call Button Light", { color = Color.YELLOW })
 
 -- Aft Engineer Low Profile Control Audio Panel
 local AE_AUDIO_PANEL = "Ramp Low Profile Audio Panel"
@@ -387,11 +388,11 @@ CH_47F:definePushButton("AE_LPCAP_HOT_MIC_BUTTON", devices.COMM_PANEL_AFT_ENGINE
 CH_47F:definePushButton("AE_LPCAP_CALL_BUTTON", devices.COMM_PANEL_AFT_ENGINEER, 3062, 717, AE_AUDIO_PANEL, "Call Button")
 CH_47F:defineMultipositionSwitch("AE_LPCAP_TX_SELECTOR", devices.COMM_PANEL_AFT_ENGINEER, 3063, 712, 11, 0.05, AE_AUDIO_PANEL, "TX Selector Switch")
 
-CH_47F:defineIndicatorLight("AE_LPCAP_ICU_LIGHT", 718, AE_AUDIO_PANEL, "ICU Light (Orange)")
-CH_47F:defineIndicatorLight("AE_LPCAP_ICS_LIGHT", 719, AE_AUDIO_PANEL, "ICS Button Light (Yellow)")
-CH_47F:defineIndicatorLight("AE_LPCAP_VOX_LIGHT", 720, AE_AUDIO_PANEL, "VOX Button Light (Yellow)")
-CH_47F:defineIndicatorLight("AE_LPCAP_HOT_MIC_LIGHT", 721, AE_AUDIO_PANEL, "Hot Mic Button Light (Yellow)")
-CH_47F:defineIndicatorLight("AE_LPCAP_CALL_LIGHT", 722, AE_AUDIO_PANEL, "Call Button Light (Yellow)")
+CH_47F:defineIndicatorLight("AE_LPCAP_ICU_LIGHT", 718, AE_AUDIO_PANEL, "ICU Light", { color = Color.ORANGE })
+CH_47F:defineIndicatorLight("AE_LPCAP_ICS_LIGHT", 719, AE_AUDIO_PANEL, "ICS Button Light", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("AE_LPCAP_VOX_LIGHT", 720, AE_AUDIO_PANEL, "VOX Button Light", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("AE_LPCAP_HOT_MIC_LIGHT", 721, AE_AUDIO_PANEL, "Hot Mic Button Light", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("AE_LPCAP_CALL_LIGHT", 722, AE_AUDIO_PANEL, "Call Button Light", { color = Color.YELLOW })
 
 -- Pilot Cyclic
 local PILOT_CYCLIC = "PLT Cyclic"
@@ -1150,8 +1151,8 @@ CH_47F:defineString("RAD_ALT_DISPLAY", function(dev0)
 	return thousands .. hundreds .. tens .. ones
 end, 4, RADAR_ALTIMETER, "Display")
 
-CH_47F:defineIndicatorLight("RAD_ALT_LO_LIGHT", 1199, RADAR_ALTIMETER, "LO Lamp (Yellow)")
-CH_47F:defineIndicatorLight("RAD_ALT_HI_LIGHT", 1192, RADAR_ALTIMETER, "HI Lamp (Yellow)")
+CH_47F:defineIndicatorLight("RAD_ALT_LO_LIGHT", 1199, RADAR_ALTIMETER, "LO Lamp", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("RAD_ALT_HI_LIGHT", 1192, RADAR_ALTIMETER, "HI Lamp", { color = Color.YELLOW })
 CH_47F:defineFloat("RAD_ALT_BRIGHTNESS", 1204, { 0, 1 }, RADAR_ALTIMETER, "Display Brightness")
 
 -- Longitudinal Stick Position Indicator
@@ -1635,57 +1636,57 @@ CH_47F:defineMultipositionSwitch("RAMP_MAINT_LIGHT_MODE", devices.MAINTENANCE_PA
 CH_47F:definePushButton("RAMP_MAINT_LEVEL_CHECK", devices.MAINTENANCE_PANEL, 3010, 1037, RAMP_MAINTENANCE_PANEL, "Level Check")
 CH_47F:defineSingleCommandRocker("RAMP_MAINT_FAULT_IND", devices.MAINTENANCE_PANEL, 3011, 1038, RAMP_MAINTENANCE_PANEL, "FAULT IND Test")
 
-CH_47F:defineIndicatorLight("RAMP_MAINT_FWD_XMSN_CHIPS", 988, RAMP_MAINTENANCE_PANEL, "Forward Transmission Chips Lamp (Yellow)")
-CH_47F:defineIndicatorLight("RAMP_MAINT_FWD_XMSN_DEBRIS", 989, RAMP_MAINTENANCE_PANEL, "Forward Transmission Debris Lamp (Yellow)")
-CH_47F:defineIndicatorLight("RAMP_MAINT_FWD_XMSN_MAIN_PRESS_LO", 990, RAMP_MAINTENANCE_PANEL, "Forward Transmission Main Pressure Low Lamp (Yellow)")
-CH_47F:defineIndicatorLight("RAMP_MAINT_FWD_XMSN_AUX_PRESS_LO", 991, RAMP_MAINTENANCE_PANEL, "Forward Transmission Auxiliary Pressure Low Lamp (Yellow)")
-CH_47F:defineIndicatorLight("RAMP_MAINT_FWD_XMSN_TEMP_HI", 992, RAMP_MAINTENANCE_PANEL, "Forward Transmission Temperature High Lamp (Yellow)")
+CH_47F:defineIndicatorLight("RAMP_MAINT_FWD_XMSN_CHIPS", 988, RAMP_MAINTENANCE_PANEL, "Forward Transmission Chips Lamp", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("RAMP_MAINT_FWD_XMSN_DEBRIS", 989, RAMP_MAINTENANCE_PANEL, "Forward Transmission Debris Lamp", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("RAMP_MAINT_FWD_XMSN_MAIN_PRESS_LO", 990, RAMP_MAINTENANCE_PANEL, "Forward Transmission Main Pressure Low Lamp", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("RAMP_MAINT_FWD_XMSN_AUX_PRESS_LO", 991, RAMP_MAINTENANCE_PANEL, "Forward Transmission Auxiliary Pressure Low Lamp", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("RAMP_MAINT_FWD_XMSN_TEMP_HI", 992, RAMP_MAINTENANCE_PANEL, "Forward Transmission Temperature High Lamp", { color = Color.YELLOW })
 
-CH_47F:defineIndicatorLight("RAMP_MAINT_ENG1_XMSN_CHIPS", 993, RAMP_MAINTENANCE_PANEL, "Engine 1 Transmission Chips Lamp (Yellow)")
-CH_47F:defineIndicatorLight("RAMP_MAINT_ENG1_XMSN_DEBRIS", 994, RAMP_MAINTENANCE_PANEL, "Engine 1 Transmission Debris Lamp (Yellow)")
-CH_47F:defineIndicatorLight("RAMP_MAINT_ENG1_XMSN_PRESS_LO", 995, RAMP_MAINTENANCE_PANEL, "Engine 1 Transmission Pressure Low Lamp (Yellow)")
-CH_47F:defineIndicatorLight("RAMP_MAINT_ENG1_XMSN_TEMP_HI", 996, RAMP_MAINTENANCE_PANEL, "Engine 1 Transmission Temperature High Lamp (Yellow)")
+CH_47F:defineIndicatorLight("RAMP_MAINT_ENG1_XMSN_CHIPS", 993, RAMP_MAINTENANCE_PANEL, "Engine 1 Transmission Chips Lamp", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("RAMP_MAINT_ENG1_XMSN_DEBRIS", 994, RAMP_MAINTENANCE_PANEL, "Engine 1 Transmission Debris Lamp", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("RAMP_MAINT_ENG1_XMSN_PRESS_LO", 995, RAMP_MAINTENANCE_PANEL, "Engine 1 Transmission Pressure Low Lamp", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("RAMP_MAINT_ENG1_XMSN_TEMP_HI", 996, RAMP_MAINTENANCE_PANEL, "Engine 1 Transmission Temperature High Lamp", { color = Color.YELLOW })
 
-CH_47F:defineIndicatorLight("RAMP_MAINT_ENG2_XMSN_CHIPS", 997, RAMP_MAINTENANCE_PANEL, "Engine 2 Transmission Chips Lamp (Yellow)")
-CH_47F:defineIndicatorLight("RAMP_MAINT_ENG2_XMSN_DEBRIS", 998, RAMP_MAINTENANCE_PANEL, "Engine 2 Transmission Debris Lamp (Yellow)")
-CH_47F:defineIndicatorLight("RAMP_MAINT_ENG2_XMSN_PRESS_LO", 999, RAMP_MAINTENANCE_PANEL, "Engine 2 Transmission Pressure Low Lamp (Yellow)")
-CH_47F:defineIndicatorLight("RAMP_MAINT_ENG2_XMSN_TEMP_HI", 1000, RAMP_MAINTENANCE_PANEL, "Engine 2 Transmission Temperature High Lamp (Yellow)")
+CH_47F:defineIndicatorLight("RAMP_MAINT_ENG2_XMSN_CHIPS", 997, RAMP_MAINTENANCE_PANEL, "Engine 2 Transmission Chips Lamp", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("RAMP_MAINT_ENG2_XMSN_DEBRIS", 998, RAMP_MAINTENANCE_PANEL, "Engine 2 Transmission Debris Lamp", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("RAMP_MAINT_ENG2_XMSN_PRESS_LO", 999, RAMP_MAINTENANCE_PANEL, "Engine 2 Transmission Pressure Low Lamp", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("RAMP_MAINT_ENG2_XMSN_TEMP_HI", 1000, RAMP_MAINTENANCE_PANEL, "Engine 2 Transmission Temperature High Lamp", { color = Color.YELLOW })
 
-CH_47F:defineIndicatorLight("RAMP_MAINT_COMB_XMSN_CHIPS", 1001, RAMP_MAINTENANCE_PANEL, "Combined Transmission Chips Lamp (Yellow)")
-CH_47F:defineIndicatorLight("RAMP_MAINT_COMB_XMSN_L_DEBRIS", 1002, RAMP_MAINTENANCE_PANEL, "Combined Transmission Left Debris Lamp (Yellow)")
-CH_47F:defineIndicatorLight("RAMP_MAINT_COMB_XMSN_R_DEBRIS", 1003, RAMP_MAINTENANCE_PANEL, "Combined Transmission Right Debris Lamp (Yellow)")
-CH_47F:defineIndicatorLight("RAMP_MAINT_COMB_XMSN_MAIN_PRESS_LO", 1004, RAMP_MAINTENANCE_PANEL, "Combined Transmission Main Pressure Low Lamp (Yellow)")
-CH_47F:defineIndicatorLight("RAMP_MAINT_COMB_XMSN_AUX_PRESS_LO", 1005, RAMP_MAINTENANCE_PANEL, "Combined Transmission Auxiliary Pressure Low Lamp (Yellow)")
-CH_47F:defineIndicatorLight("RAMP_MAINT_COMB_XMSN_TEMP_HI", 1006, RAMP_MAINTENANCE_PANEL, "Combined Transmission Temperature High Lamp (Yellow)")
+CH_47F:defineIndicatorLight("RAMP_MAINT_COMB_XMSN_CHIPS", 1001, RAMP_MAINTENANCE_PANEL, "Combined Transmission Chips Lamp", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("RAMP_MAINT_COMB_XMSN_L_DEBRIS", 1002, RAMP_MAINTENANCE_PANEL, "Combined Transmission Left Debris Lamp", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("RAMP_MAINT_COMB_XMSN_R_DEBRIS", 1003, RAMP_MAINTENANCE_PANEL, "Combined Transmission Right Debris Lamp", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("RAMP_MAINT_COMB_XMSN_MAIN_PRESS_LO", 1004, RAMP_MAINTENANCE_PANEL, "Combined Transmission Main Pressure Low Lamp", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("RAMP_MAINT_COMB_XMSN_AUX_PRESS_LO", 1005, RAMP_MAINTENANCE_PANEL, "Combined Transmission Auxiliary Pressure Low Lamp", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("RAMP_MAINT_COMB_XMSN_TEMP_HI", 1006, RAMP_MAINTENANCE_PANEL, "Combined Transmission Temperature High Lamp", { color = Color.YELLOW })
 
-CH_47F:defineIndicatorLight("RAMP_MAINT_ENG1_CHIPS", 1007, RAMP_MAINTENANCE_PANEL, "Engine 1 Chips Lamp (Yellow)")
+CH_47F:defineIndicatorLight("RAMP_MAINT_ENG1_CHIPS", 1007, RAMP_MAINTENANCE_PANEL, "Engine 1 Chips Lamp", { color = Color.YELLOW })
 
-CH_47F:defineIndicatorLight("RAMP_MAINT_ENG2_CHIPS", 1008, RAMP_MAINTENANCE_PANEL, "Engine 2 Chips Lamp (Yellow)")
+CH_47F:defineIndicatorLight("RAMP_MAINT_ENG2_CHIPS", 1008, RAMP_MAINTENANCE_PANEL, "Engine 2 Chips Lamp", { color = Color.YELLOW })
 
-CH_47F:defineIndicatorLight("RAMP_MAINT_AFT_XMSN_CHIPS", 1009, RAMP_MAINTENANCE_PANEL, "Aft Transmission Chips Lamp (Yellow)")
-CH_47F:defineIndicatorLight("RAMP_MAINT_AFT_XMSN_DEBRIS", 1010, RAMP_MAINTENANCE_PANEL, "Aft Transmission Debris Lamp (Yellow)")
-CH_47F:defineIndicatorLight("RAMP_MAINT_AFT_XMSN_MAIN_PRESS_LO", 1011, RAMP_MAINTENANCE_PANEL, "Aft Transmission Main Pressure Low Lamp (Yellow)")
-CH_47F:defineIndicatorLight("RAMP_MAINT_AFT_XMSN_AUX_PRESS_LO", 1012, RAMP_MAINTENANCE_PANEL, "Aft Transmission Auxiliary Pressure Low Lamp (Yellow)")
-CH_47F:defineIndicatorLight("RAMP_MAINT_AFT_XMSN_TEMP_HI", 1013, RAMP_MAINTENANCE_PANEL, "Aft Transmission Temperature High Lamp (Yellow)")
+CH_47F:defineIndicatorLight("RAMP_MAINT_AFT_XMSN_CHIPS", 1009, RAMP_MAINTENANCE_PANEL, "Aft Transmission Chips Lamp", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("RAMP_MAINT_AFT_XMSN_DEBRIS", 1010, RAMP_MAINTENANCE_PANEL, "Aft Transmission Debris Lamp", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("RAMP_MAINT_AFT_XMSN_MAIN_PRESS_LO", 1011, RAMP_MAINTENANCE_PANEL, "Aft Transmission Main Pressure Low Lamp", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("RAMP_MAINT_AFT_XMSN_AUX_PRESS_LO", 1012, RAMP_MAINTENANCE_PANEL, "Aft Transmission Auxiliary Pressure Low Lamp", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("RAMP_MAINT_AFT_XMSN_TEMP_HI", 1013, RAMP_MAINTENANCE_PANEL, "Aft Transmission Temperature High Lamp", { color = Color.YELLOW })
 
-CH_47F:defineIndicatorLight("RAMP_MAINT_AFT_SHAFT_CHIPS", 1014, RAMP_MAINTENANCE_PANEL, "Aft Shaft Chips Lamp (Yellow)")
-CH_47F:defineIndicatorLight("RAMP_MAINT_AFT_SHAFT_PRESS_LO", 1015, RAMP_MAINTENANCE_PANEL, "Aft Shaft Pressure Low Lamp (Yellow)")
+CH_47F:defineIndicatorLight("RAMP_MAINT_AFT_SHAFT_CHIPS", 1014, RAMP_MAINTENANCE_PANEL, "Aft Shaft Chips Lamp", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("RAMP_MAINT_AFT_SHAFT_PRESS_LO", 1015, RAMP_MAINTENANCE_PANEL, "Aft Shaft Pressure Low Lamp", { color = Color.YELLOW })
 
-CH_47F:defineIndicatorLight("RAMP_MAINT_L_GND_CONT", 1016, RAMP_MAINTENANCE_PANEL, "Left Ground Contact Lamp (Green)")
-CH_47F:defineIndicatorLight("RAMP_MAINT_R_GND_CONT", 1017, RAMP_MAINTENANCE_PANEL, "Right Ground Contact Lamp (Green)")
+CH_47F:defineIndicatorLight("RAMP_MAINT_L_GND_CONT", 1016, RAMP_MAINTENANCE_PANEL, "Left Ground Contact Lamp", { color = Color.GREEN })
+CH_47F:defineIndicatorLight("RAMP_MAINT_R_GND_CONT", 1017, RAMP_MAINTENANCE_PANEL, "Right Ground Contact Lamp", { color = Color.GREEN })
 
-CH_47F:defineIndicatorLight("RAMP_MAINT_FLT_CONT_1_FLTR_CHNG_PRESS", 1018, RAMP_MAINTENANCE_PANEL, "Flight Control 1 FLTR CHNG PRESS Lamp (Yellow)")
-CH_47F:defineIndicatorLight("RAMP_MAINT_FLT_CONT_1_FLTR_CHNG_RTN", 1019, RAMP_MAINTENANCE_PANEL, "Flight Control 1 FLTR CHNG RTN Lamp (Yellow)")
-CH_47F:defineIndicatorLight("RAMP_MAINT_FLT_CONT_1_PUMP_FAIL", 1020, RAMP_MAINTENANCE_PANEL, "Flight Control 1 Pump Fail Lamp (Yellow)")
+CH_47F:defineIndicatorLight("RAMP_MAINT_FLT_CONT_1_FLTR_CHNG_PRESS", 1018, RAMP_MAINTENANCE_PANEL, "Flight Control 1 FLTR CHNG PRESS Lamp", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("RAMP_MAINT_FLT_CONT_1_FLTR_CHNG_RTN", 1019, RAMP_MAINTENANCE_PANEL, "Flight Control 1 FLTR CHNG RTN Lamp", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("RAMP_MAINT_FLT_CONT_1_PUMP_FAIL", 1020, RAMP_MAINTENANCE_PANEL, "Flight Control 1 Pump Fail Lamp", { color = Color.YELLOW })
 
-CH_47F:defineIndicatorLight("RAMP_MAINT_FLT_CONT_2_FLTR_CHNG_PRESS", 1021, RAMP_MAINTENANCE_PANEL, "Flight Control 2 FLTR CHNG PRESS Lamp (Yellow)")
-CH_47F:defineIndicatorLight("RAMP_MAINT_FLT_CONT_2_FLTR_CHNG_RTN", 1022, RAMP_MAINTENANCE_PANEL, "Flight Control 2 FLTR CHNG RTN Lamp (Yellow)")
-CH_47F:defineIndicatorLight("RAMP_MAINT_FLT_CONT_2_PUMP_FAIL", 1023, RAMP_MAINTENANCE_PANEL, "Flight Control 2 Pump Fail Lamp (Yellow)")
+CH_47F:defineIndicatorLight("RAMP_MAINT_FLT_CONT_2_FLTR_CHNG_PRESS", 1021, RAMP_MAINTENANCE_PANEL, "Flight Control 2 FLTR CHNG PRESS Lamp", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("RAMP_MAINT_FLT_CONT_2_FLTR_CHNG_RTN", 1022, RAMP_MAINTENANCE_PANEL, "Flight Control 2 FLTR CHNG RTN Lamp", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("RAMP_MAINT_FLT_CONT_2_PUMP_FAIL", 1023, RAMP_MAINTENANCE_PANEL, "Flight Control 2 Pump Fail Lamp", { color = Color.YELLOW })
 
-CH_47F:defineIndicatorLight("RAMP_MAINT_UTILITY_FLTR_CHNG_PRESS", 1024, RAMP_MAINTENANCE_PANEL, "Utility FLTR CHNG PRESS Lamp (Yellow)")
-CH_47F:defineIndicatorLight("RAMP_MAINT_UTILITY_FLTR_CHNG_RTN", 1025, RAMP_MAINTENANCE_PANEL, "Utility FLTR CHNG RTN Lamp (Yellow)")
-CH_47F:defineIndicatorLight("RAMP_MAINT_UTILITY_APU_PUMP_FAIL", 1026, RAMP_MAINTENANCE_PANEL, "Utility APU Pump Fail Lamp (Yellow)")
-CH_47F:defineIndicatorLight("RAMP_MAINT_UTILITY_UTIL_PUMP_FAIL", 1027, RAMP_MAINTENANCE_PANEL, "Utility Pump Fail Lamp (Yellow)")
+CH_47F:defineIndicatorLight("RAMP_MAINT_UTILITY_FLTR_CHNG_PRESS", 1024, RAMP_MAINTENANCE_PANEL, "Utility FLTR CHNG PRESS Lamp", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("RAMP_MAINT_UTILITY_FLTR_CHNG_RTN", 1025, RAMP_MAINTENANCE_PANEL, "Utility FLTR CHNG RTN Lamp", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("RAMP_MAINT_UTILITY_APU_PUMP_FAIL", 1026, RAMP_MAINTENANCE_PANEL, "Utility APU Pump Fail Lamp", { color = Color.YELLOW })
+CH_47F:defineIndicatorLight("RAMP_MAINT_UTILITY_UTIL_PUMP_FAIL", 1027, RAMP_MAINTENANCE_PANEL, "Utility Pump Fail Lamp", { color = Color.YELLOW })
 
 local function maintenance_panel_gauge_char(dev0, arg_number)
 	local value = Module.round(dev0:get_argument_value(arg_number) * 10) - 1
@@ -1702,37 +1703,37 @@ end
 
 CH_47F:defineFloat("RAMP_MAINT_HYD_GAUGE_BRT", 1039, { 0, 1 }, RAMP_MAINTENANCE_PANEL, "Hydraulic Gauges Display Brightness")
 
-CH_47F:defineIndicatorLight("RAMP_MAINT_FLT_CONT_1_PRESS_LIMIT", 1028, RAMP_MAINTENANCE_PANEL, "Flight Control 1 Pressure Limit Lamp (Yellow)")
+CH_47F:defineIndicatorLight("RAMP_MAINT_FLT_CONT_1_PRESS_LIMIT", 1028, RAMP_MAINTENANCE_PANEL, "Flight Control 1 Pressure Limit Lamp", { color = Color.YELLOW })
 CH_47F:defineFloat("RAMP_MAINT_FLT_CONT_1_PRESS", 1040, { 0, 0.4 }, RAMP_MAINTENANCE_PANEL, "Flight Control 1 Pressure Gauge")
 CH_47F:defineString("RAMP_MAINT_FLT_CONT_1_PRESS_DISPLAY", function(dev0)
 	return maintenance_panel_gauge(dev0, 1041, 1042, 1043)
 end, 3, RAMP_MAINTENANCE_PANEL, "Flight Control 1 Pressure Readout")
 
-CH_47F:defineIndicatorLight("RAMP_MAINT_FLT_CONT_2_PRESS_LIMIT", 1029, RAMP_MAINTENANCE_PANEL, "Flight Control 2 Pressure Limit Lamp (Yellow)")
+CH_47F:defineIndicatorLight("RAMP_MAINT_FLT_CONT_2_PRESS_LIMIT", 1029, RAMP_MAINTENANCE_PANEL, "Flight Control 2 Pressure Limit Lamp", { color = Color.YELLOW })
 CH_47F:defineFloat("RAMP_MAINT_FLT_CONT_2_PRESS", 1044, { 0, 0.4 }, RAMP_MAINTENANCE_PANEL, "Flight Control 2 Pressure Gauge")
 CH_47F:defineString("RAMP_MAINT_FLT_CONT_2_PRESS_DISPLAY", function(dev0)
 	return maintenance_panel_gauge(dev0, 1045, 1046, 1047)
 end, 3, RAMP_MAINTENANCE_PANEL, "Flight Control 2 Pressure Readout")
 
-CH_47F:defineIndicatorLight("RAMP_MAINT_UTILITY_PRESS_LIMIT", 1030, RAMP_MAINTENANCE_PANEL, "Utility Pressure Limit Lamp (Yellow)")
+CH_47F:defineIndicatorLight("RAMP_MAINT_UTILITY_PRESS_LIMIT", 1030, RAMP_MAINTENANCE_PANEL, "Utility Pressure Limit Lamp", { color = Color.YELLOW })
 CH_47F:defineFloat("RAMP_MAINT_UTILITY_PRESS", 1048, { 0, 0.4 }, RAMP_MAINTENANCE_PANEL, "Utility Pressure Gauge")
 CH_47F:defineString("RAMP_MAINT_UTILITY_PRESS_DISPLAY", function(dev0)
 	return maintenance_panel_gauge(dev0, 1049, 1050, 1051)
 end, 3, RAMP_MAINTENANCE_PANEL, "Utility Pressure Readout")
 
-CH_47F:defineIndicatorLight("RAMP_MAINT_FLT_CONT_1_TEMP_LIMIT", 1031, RAMP_MAINTENANCE_PANEL, "Flight Control 1 Temperature Limit Lamp (Yellow)")
+CH_47F:defineIndicatorLight("RAMP_MAINT_FLT_CONT_1_TEMP_LIMIT", 1031, RAMP_MAINTENANCE_PANEL, "Flight Control 1 Temperature Limit Lamp", { color = Color.YELLOW })
 CH_47F:defineFloat("RAMP_MAINT_FLT_CONT_1_TEMP", 1052, { 0, 0.4 }, RAMP_MAINTENANCE_PANEL, "Flight Control 1 Temperature Gauge")
 CH_47F:defineString("RAMP_MAINT_FLT_CONT_1_TEMP_DISPLAY", function(dev0)
 	return maintenance_panel_gauge(dev0, 1053, 1054, 1055)
 end, 3, RAMP_MAINTENANCE_PANEL, "Flight Control 1 Temperature Readout")
 
-CH_47F:defineIndicatorLight("RAMP_MAINT_FLT_CONT_2_TEMP_LIMIT", 1032, RAMP_MAINTENANCE_PANEL, "Flight Control 2 Temperature Limit Lamp (Yellow)")
+CH_47F:defineIndicatorLight("RAMP_MAINT_FLT_CONT_2_TEMP_LIMIT", 1032, RAMP_MAINTENANCE_PANEL, "Flight Control 2 Temperature Limit Lamp", { color = Color.YELLOW })
 CH_47F:defineFloat("RAMP_MAINT_FLT_CONT_2_TEMP", 1056, { 0, 0.4 }, RAMP_MAINTENANCE_PANEL, "Flight Control 2 Temperature Gauge")
 CH_47F:defineString("RAMP_MAINT_FLT_CONT_2_TEMP_DISPLAY", function(dev0)
 	return maintenance_panel_gauge(dev0, 1057, 1058, 1059)
 end, 3, RAMP_MAINTENANCE_PANEL, "Flight Control 2 Temperature Readout")
 
-CH_47F:defineIndicatorLight("RAMP_MAINT_UTILITY_TEMP_LIMIT", 1033, RAMP_MAINTENANCE_PANEL, "Utility Temperature Limit Lamp (Yellow)")
+CH_47F:defineIndicatorLight("RAMP_MAINT_UTILITY_TEMP_LIMIT", 1033, RAMP_MAINTENANCE_PANEL, "Utility Temperature Limit Lamp", { color = Color.YELLOW })
 CH_47F:defineFloat("RAMP_MAINT_UTILITY_TEMP", 1060, { 0, 0.4 }, RAMP_MAINTENANCE_PANEL, "Utility Temperature Gauge")
 CH_47F:defineString("RAMP_MAINT_UTILITY_TEMP_DISPLAY", function(dev0)
 	return maintenance_panel_gauge(dev0, 1061, 1062, 1063)
