@@ -237,6 +237,13 @@ local ANTI_G_SUIT_TEST = "Anti G Suit Pressure Regulating Valve"
 
 F_100D:definePushButton("ANTI_G_SUIT_TEST", devices.ECS, 3022, 250, ANTI_G_SUIT_TEST, "Anti G Suit Test")
 
+-- Ground Fire Switch
+
+local GROUND_FIRE = "Ground Fire Switch"
+
+F_100D:defineToggleSwitch("GROUND_FIRE_PIN", devices.WEAPONS, 3018, 406, GROUND_FIRE, "Ground Fire Safety Pin", { positions = { "IN", "OUT" } })
+F_100D:definePushButton("GROUND_FIRE_SWITCH", devices.WEAPONS, 3020, 407, GROUND_FIRE, "Ground Fire Switch", { positions = { "SAFE", "ON" } })
+
 -- Camera Control Panel
 
 -- Spare Lamps Panel
