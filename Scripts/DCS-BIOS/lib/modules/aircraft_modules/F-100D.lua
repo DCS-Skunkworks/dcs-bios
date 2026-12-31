@@ -233,6 +233,10 @@ F_100D:defineFloat("RUDDER_PEDALS", 10, { -1, 1 }, RUDDER_PED, "Rudder Pedals")
 
 -- Anti G Suit Pressure Regulating Valve
 
+local ANTI_G_SUIT_TEST = "Anti G Suit Pressure Regulating Valve"
+
+F_100D:definePushButton("ANTI_G_SUIT_TEST", devices.ECS, 3022, 250, ANTI_G_SUIT_TEST, "Anti G Suit Test")
+
 -- Camera Control Panel
 
 -- Spare Lamps Panel
