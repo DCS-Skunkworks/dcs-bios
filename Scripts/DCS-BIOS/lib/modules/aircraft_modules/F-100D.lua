@@ -233,6 +233,13 @@ F_100D:defineFloat("RUDDER_PEDALS", 10, { -1, 1 }, RUDDER_PED, "Rudder Pedals")
 
 -- Anti G Suit Pressure Regulating Valve
 
+-- Ground Fire Switch
+
+local GROUND_FIRE = "Ground Fire Switch"
+
+F_100D:defineToggleSwitch("GROUND_FIRE_PIN", devices.WEAPONS, 3018, 406, GROUND_FIRE, "Ground Fire Safety Pin", { positions = { "IN", "OUT" } })
+F_100D:definePushButton("GROUND_FIRE_SWITCH", devices.WEAPONS, 3020, 407, GROUND_FIRE, "Ground Fire Switch", { positions = { "SAFE", "ON" } })
+
 -- Camera Control Panel
 
 -- Spare Lamps Panel
