@@ -229,6 +229,18 @@ F_100D:defineFloat("RUDDER_PEDALS", 10, { -1, 1 }, RUDDER_PED, "Rudder Pedals")
 
 -- Pylon Loading Control Panel
 
+local PYLON_LOAD_CTRL_PANEL = "Pylon Loading Control Panel"
+
+F_100D:defineToggleSwitch("PYLON_LOAD_CTRL_LOCK", devices.WEAPONS, 3049, 410, PYLON_LOAD_CTRL_PANEL, "Pylon Load Control Lock", { positions = { "LOCKED", "UNLOCKED" } })
+F_100D:defineToggleSwitch("PYLON_LOAD_CTRL_COVER", devices.WEAPONS, 3051, 411, PYLON_LOAD_CTRL_PANEL, "Pylon Load Control Cover", { positions = CommonPositions.COVER })
+
+F_100D:defineMultipositionSwitch("PYLON_LOAD_CTRL_LH_IN", devices.WEAPONS, 3038, 414, 8, 0.1, PYLON_LOAD_CTRL_PANEL, "Pylon Test Loading Selector LH Wing INBD", { positions = { "1", "2", "3", "4", "5", "9", "7", "8" } })
+F_100D:defineMultipositionSwitch("PYLON_LOAD_CTRL_LH_MID", devices.WEAPONS, 3037, 413, 8, 0.1, PYLON_LOAD_CTRL_PANEL, "Pylon Loading Selector LH Wing INTERM", { positions = { "1", "2", "3", "4", "5", "9", "9", "8" } })
+F_100D:defineMultipositionSwitch("PYLON_LOAD_CTRL_LH_OUT", devices.WEAPONS, 3036, 412, 8, 0.1, PYLON_LOAD_CTRL_PANEL, "Pylon Loading Selector LH Wing OUTBD", { positions = { "1", "2", "3", "4", "5", "9", "9", "8" } })
+F_100D:defineMultipositionSwitch("PYLON_LOAD_CTRL_RH_IN", devices.WEAPONS, 3039, 415, 8, 0.1, PYLON_LOAD_CTRL_PANEL, "Pylon Loading Selector RH Wing INBD", { positions = { "1", "2", "3", "4", "5", "9", "7", "8" } })
+F_100D:defineMultipositionSwitch("PYLON_LOAD_CTRL_RH_MID", devices.WEAPONS, 3040, 416, 8, 0.1, PYLON_LOAD_CTRL_PANEL, "Pylon Loading Selector RH Wing INTERM", { positions = { "1", "2", "3", "4", "5", "9", "9", "8" } })
+F_100D:defineMultipositionSwitch("PYLON_LOAD_CTRL_RH_OUT", devices.WEAPONS, 3041, 417, 8, 0.1, PYLON_LOAD_CTRL_PANEL, "Pylon Loading Selector RH Wing OUTBD", { positions = { "1", "2", "3", "4", "5", "9", "9", "8" } })
+
 -- Missile Control Panel
 
 -- Anti G Suit Pressure Regulating Valve
