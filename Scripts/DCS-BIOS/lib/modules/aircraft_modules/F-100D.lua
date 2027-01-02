@@ -221,6 +221,55 @@ F_100D:defineFloat("RUDDER_PEDALS", 10, { -1, 1 }, RUDDER_PED, "Rudder Pedals")
 -- Left Side
 -- Left Circuit Breaker Panel
 
+local LEFT_CB_PANEL = "Left Circuit Breaker Panel"
+
+F_100D:defineToggleSwitch("LEFT_CB_SPECIAL_STORES_RELAY_1", devices.ELECTRICAL, 3051, 700, LEFT_CB_PANEL, "CB Special Stores Relay No.1")
+F_100D:defineToggleSwitch("LEFT_CB_SPECIAL_STORES_RELAY_2", devices.ELECTRICAL, 3052, 701, LEFT_CB_PANEL, "CB Special Stores Relay No.2")
+F_100D:defineToggleSwitch("LEFT_CB_SPECIAL_STORES_RELAY_3", devices.ELECTRICAL, 3053, 702, LEFT_CB_PANEL, "CB Special Stores Relay No.3")
+F_100D:defineToggleSwitch("LEFT_CB_SPL_STORE_PANEL", devices.ELECTRICAL, 3054, 703, LEFT_CB_PANEL, "CB Special Stores Panel")
+F_100D:defineToggleSwitch("LEFT_CB_SPL_STORE_FIN_CONT", devices.ELECTRICAL, 3055, 704, LEFT_CB_PANEL, "CB Special Stores Fin Control")
+
+-- Left Aft Circuit Breaker Panel
+
+local LEFT_AFT_CB_PANEL = "Left Aft Circuit Breaker Panel"
+
+F_100D:defineToggleSwitch("LEFT_CB_GUN_POWER", devices.ELECTRICAL, 3056, 710, LEFT_AFT_CB_PANEL, "CB Gun Camera")
+F_100D:defineToggleSwitch("LEFT_CB_TER_POWER", devices.ELECTRICAL, 3057, 711, LEFT_AFT_CB_PANEL, "CB TER Power")
+F_100D:defineToggleSwitch("LEFT_CB_EMPTY_CONTROL", devices.ELECTRICAL, 3058, 712, LEFT_AFT_CB_PANEL, "CB Empty Control")
+F_100D:defineToggleSwitch("LEFT_CB_NOSE_ARM", devices.ELECTRICAL, 3059, 713, LEFT_AFT_CB_PANEL, "CB Nose Arm")
+F_100D:defineToggleSwitch("LEFT_CB_TAIL_ARM", devices.ELECTRICAL, 3060, 714, LEFT_AFT_CB_PANEL, "CB Tail Arm")
+F_100D:defineToggleSwitch("LEFT_CB_GUN_FIRE_MISSILES_CAMERA", devices.ELECTRICAL, 3061, 715, LEFT_AFT_CB_PANEL, "CB Gun Fire Missiles & Camera")
+
+F_100D:defineToggleSwitch("LEFT_CB_GEAR_POS_IND", devices.ELECTRICAL, 3062, 716, LEFT_AFT_CB_PANEL, "CB LDG Gear Position Indicator & Fuel Shut-Off Light")
+F_100D:defineToggleSwitch("LEFT_CB_GEAR_POS_CONTROL", devices.ELECTRICAL, 3063, 717, LEFT_AFT_CB_PANEL, "CB LDG Gear Positon Control")
+F_100D:defineToggleSwitch("LEFT_CB_GEAR_UNSAFE_WARN", devices.ELECTRICAL, 3064, 718, LEFT_AFT_CB_PANEL, "CB LDG Gear Unsafe Warning")
+F_100D:defineToggleSwitch("LEFT_CB_RAM_AIR_TURBINE", devices.ELECTRICAL, 3065, 719, LEFT_AFT_CB_PANEL, "CB Ram Air Turbine")
+F_100D:defineToggleSwitch("LEFT_CB_FLAP_POS", devices.ELECTRICAL, 3066, 720, LEFT_AFT_CB_PANEL, "CB Flap Position")
+F_100D:defineToggleSwitch("LEFT_CB_EMER_FLAP", devices.ELECTRICAL, 3067, 721, LEFT_AFT_CB_PANEL, "CB Emergency Flap")
+F_100D:defineToggleSwitch("LEFT_CB_ANTI_SKID", devices.ELECTRICAL, 3068, 722, LEFT_AFT_CB_PANEL, "CB Anti-Skid Power")
+F_100D:defineToggleSwitch("LEFT_CB_ARM_SAFE_GND_LOCKOUT", devices.ELECTRICAL, 3069, 723, LEFT_AFT_CB_PANEL, "CB Arm Safe Ground Lockout, LDG & TAXI Lights Position")
+
+F_100D:defineToggleSwitch("LEFT_CB_IGNITION", devices.ELECTRICAL, 3070, 724, LEFT_AFT_CB_PANEL, "CB Ignition")
+F_100D:defineToggleSwitch("LEFT_CB_FLIGHT_CTRL_HYD_PRESS", devices.ELECTRICAL, 3071, 725, LEFT_AFT_CB_PANEL, "CB Flight Control HYD Pressure Test & Fail Warning")
+F_100D:defineToggleSwitch("LEFT_CB_WIDEBAND", devices.ELECTRICAL, 3072, 726, LEFT_AFT_CB_PANEL, "CB Wide Band")
+F_100D:defineToggleSwitch("LEFT_CB_FUEL_SHUTOFF_STARTER_IGN_CTRL", devices.ELECTRICAL, 3073, 727, LEFT_AFT_CB_PANEL, "CB Fuel Shutoff, Starter & Ignition Control")
+F_100D:defineToggleSwitch("LEFT_CB_LDG_TAXI", devices.ELECTRICAL, 3074, 728, LEFT_AFT_CB_PANEL, "CB LDG & TAXI Lights Control")
+F_100D:defineToggleSwitch("LEFT_CB_DROP_TANK", devices.ELECTRICAL, 3075, 729, LEFT_AFT_CB_PANEL, "CB Drop Tank Fuel Control")
+
+F_100D:defineToggleSwitch("LEFT_CB_INSTRUMENT_PANEL_VIBRATOR", devices.ELECTRICAL, 3076, 730, LEFT_AFT_CB_PANEL, "CB Instrument Panel Vibrator")
+F_100D:defineToggleSwitch("LEFT_CB_FIRE_DET", devices.ELECTRICAL, 3077, 731, LEFT_AFT_CB_PANEL, "CB Fire Detection")
+F_100D:defineToggleSwitch("LEFT_CB_TURN_SLIP_INDICATOR", devices.ELECTRICAL, 3078, 732, LEFT_AFT_CB_PANEL, "CB Turn & Slip Indicator")
+F_100D:defineToggleSwitch("LEFT_CB_AUTO_PILOT", devices.ELECTRICAL, 3079, 733, LEFT_AFT_CB_PANEL, "CB Auto Pilot")
+F_100D:defineToggleSwitch("LEFT_CB_SPL_STORES_LOCK_INDICATOR", devices.ELECTRICAL, 3080, 734, LEFT_AFT_CB_PANEL, "CB Special Stores Lock Indicator")
+
+F_100D:defineToggleSwitch("LEFT_CB_TAKEOFF_RUDDER_TRIM", devices.ELECTRICAL, 3081, 735, LEFT_AFT_CB_PANEL, "CB Take Off & Rudder Trim")
+F_100D:defineToggleSwitch("LEFT_CB_STAB_AIL_TRIM", devices.ELECTRICAL, 3082, 736, LEFT_AFT_CB_PANEL, "CB Stab & Aileron Trim")
+F_100D:defineToggleSwitch("LEFT_CB_SPEED_BRK", devices.ELECTRICAL, 3083, 737, LEFT_AFT_CB_PANEL, "CB Speed Brake")
+F_100D:defineToggleSwitch("LEFT_CB_PITCH_CORRECTION", devices.ELECTRICAL, 3084, 738, LEFT_AFT_CB_PANEL, "CB Pitch Correction")
+F_100D:defineToggleSwitch("LEFT_CB_MISSILE_CTRL", devices.ELECTRICAL, 3085, 739, LEFT_AFT_CB_PANEL, "CB Missile Control")
+F_100D:defineToggleSwitch("LEFT_CB_LDG_TAXI_POWER", devices.ELECTRICAL, 3086, 740, LEFT_AFT_CB_PANEL, "CB LDG & TAXI Lights Power")
+F_100D:defineToggleSwitch("LEFT_CB_NOSE_GEAR_STEER", devices.ELECTRICAL, 3087, 741, LEFT_AFT_CB_PANEL, "CB Nose Gear Steering")
+
 -- Speed Brake Emergency Dump Lever
 
 -- Canopy Switch
