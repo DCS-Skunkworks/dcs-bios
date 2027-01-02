@@ -336,6 +336,10 @@ F_100D:definePotentiometer("CAMERA_PANEL_PRESET", devices.KB3, 3005, 397, { 0, 1
 
 -- Flaps Handle
 
+local FLAPS_HANDLE = "Flaps Handle"
+
+F_100D:define3PosTumb("FLAPS_HANDLE", devices.HYDRAULICS, 3001, 254, FLAPS_HANDLE, "Flaps Handle", { positions = { "DOWN", "INTERMEDIATE", "UP" } })
+
 -- Flaps Emergency Switch
 
 local EMERGENCY_FLAPS = "Flaps Emergency Switch"
