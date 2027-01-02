@@ -292,6 +292,13 @@ F_100D:defineMultipositionSwitch("PYLON_LOAD_CTRL_RH_OUT", devices.WEAPONS, 3041
 
 -- Missile Control Panel
 
+local MISSILE_CONTROL = "Missile Control Panel"
+
+F_100D:definePotentiometer("MISSILE_CONTROL_VOLUME", devices.WEAPONS, 3054, 400, { 0, 1 }, MISSILE_CONTROL, "Ready Signal Volume Control")
+F_100D:definePushButton("MISSILE_CONTROL_SAFE_LAUNCH", devices.WEAPONS, 3057, 401, MISSILE_CONTROL, "Safe Launch Button")
+F_100D:definePushButton("MISSILE_CONTROL_BYPASS", devices.WEAPONS, 3058, 402, MISSILE_CONTROL, "Station Bypass Switch", { positions = { "OFF", "NEXT MISSILE" } })
+F_100D:defineMultipositionSwitch("MISSILE_CONTROL_MASTER", devices.WEAPONS, 3052, 403, 3, 0.1, MISSILE_CONTROL, "Missile Master Selector", { positions = { "RESET", "STBY", "READY" } })
+
 -- Anti G Suit Pressure Regulating Valve
 
 local ANTI_G_SUIT_TEST = "Anti G Suit Pressure Regulating Valve"
