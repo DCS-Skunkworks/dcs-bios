@@ -274,6 +274,10 @@ F_100D:defineToggleSwitch("LEFT_CB_NOSE_GEAR_STEER", devices.ELECTRICAL, 3087, 7
 
 -- Canopy Switch
 
+local CANOPY_SWITCH = "Canopy Switch"
+
+F_100D:define3PosTumb("CANOPY_SWITCH", devices.CANOPY, 3001, 261, CANOPY_SWITCH, "Canopy Switch", { positions = { "CLOSE", "OFF", "OPEN" } })
+
 -- LABS Y/R Gyro Check / Arresting Hook Panel
 
 -- Pylon Loading Control Panel
