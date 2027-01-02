@@ -324,6 +324,20 @@ F_100D:definePotentiometer("CAMERA_PANEL_PRESET", devices.KB3, 3005, 397, { 0, 1
 
 -- Armament Control Panel
 
+local ARMAMENT_CONTROL = "Armament Control Panel"
+
+F_100D:defineMultipositionSwitchWithCycle("ARMAMENT_CONTROL_STORES", devices.WEAPONS, 3023, 380, 10, 0.1, cycle, ARMAMENT_CONTROL, "Armament Stores Selector", { positions = { "OFF", "RKTS", "BOMBS", "DISP", "NAPALM", "SPL STORES", "SHRIKE", "TANK JETT", "DISP JETT", "PYLON JETT" } })
+F_100D:defineMultipositionSwitch("ARMAMENT_CONTROL_MODE", devices.WEAPONS, 3025, 381, 6, 0.1, ARMAMENT_CONTROL, "Armament Mode Selector", { positions = { "OFF", "SIGHT & RADAR", "MANUAL", "LABS", "LABS ALT", "LADD" } })
+F_100D:defineMultipositionSwitch("ARMAMENT_CONTROL_BOMB_ARM", devices.WEAPONS, 3027, 382, 4, 0.1, ARMAMENT_CONTROL, "Bomb Fuze Arm", { positions = { "NOSE & TAIL", "NOSE ONLY", "SAFE", "TAIL ONLY" } })
+
+F_100D:define3PosTumb("ARMAMENT_CONTROL_STATION_1_LH_OUTB", devices.WEAPONS, 3029, 383, ARMAMENT_CONTROL, "Station Release Select - LH OUTBD", { positions = { "JETT", "SAFE", "NORM" } })
+F_100D:define3PosTumb("ARMAMENT_CONTROL_STATION_2_LH_INT_MED", devices.WEAPONS, 3030, 384, ARMAMENT_CONTROL, "Station Release Select - LH INTERMEDIATE", { positions = { "JETT", "SAFE", "NORM" } })
+F_100D:define3PosTumb("ARMAMENT_CONTROL_STATION_3_LH_INBD", devices.WEAPONS, 3031, 385, ARMAMENT_CONTROL, "Station Release Select - LH INBD", { positions = { "JETT", "SAFE", "NORM" } })
+F_100D:define3PosTumb("ARMAMENT_CONTROL_STATION_4_FUS", devices.WEAPONS, 3032, 386, ARMAMENT_CONTROL, "Station Release Select - FUS", { positions = { "JETT", "SAFE", "NORM" } })
+F_100D:define3PosTumb("ARMAMENT_CONTROL_STATION_5_RH_INBD", devices.WEAPONS, 3033, 387, ARMAMENT_CONTROL, "Station Release Select - RH INBD", { positions = { "JETT", "SAFE", "NORM" } })
+F_100D:define3PosTumb("ARMAMENT_CONTROL_STATION_6_RH_INT_MED", devices.WEAPONS, 3034, 388, ARMAMENT_CONTROL, "Station Release Select - RH INTERMEDIATE", { positions = { "JETT", "SAFE", "NORM" } })
+F_100D:define3PosTumb("ARMAMENT_CONTROL_STATION_7_RH_OUTB", devices.WEAPONS, 3035, 389, ARMAMENT_CONTROL, "Station Release Select - RH OUTBD", { positions = { "JETT", "SAFE", "NORM" } })
+
 -- External Load Auxiliary Release Panel
 
 -- Command Radio Control Panel
