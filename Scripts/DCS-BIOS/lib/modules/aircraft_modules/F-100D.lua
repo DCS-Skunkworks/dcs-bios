@@ -258,6 +258,12 @@ F_100D:definePushButton("GROUND_FIRE_SWITCH", devices.WEAPONS, 3020, 407, GROUND
 
 -- Camera Control Panel
 
+local CAMERA_PANEL = "Camera Control Panel"
+
+F_100D:defineMultipositionSwitch("CAMERA_PANEL_SELECTOR", devices.KB3, 3001, 395, 4, 0.1, CAMERA_PANEL, "Camera Selector Knob", { positions = { "OFF", "GUN", "STRIKE", "BOTH" } })
+F_100D:definePotentiometer("CAMERA_PANEL_DELAY", devices.KB3, 3003, 396, { 0, 1 }, CAMERA_PANEL, "Camera Timer - Start Delay")
+F_100D:definePotentiometer("CAMERA_PANEL_PRESET", devices.KB3, 3005, 397, { 0, 1 }, CAMERA_PANEL, "Camera Timer - Preset Run Time")
+
 -- Spare Lamps Panel
 
 -- Armament Control Panel
