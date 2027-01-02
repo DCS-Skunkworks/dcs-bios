@@ -276,7 +276,7 @@ F_100D:definePushButton("GROUND_FIRE_SWITCH", devices.WEAPONS, 3020, 407, GROUND
 
 local FLAPS_HANDLE = "Flaps Handle"
 
-F_100D:define3PosTumb("FLAPS_HANDLE", devices.HYDRAULICS, 3001, 254, FLAPS_HANDLE, "Flaps Handle", { positions = { "DOWN", "MIDDLE", "UP" } })
+F_100D:define3PosTumb("FLAPS_HANDLE", devices.HYDRAULICS, 3001, 254, FLAPS_HANDLE, "Flaps Handle", { positions = { "DOWN", "INTERMEDIATE", "UP" } })
 
 -- Flaps Emergency Switch
 
