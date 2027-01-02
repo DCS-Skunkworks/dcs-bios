@@ -338,6 +338,11 @@ F_100D:definePotentiometer("CAMERA_PANEL_PRESET", devices.KB3, 3005, 397, { 0, 1
 
 -- Flaps Emergency Switch
 
+local EMERGENCY_FLAPS = "Flaps Emergency Switch"
+
+F_100D:defineToggleSwitch("EMERGENCY_FLAPS_COVER", devices.HYDRAULICS, 3013, 256, EMERGENCY_FLAPS, "Emergency Flaps Cover", { positions = CommonPositions.COVER })
+F_100D:defineToggleSwitch("EMERGENCY_FLAPS_SWITCH", devices.HYDRAULICS, 3015, 257, EMERGENCY_FLAPS, "Emergency Flaps Switch", { positions = { "NORMAL", "EMERGENCY DOWN" } })
+
 -- Engine and Flight Control Panel
 
 -- Landing Gear Control Panel
