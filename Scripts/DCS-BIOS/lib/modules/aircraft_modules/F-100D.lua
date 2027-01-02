@@ -326,6 +326,16 @@ F_100D:definePotentiometer("CAMERA_PANEL_PRESET", devices.KB3, 3005, 397, { 0, 1
 
 -- External Load Auxiliary Release Panel
 
+local AUX_RELEASE = "External Load Auxiliary Release Panel"
+
+F_100D:definePushButton("AUX_RELEASE_OUTBD", devices.WEAPONS, 3062, 371, AUX_RELEASE, "Aux Release - Outboard")
+F_100D:definePushButton("AUX_RELEASE_INT_MED", devices.WEAPONS, 3063, 372, AUX_RELEASE, "Aux Release - Intermediate")
+F_100D:definePushButton("AUX_RELEASE_INBD", devices.WEAPONS, 3064, 373, AUX_RELEASE, "Aux Release - Inboard")
+
+F_100D:defineToggleSwitch("AUX_RELEASE_SIGHT_FILAMENT", devices.GUNSIGHT, 3017, 370, AUX_RELEASE, "Gun Sight Filament", { positions = { "PRIM", "SEC" } })
+F_100D:definePotentiometer("AUX_RELEASE_RANGE_SWEEP", devices.WEAPONS, 3059, 374, { 0, 1 }, AUX_RELEASE, "Radar Range Sweep")
+F_100D:definePotentiometer("AUX_RELEASE_SIGHT_DIMMER", devices.GUNSIGHT, 3014, 375, { 0, 1 }, AUX_RELEASE, "Gun Sight Dimmer")
+
 -- Command Radio Control Panel
 
 -- Seek Silence Control Panel
